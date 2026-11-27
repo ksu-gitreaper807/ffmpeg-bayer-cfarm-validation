@@ -1,0 +1,1 @@
+`expected.json` contains SHA-256 hashes of 32 synthetic-output fixtures generated with the pinned FFmpeg revision on x86-64. Inputs use fixed seeds; no personal media is included. Hash agreement supports comparison across targets but is not a substitute for the per-byte same-target reference comparison in `matrix.py`.
