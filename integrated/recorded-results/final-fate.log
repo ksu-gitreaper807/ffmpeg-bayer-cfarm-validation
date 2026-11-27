@@ -1,0 +1,70 @@
+CC	libswscale/tests/bayer_gray.o
+CC	libswscale/alphablend.o
+CC	libswscale/bayer/grayscale.o
+CC	libswscale/filters.o
+CC	libswscale/format.o
+CC	libswscale/gamma.o
+CC	libswscale/graph.o
+CC	libswscale/hscale.o
+CC	libswscale/hscale_fast_bilinear.o
+CC	libswscale/input.o
+CC	libswscale/ops_chain.o
+CC	libswscale/ops_dispatch.o
+CC	libswscale/options.o
+CC	libswscale/output.o
+CC	libswscale/rgb2rgb.o
+CC	libswscale/slice.o
+CC	libswscale/swscale.o
+CC	libswscale/swscale_unscaled.o
+CC	libswscale/uops.o
+CC	libswscale/uops_backend.o
+CC	libswscale/utils.o
+CC	libswscale/vscale.o
+CC	libswscale/x86/bayer_gray.o
+CC	libswscale/x86/hscale_fast_bilinear_simd.o
+CC	libswscale/x86/ops.o
+CC	libswscale/x86/rgb2rgb.o
+CC	libswscale/x86/swscale.o
+CC	libswscale/x86/yuv2rgb.o
+CC	libswscale/yuv2rgb.o
+CC	libswscale/tests/range_convert.o
+CC	libswscale/tests/pixdesc_query.o
+CC	tests/checkasm/sw_gbrp.o
+src/tests/checkasm/sw_gbrp.c: In function 'check_output_yuv2gbrp':
+src/tests/checkasm/sw_gbrp.c:64:13: warning: stack usage might be 148496 bytes [-Wstack-usage=]
+   64 | static void check_output_yuv2gbrp(void)
+      |             ^~~~~~~~~~~~~~~~~~~~~
+CC	tests/checkasm/sw_range_convert.o
+CC	tests/checkasm/sw_rgb.o
+CC	tests/checkasm/sw_scale.o
+src/tests/checkasm/sw_rgb.c: In function 'check_interleaved_to_planar':
+src/tests/checkasm/sw_rgb.c:76:13: warning: stack usage might be 131408 bytes [-Wstack-usage=]
+   76 | static void check_interleaved_to_planar(void *func, const char *report, int odd_tail)
+      |             ^~~~~~~~~~~~~~~~~~~~~~~~~~~
+CC	tests/checkasm/sw_xyz2rgb.o
+CC	tests/checkasm/sw_yuv2rgb.o
+src/tests/checkasm/sw_xyz2rgb.c: In function 'check_xyz12Torgb48le':
+src/tests/checkasm/sw_xyz2rgb.c:42:13: warning: stack usage might be 191888 bytes [-Wstack-usage=]
+   42 | static void check_xyz12Torgb48le(void)
+      |             ^~~~~~~~~~~~~~~~~~~~
+src/tests/checkasm/sw_yuv2rgb.c: In function 'check_yuv2rgb':
+src/tests/checkasm/sw_yuv2rgb.c:108:13: warning: stack usage might be 154624 bytes [-Wstack-usage=]
+  108 | static void check_yuv2rgb(int src_pix_fmt)
+      |             ^~~~~~~~~~~~~
+CC	tests/checkasm/sw_yuv2yuv.o
+src/tests/checkasm/sw_rgb.c: In function 'checkasm_check_sw_rgb':
+src/tests/checkasm/sw_rgb.c:809:6: warning: stack usage might be 148488 bytes [-Wstack-usage=]
+  809 | void checkasm_check_sw_rgb(void)
+      |      ^~~~~~~~~~~~~~~~~~~~~
+AR	libswscale/libswscale.a
+LD	libswscale/tests/bayer_gray
+LD	libswscale/tests/range_convert
+LD	libswscale/tests/unscaled_threaded
+LD	libswscale/tests/pixdesc_query
+LD	libswscale/tests/floatimg_cmp
+LD	tests/checkasm/checkasm
+TEST    sws-pixdesc-query
+TEST    sws-bayer-gray
+TEST    sws-unscaled-threaded
+TEST    sws-floatimg-cmp
+TEST    sws-range-convert

@@ -16,3 +16,6 @@
 /outputs/bayer-gray/dispatch/enable-avx512
 /build-*/
 __pycache__/
+/integrated/sources/
+/integrated/builds/
+/integrated/results/
