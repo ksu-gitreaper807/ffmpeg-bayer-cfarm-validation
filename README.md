@@ -5,6 +5,7 @@ This branch contains the measured performance results and reproduction tools for
 - **Patched FFmpeg revision:** `ced10288142e42e2a8136644bf3995dfda8f6b6c`.
 - **Unchanged baseline:** `7fdb4c23411c8dc0342f19b85a8729cd22afa0dc`.
 - Both builds use the same compiler and configure options. Diagnostics call the real FFmpeg APIs.
+- [Architecture, constraints, fallbacks and performance tables](ARCHITECTURE.md).
 - [Validation report and benchmark table](integrated/validation.md).
 - [Full timing data](integrated/bench.json), including all five paired runs, and [recorded logs](integrated/recorded-results/).
 
