@@ -1,0 +1,35 @@
+Temporary breakpoint 1 at 0x29560: file /job/outputs/bayer-gray/middle-ground/grayscale_template.h, line 31.
+
+This GDB supports auto-downloading debuginfo from the following URLs:
+  <https://debuginfod.archlinux.org>
+  <https://debuginfod.cachyos.org>
+Debuginfod has been disabled.
+To make this setting permanent, add 'set debuginfod enabled off' to .gdbinit.
+[Thread debugging using libthread_db enabled]
+Using host libthread_db library "/usr/lib/libthread_db.so.1".
+
+Temporary breakpoint 1, candidate_block (src=..., src_stride=..., dst=..., dst_stride=..., pattern=...) at /job/outputs/bayer-gray/middle-ground/grayscale_template.h:31
+31	    const uint8_t *above = src - src_stride, *top = src;
+#0  candidate_block (src=..., src_stride=..., dst=..., dst_stride=..., pattern=...) at /job/outputs/bayer-gray/middle-ground/grayscale_template.h:31
+#1  0x000055555557ce05 in convert (s=..., ss=..., d=..., ds=..., w=..., h=..., fmt=..., simd=...) at /job/outputs/bayer-gray/middle-ground/harness.c:20
+#2  0x000055555557c346 in test (loops=..., timed=..., flip=..., fmt=..., h=..., w=...) at /job/outputs/bayer-gray/middle-ground/harness.c:54
+#3  main (argc=..., argv=...) at /job/outputs/bayer-gray/middle-ground/harness.c:92
+pattern=0 src_stride=640 dst_stride=704
+=> 0x55555557d560 <candidate_block>:	push   %rbp
+   0x55555557d561 <candidate_block+1>:	mov    %rcx,%r11
+   0x55555557d564 <candidate_block+4>:	mov    %rdi,%r10
+   0x55555557d567 <candidate_block+7>:	lea    (%rdi,%rsi,1),%rcx
+   0x55555557d56b <candidate_block+11>:	sub    %rsi,%r10
+   0x55555557d56e <candidate_block+14>:	mov    %rdx,%r9
+   0x55555557d571 <candidate_block+17>:	add    %rcx,%rsi
+   0x55555557d574 <candidate_block+20>:	mov    %rsp,%rbp
+convert (s=..., ss=..., d=..., ds=..., w=..., h=..., fmt=..., simd=...) at /job/outputs/bayer-gray/middle-ground/harness.c:17
+17	            for (int x=2;x<w-2;) {
+Temporary breakpoint 2 at 0x55555557cee0: file /job/outputs/bayer-gray/middle-ground/original-x86.c, line 59.
+
+Temporary breakpoint 2, ff_sws_bayer_gray_block_avx2 (s=..., st=..., d=..., dt=..., fmt=...) at /job/outputs/bayer-gray/middle-ground/original-x86.c:60
+60	    __m256i am = load8(a - 1), a0 = load8(a), ap = load8(a + 1), bm = load8(b - 1), b0 = load8(b),
+#0  ff_sws_bayer_gray_block_avx2 (s=..., st=..., d=..., dt=..., fmt=...) at /job/outputs/bayer-gray/middle-ground/original-x86.c:60
+#1  0x000055555557cea1 in convert (s=..., ss=..., d=..., ds=..., w=..., h=..., fmt=..., simd=...) at /job/outputs/bayer-gray/middle-ground/harness.c:19
+#2  0x000055555557c346 in test (loops=..., timed=..., flip=..., fmt=..., h=..., w=...) at /job/outputs/bayer-gray/middle-ground/harness.c:54
+#3  main (argc=..., argv=...) at /job/outputs/bayer-gray/middle-ground/harness.c:92

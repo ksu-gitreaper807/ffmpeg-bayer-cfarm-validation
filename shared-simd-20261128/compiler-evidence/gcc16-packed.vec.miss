@@ -1,0 +1,2 @@
+/home/kushal/Documents/Codex/2026-11-08/i/outputs/bayer-gray/middle-ground/grayscale_template.h:70:27: missed: couldn't vectorize loop
+/home/kushal/Documents/Codex/2026-11-08/i/outputs/bayer-gray/middle-ground/grayscale_template.h:70:27: missed: not vectorized: unsupported control flow in loop.

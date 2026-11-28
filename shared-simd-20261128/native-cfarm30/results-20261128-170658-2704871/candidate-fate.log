@@ -1,0 +1,40 @@
+HOSTCC	tests/tiny_psnr.o
+HOSTCC	tests/base64.o
+HOSTCC	tests/tiny_ssim.o
+HOSTCC	tests/audiomatch.o
+CC	libswscale/tests/unscaled_threaded.o
+CC	libswscale/tests/range_convert.o
+CC	libswscale/tests/pixdesc_query.o
+CC	libswscale/tests/floatimg_cmp.o
+HOSTLD	tests/base64
+HOSTLD	tests/tiny_psnr
+HOSTLD	tests/tiny_ssim
+HOSTLD	tests/audiomatch
+LD	libswscale/tests/unscaled_threaded
+LD	libswscale/tests/range_convert
+LD	libswscale/tests/pixdesc_query
+LD	libswscale/tests/floatimg_cmp
+TEST    sws-bayer-gray
+TEST    sws-range-convert
+TEST    sws-unscaled-threaded
+TEST    sws-pixdesc-query
+TEST    sws-floatimg-cmp
+checkasm:
+ - CPU: ARM Cortex-A720, ARM Cortex-A520
+ - CPU: SVE = 128 bits
+ - Random seed: 1453711861
+NEON:
+ - sw_scale.bayer_gray    [OK]
+ - sw_scale.hscale        [OK]
+ - sw_scale.yuv2yuv1      [OK]
+ - sw_scale.yuv2yuvX_8    [OK]
+ - sw_scale.yuv2yuvX_9LE  [OK]
+ - sw_scale.yuv2yuvX_9BE  [OK]
+ - sw_scale.yuv2yuvX_10LE [OK]
+ - sw_scale.yuv2yuvX_10BE [OK]
+ - sw_scale.yuv2yuvX_12LE [OK]
+ - sw_scale.yuv2yuvX_12BE [OK]
+ - sw_scale.yuv2yuvX_14LE [OK]
+ - sw_scale.yuv2yuvX_14BE [OK]
+ - sw_scale.yuv2nv12cX    [OK]
+checkasm: all 1608 tests passed

@@ -1,0 +1,6 @@
+checkasm:
+ - Random seed: 3395786203
+ALTIVEC:
+ - sw_scale.hscale        [OK]
+ - sw_scale.yuv2yuvX_8    [OK]
+checkasm: all 188 tests passed

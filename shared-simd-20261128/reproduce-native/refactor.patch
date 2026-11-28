@@ -1,0 +1,362 @@
+diff --git a/libswscale/aarch64/bayer_gray.c b/libswscale/aarch64/bayer_gray.c
+index 7d8278e..caee05d 100644
+--- a/libswscale/aarch64/bayer_gray.c
++++ b/libswscale/aarch64/bayer_gray.c
+@@ -23,81 +23,30 @@
+ #include "libswscale/bayer.h"
+ #if HAVE_INTRINSICS_NEON
+ #include <arm_neon.h>
+-static inline uint32x4_t nload(const uint8_t *p)
+-{
+-    uint8x8_t x = vld1_u8(p);
+-    uint8x8_t even = vuzp1_u8(x, x);
+-    return vmovl_u16(vget_low_u16(vmovl_u8(even)));
+-}
+-static inline uint32x4_t n2(uint32x4_t a, uint32x4_t b)
+-{
+-    return vshrq_n_u32(vaddq_u32(a, b), 1);
+-}
+-static inline uint32x4_t n4(uint32x4_t a, uint32x4_t b, uint32x4_t c, uint32x4_t d)
+-{
+-    return vshrq_n_u32(vaddq_u32(vaddq_u32(a, b), vaddq_u32(c, d)), 2);
+-}
+-static inline int32x4_t ng(uint32x4_t r, uint32x4_t g, uint32x4_t b)
++#define BAYER_TARGET
++#define BAYER_FUNCTION ff_sws_bayer_gray_block_neon
++typedef int32x4_t BayerVector;
++#define VADD(a, b) vaddq_s32(a, b)
++#define VMUL(a, n) vmulq_n_s32(a, n)
++#define VSHR(a, n) vshrq_n_s32(a, n)
++#define VSAR(a, n) vshrq_n_s32(a, n)
++#define VMIN(a, b) vminq_s32(a, b)
++#define VMAX(a, b) vmaxq_s32(a, b)
++#define VCONST(n) vdupq_n_s32(n)
++
++static inline BayerVector load_cells(const uint8_t *src)
+ {
+-    uint32x4_t v = vmlaq_n_u32(vmlaq_n_u32(vmulq_n_u32(r, 8414), g, 16519), b, 3208);
+-    v = vshrq_n_u32(vaddq_u32(v, vdupq_n_u32(524544)), 9);
+-    v = vminq_u32(vshlq_n_u32(v, 1), vdupq_n_u32(32767));
+-    int32x4_t z = vreinterpretq_s32_u32(v);
+-    z = vshrq_n_s32(vsubq_s32(vmulq_n_s32(z, 19078), vdupq_n_s32(39084288)), 14);
+-    z = vshrq_n_s32(vaddq_s32(z, vdupq_n_s32(64)), 7);
+-    return vmaxq_s32(vdupq_n_s32(0), vminq_s32(z, vdupq_n_s32(255)));
++    uint8x8_t bytes = vld1_u8(src);
++    uint8x8_t even = vuzp1_u8(bytes, bytes);
++    return vreinterpretq_s32_u32(vmovl_u16(vget_low_u16(vmovl_u8(even))));
+ }
+-void ff_sws_bayer_gray_block_neon(const uint8_t *s, ptrdiff_t st, uint8_t *d, ptrdiff_t dt, int fmt)
++
++static inline void store_cells(uint8_t *dst, BayerVector even, BayerVector odd)
+ {
+-    const uint8_t *a = s - st, *b = s, *c = s + st, *e = s + 2 * st;
+-    uint32x4_t am = nload(a - 1), a0 = nload(a), ap = nload(a + 1), bm = nload(b - 1),
+-               b0 = nload(b), bp = nload(b + 1), b2 = nload(b + 2), cm = nload(c - 1),
+-               c0 = nload(c), cp = nload(c + 1), c2 = nload(c + 2), e0 = nload(e),
+-               ep = nload(e + 1), e2 = nload(e + 2);
+-    uint32x4_t r0, r1, r2, r3, g0, g1, g2, g3, z0, z1, z2, z3;
+-    if (fmt < 2) {
+-        r0 = n4(am, ap, cm, cp);
+-        g0 = n4(a0, bm, bp, c0);
+-        z0 = b0;
+-        r1 = n2(ap, cp);
+-        g1 = bp;
+-        z1 = n2(b0, b2);
+-        r2 = n2(cm, cp);
+-        g2 = c0;
+-        z2 = n2(b0, e0);
+-        r3 = cp;
+-        g3 = n4(bp, c0, c2, ep);
+-        z3 = n4(b0, b2, e0, e2);
+-    } else {
+-        uint32x4_t a2 = nload(a + 2), em = nload(e - 1);
+-        r0 = n2(a0, c0);
+-        g0 = b0;
+-        z0 = n2(bm, bp);
+-        r1 = n4(a0, a2, c0, c2);
+-        g1 = n4(ap, b0, b2, cp);
+-        z1 = bp;
+-        r2 = c0;
+-        g2 = n4(b0, cm, cp, e0);
+-        z2 = n4(bm, bp, em, ep);
+-        r3 = n2(c0, c2);
+-        g3 = cp;
+-        z3 = n2(bp, ep);
+-    }
+-    int swap = fmt == 0 || fmt == 3;
+-    int32x4_t y0 = ng(swap ? z0 : r0, g0, swap ? r0 : z0),
+-              y1 = ng(swap ? z1 : r1, g1, swap ? r1 : z1),
+-              y2 = ng(swap ? z2 : r2, g2, swap ? r2 : z2),
+-              y3 = ng(swap ? z3 : r3, g3, swap ? r3 : z3);
+-    int t0[4], t1[4], t2[4], t3[4];
+-    vst1q_s32(t0, y0);
+-    vst1q_s32(t1, y1);
+-    vst1q_s32(t2, y2);
+-    vst1q_s32(t3, y3);
+-    for (int i = 0; i < 4; i++) {
+-        d[2 * i] = t0[i];
+-        d[2 * i + 1] = t1[i];
+-        d[dt + 2 * i] = t2[i];
+-        d[dt + 2 * i + 1] = t3[i];
+-    }
++    uint16x8_t halves = vcombine_u16(vqmovun_s32(even), vqmovun_s32(odd));
++    uint8x8_t bytes = vmovn_u16(halves);
++    vst1_u8(dst, vzip1_u8(bytes, vext_u8(bytes, bytes, 4)));
+ }
++
++#include "libswscale/bayer/grayscale_template.h"
+ #endif
+diff --git a/libswscale/bayer/grayscale.c b/libswscale/bayer/grayscale.c
+index cee854b..1f09354 100644
+--- a/libswscale/bayer/grayscale.c
++++ b/libswscale/bayer/grayscale.c
+@@ -141,8 +141,6 @@ int ff_sws_init_bayer_gray(SwsInternal *c)
+         c->bayer_gray_block_width = 8;
+     }
+ #endif
+-    /* The AVX-512 kernel is built for checkasm, but is not selected until
+-     * correctness and performance have been validated on native hardware. */
+     (void)cpu_flags;
+     return !!c->bayer_gray_block;
+ }
+diff --git a/libswscale/x86/bayer_gray.c b/libswscale/x86/bayer_gray.c
+index c608b57..b6e5a5f 100644
+--- a/libswscale/x86/bayer_gray.c
++++ b/libswscale/x86/bayer_gray.c
+@@ -23,88 +23,33 @@
+ #include "libswscale/bayer.h"
+ #if HAVE_AVX2_INTRINSICS
+ #include <immintrin.h>
+-#define AVX __attribute__((target("avx2")))
+-static AVX inline __m256i load8(const uint8_t *p)
+-{
+-    __m128i x = _mm_loadu_si128((const __m128i *)p);
+-    return _mm256_cvtepu16_epi32(_mm_and_si128(x, _mm_set1_epi16(255)));
+-}
+-static AVX inline __m256i add2(__m256i a, __m256i b)
+-{
+-    return _mm256_add_epi32(a, b);
+-}
+-static AVX inline __m256i avg2(__m256i a, __m256i b)
+-{
+-    return _mm256_srli_epi32(add2(a, b), 1);
+-}
+-static AVX inline __m256i avg4(__m256i a, __m256i b, __m256i c, __m256i d)
+-{
+-    return _mm256_srli_epi32(add2(add2(a, b), add2(c, d)), 2);
+-}
+-static AVX inline __m256i vg(__m256i r, __m256i g, __m256i b)
++#define BAYER_TARGET __attribute__((target("avx2")))
++#define BAYER_FUNCTION ff_sws_bayer_gray_block_avx2
++typedef __m256i BayerVector;
++#define VADD(a, b) _mm256_add_epi32(a, b)
++#define VMUL(a, n) _mm256_mullo_epi32(a, _mm256_set1_epi32(n))
++#define VSHR(a, n) _mm256_srli_epi32(a, n)
++#define VSAR(a, n) _mm256_srai_epi32(a, n)
++#define VMIN(a, b) _mm256_min_epi32(a, b)
++#define VMAX(a, b) _mm256_max_epi32(a, b)
++#define VCONST(n) _mm256_set1_epi32(n)
++
++static BAYER_TARGET inline BayerVector load_cells(const uint8_t *src)
+ {
+-    __m256i v = add2(add2(_mm256_mullo_epi32(r, _mm256_set1_epi32(8414)),
+-                          _mm256_mullo_epi32(g, _mm256_set1_epi32(16519))),
+-                     _mm256_mullo_epi32(b, _mm256_set1_epi32(3208)));
+-    v = _mm256_srli_epi32(add2(v, _mm256_set1_epi32(524544)), 9);
+-    v = _mm256_min_epi32(_mm256_slli_epi32(v, 1), _mm256_set1_epi32(32767));
+-    v = _mm256_srai_epi32(
+-        add2(_mm256_mullo_epi32(v, _mm256_set1_epi32(19078)), _mm256_set1_epi32(-39084288)), 14);
+-    v = _mm256_srai_epi32(add2(v, _mm256_set1_epi32(64)), 7);
+-    return _mm256_max_epi32(_mm256_setzero_si256(), _mm256_min_epi32(v, _mm256_set1_epi32(255)));
++    const __m128i bytes = _mm_loadu_si128((const __m128i *)src);
++    return _mm256_cvtepu16_epi32(_mm_and_si128(bytes, _mm_set1_epi16(255)));
+ }
+-AVX void ff_sws_bayer_gray_block_avx2(const uint8_t *s, ptrdiff_t st, uint8_t *d, ptrdiff_t dt,
+-                                      int fmt)
++
++static BAYER_TARGET inline void store_cells(uint8_t *dst, BayerVector even, BayerVector odd)
+ {
+-    const uint8_t *a = s - st, *b = s, *c = s + st, *e = s + 2 * st;
+-    __m256i am = load8(a - 1), a0 = load8(a), ap = load8(a + 1), bm = load8(b - 1), b0 = load8(b),
+-            bp = load8(b + 1), b2 = load8(b + 2), cm = load8(c - 1), c0 = load8(c),
+-            cp = load8(c + 1), c2 = load8(c + 2), e0 = load8(e), ep = load8(e + 1),
+-            e2 = load8(e + 2);
+-    __m256i r0, r1, r2, r3, g0, g1, g2, g3, z0, z1, z2, z3;
+-    if (fmt < 2) {
+-        r0 = avg4(am, ap, cm, cp);
+-        g0 = avg4(a0, bm, bp, c0);
+-        z0 = b0;
+-        r1 = avg2(ap, cp);
+-        g1 = bp;
+-        z1 = avg2(b0, b2);
+-        r2 = avg2(cm, cp);
+-        g2 = c0;
+-        z2 = avg2(b0, e0);
+-        r3 = cp;
+-        g3 = avg4(bp, c0, c2, ep);
+-        z3 = avg4(b0, b2, e0, e2);
+-    } else {
+-        __m256i a2 = load8(a + 2), em = load8(e - 1);
+-        r0 = avg2(a0, c0);
+-        g0 = b0;
+-        z0 = avg2(bm, bp);
+-        r1 = avg4(a0, a2, c0, c2);
+-        g1 = avg4(ap, b0, b2, cp);
+-        z1 = bp;
+-        r2 = c0;
+-        g2 = avg4(b0, cm, cp, e0);
+-        z2 = avg4(bm, bp, em, ep);
+-        r3 = avg2(c0, c2);
+-        g3 = cp;
+-        z3 = avg2(bp, ep);
+-    }
+-    int swap = fmt == 0 || fmt == 3;
+-    __m256i y00 = vg(swap ? z0 : r0, g0, swap ? r0 : z0),
+-            y01 = vg(swap ? z1 : r1, g1, swap ? r1 : z1);
+-    __m256i y10 = vg(swap ? z2 : r2, g2, swap ? r2 : z2),
+-            y11 = vg(swap ? z3 : r3, g3, swap ? r3 : z3);
+-    int t0[8], t1[8], t2[8], t3[8];
+-    _mm256_storeu_si256((__m256i *)t0, y00);
+-    _mm256_storeu_si256((__m256i *)t1, y01);
+-    _mm256_storeu_si256((__m256i *)t2, y10);
+-    _mm256_storeu_si256((__m256i *)t3, y11);
+-    for (int i = 0; i < 8; i++) {
+-        d[2 * i] = t0[i];
+-        d[2 * i + 1] = t1[i];
+-        d[dt + 2 * i] = t2[i];
+-        d[dt + 2 * i + 1] = t3[i];
+-    }
++    /* Narrow each set of eight cells, then interleave adjacent pixels. */
++    __m128i even16 = _mm_packus_epi32(_mm256_castsi256_si128(even),
++                                     _mm256_extracti128_si256(even, 1));
++    __m128i odd16 = _mm_packus_epi32(_mm256_castsi256_si128(odd),
++                                    _mm256_extracti128_si256(odd, 1));
++    __m128i bytes = _mm_packus_epi16(even16, odd16);
++    _mm_storeu_si128((__m128i *)dst, _mm_unpacklo_epi8(bytes, _mm_srli_si128(bytes, 8)));
+ }
++
++#include "libswscale/bayer/grayscale_template.h"
+ #endif
+diff --git a/libswscale/bayer/grayscale_template.h b/libswscale/bayer/grayscale_template.h
+new file mode 100644
+index 0000000..4cac145
+--- /dev/null
++++ b/libswscale/bayer/grayscale_template.h
+@@ -0,0 +1,117 @@
++/*
++ * Fused Bayer-to-grayscale conversion
++ * Bayer interpolation derived from bayer_template.c
++ * Copyright (c) 2011-2014 Peter Ross <pross@xvid.org>
++ * This file is part of FFmpeg.
++ *
++ * FFmpeg is free software; you can redistribute it and/or
++ * modify it under the terms of the GNU Lesser General Public
++ * License as published by the Free Software Foundation; either
++ * version 2.1 of the License, or (at your option) any later version.
++ *
++ * FFmpeg is distributed in the hope that it will be useful,
++ * but WITHOUT ANY WARRANTY; without even the implied warranty of
++ * MERCHANTABILITY or FITNESS FOR A PARTICULAR PURPOSE.  See the GNU
++ * Lesser General Public License for more details.
++ *
++ * You should have received a copy of the GNU Lesser General Public
++ * License along with FFmpeg; if not, write to the Free Software
++ * Foundation, Inc., 51 Franklin Street, Fifth Floor, Boston, MA 02110-1301 USA
++ */
++
++#include "libavutil/attributes.h"
++#include "libavutil/macros.h"
++
++#if defined(__clang__)
++#define BAYER_UNROLL2 AV_PRAGMA(clang loop unroll(full))
++#elif AV_GCC_VERSION_AT_LEAST(8, 0)
++#define BAYER_UNROLL2 AV_PRAGMA(GCC unroll 2)
++#else
++#define BAYER_UNROLL2
++#endif
++
++/* Shared SIMD arithmetic. The including file supplies vector operations,
++ * an even-byte load, an interleaved byte store and a public function name.
++ * Each vector lane represents one Bayer 2x2 cell; no lane count is assumed. */
++static BAYER_TARGET inline BayerVector average2(BayerVector a, BayerVector b)
++{
++    return VSHR(VADD(a, b), 1);
++}
++
++static BAYER_TARGET inline BayerVector average4(BayerVector a, BayerVector b,
++                                               BayerVector c, BayerVector d)
++{
++    return VSHR(VADD(VADD(a, b), VADD(c, d)), 2);
++}
++
++static BAYER_TARGET inline BayerVector grayscale(BayerVector red, BayerVector green,
++                                                BayerVector blue, int red_weight,
++                                                int blue_weight)
++{
++    /* Keep the existing RGB24 -> luma -> full-range GRAY8 rounding stages. */
++    BayerVector y = VADD(VADD(VMUL(red, red_weight), VMUL(green, 16519)), VMUL(blue, blue_weight));
++    y = VSHR(VADD(y, VCONST(524544)), 9);
++    y = VMIN(VADD(y, y), VCONST(32767));
++    y = VSAR(VADD(VMUL(y, 19078), VCONST(-39084288)), 14);
++    y = VSAR(VADD(y, VCONST(64)), 7);
++    return VMAX(VCONST(0), VMIN(y, VCONST(255)));
++}
++
++BAYER_TARGET void BAYER_FUNCTION(const uint8_t *src, ptrdiff_t src_stride,
++                                 uint8_t *dst, ptrdiff_t dst_stride, int pattern)
++{
++    const uint8_t *above = src - src_stride, *top = src;
++    const uint8_t *bottom = src + src_stride, *below = src + 2 * src_stride;
++    BayerVector red[2][2], green[2][2], blue[2][2];
++    const int swap = pattern == 0 || pattern == 3;
++    const int red_weight = swap ? 3208 : 8414, blue_weight = swap ? 8414 : 3208;
++    /* "red" and "blue" name the BGGR/GBRG template channels here.
++     * RGGB/GRBG exchange their weights when forming grayscale below. */
++    if (pattern < 2) {
++        red[0][0] = average4(load_cells(above - 1), load_cells(above + 1),
++                             load_cells(bottom - 1), load_cells(bottom + 1));
++        green[0][0] = average4(load_cells(above), load_cells(top - 1),
++                               load_cells(top + 1), load_cells(bottom));
++        blue[0][0] = load_cells(top);
++        red[0][1] = average2(load_cells(above + 1), load_cells(bottom + 1));
++        green[0][1] = load_cells(top + 1);
++        blue[0][1] = average2(load_cells(top), load_cells(top + 2));
++        red[1][0] = average2(load_cells(bottom - 1), load_cells(bottom + 1));
++        green[1][0] = load_cells(bottom);
++        blue[1][0] = average2(load_cells(top), load_cells(below));
++        red[1][1] = load_cells(bottom + 1);
++        green[1][1] = average4(load_cells(top + 1), load_cells(bottom),
++                               load_cells(bottom + 2), load_cells(below + 1));
++        blue[1][1] = average4(load_cells(top), load_cells(top + 2),
++                              load_cells(below), load_cells(below + 2));
++    } else {
++        red[0][0] = average2(load_cells(above), load_cells(bottom));
++        green[0][0] = load_cells(top);
++        blue[0][0] = average2(load_cells(top - 1), load_cells(top + 1));
++        red[0][1] = average4(load_cells(above), load_cells(above + 2),
++                             load_cells(bottom), load_cells(bottom + 2));
++        green[0][1] = average4(load_cells(above + 1), load_cells(top),
++                               load_cells(top + 2), load_cells(bottom + 1));
++        blue[0][1] = load_cells(top + 1);
++        red[1][0] = load_cells(bottom);
++        green[1][0] = average4(load_cells(top), load_cells(bottom - 1),
++                               load_cells(bottom + 1), load_cells(below));
++        blue[1][0] = average4(load_cells(top - 1), load_cells(top + 1),
++                              load_cells(below - 1), load_cells(below + 1));
++        red[1][1] = average2(load_cells(bottom), load_cells(bottom + 2));
++        green[1][1] = load_cells(bottom + 1);
++        blue[1][1] = average2(load_cells(top + 1), load_cells(below + 1));
++    }
++    BAYER_UNROLL2
++    for (int row = 0; row < 2; row++) {
++        BayerVector gray[2];
++        BAYER_UNROLL2
++        for (int column = 0; column < 2; column++) {
++            gray[column] = grayscale(red[row][column], green[row][column],
++                                      blue[row][column], red_weight, blue_weight);
++        }
++        store_cells(dst + row * dst_stride, gray[0], gray[1]);
++    }
++}
++
++#undef BAYER_UNROLL2

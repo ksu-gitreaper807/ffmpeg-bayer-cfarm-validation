@@ -1,0 +1,8 @@
+{'api': '0', 'pattern': '0', 'size': '640x480', 'baseline_ms': 0.679133, 'patched_ms': 0.554533, 'time_reduction_pct': 18.34692173697935, 'speedup': 1.2246935709867581}
+{'api': '0', 'pattern': '0', 'size': '1920x1080', 'baseline_ms': 4.479567, 'patched_ms': 3.636433, 'time_reduction_pct': 18.82177451526008, 'speedup': 1.231857427319574}
+{'api': '0', 'pattern': '1', 'size': '640x480', 'baseline_ms': 0.691733, 'patched_ms': 0.5529, 'time_reduction_pct': 20.070316147993527, 'speedup': 1.2510996563573886}
+{'api': '0', 'pattern': '1', 'size': '1920x1080', 'baseline_ms': 4.5755, 'patched_ms': 3.631767, 'time_reduction_pct': 20.62578953119878, 'speedup': 1.259855051273939}
+{'api': '0', 'pattern': '2', 'size': '640x480', 'baseline_ms': 0.678333, 'patched_ms': 0.5616, 'time_reduction_pct': 17.208804525211065, 'speedup': 1.207857905982906}
+{'api': '0', 'pattern': '2', 'size': '1920x1080', 'baseline_ms': 4.4823, 'patched_ms': 3.691833, 'time_reduction_pct': 17.635298842112313, 'speedup': 1.2141123393176236}
+{'api': '0', 'pattern': '3', 'size': '640x480', 'baseline_ms': 0.679433, 'patched_ms': 0.5625, 'time_reduction_pct': 17.210379831418255, 'speedup': 1.2078808888888888}
+{'api': '0', 'pattern': '3', 'size': '1920x1080', 'baseline_ms': 4.5047, 'patched_ms': 3.694067, 'time_reduction_pct': 17.995271605212327, 'speedup': 1.2194418780168308}

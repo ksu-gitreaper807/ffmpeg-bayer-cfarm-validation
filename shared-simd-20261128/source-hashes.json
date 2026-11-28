@@ -1,0 +1,6 @@
+{
+  "libswscale/bayer/grayscale.c": "6f9e90bb8bf3aacaab86f881569ff80d8430734118b0ead52c0ea7733c5e12f2",
+  "libswscale/bayer/grayscale_template.h": "70c065ed679c1bdd50547c3a72714085008621c41601998fa56c977f840270d5",
+  "libswscale/x86/bayer_gray.c": "9cf13d4ca509b201a18e924f24d4a96854285464637018a4a906ec2d80e3e4a1",
+  "libswscale/aarch64/bayer_gray.c": "cbffdfb4ce3f88ec998eb04ee803c1efe43ebb5a3a6e73b14b020acc979a9135"
+}

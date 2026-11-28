@@ -1,0 +1,5 @@
+CC	libswscale/aarch64/bayer_gray.o
+CC	libswscale/bayer/grayscale.o
+AR	libswscale/libswscale.a
+LD	libswscale/tests/bayer_gray
+LD	tests/checkasm/checkasm

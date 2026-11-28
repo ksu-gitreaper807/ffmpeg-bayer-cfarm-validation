@@ -1,0 +1,4395 @@
+--- !Passed
+Pass:            inline
+Name:            AlwaysInline
+DebugLoc:        { File: 'outputs/bayer-gray/middle-ground/grayscale_template.h', 
+                   Line: 21, Column: 9 }
+Function:        grayscale
+Args:
+  - String:          ''''
+  - Callee:          _mm256_srli_epi32
+  - String:          ''' inlined into '''
+  - Caller:          grayscale
+    DebugLoc:        { File: 'outputs/bayer-gray/middle-ground/grayscale_template.h', 
+                       Line: 18, Column: 0 }
+  - String:          ''''
+  - String:          ' with '
+  - String:          '(cost=always)'
+  - String:          ': '
+  - Reason:          always inline attribute
+  - String:          ' at callsite '
+  - String:          grayscale
+  - String:          ':'
+  - Line:            '6'
+  - String:          ':'
+  - Column:          '9'
+  - String:          ';'
+...
+--- !Passed
+Pass:            inline
+Name:            AlwaysInline
+DebugLoc:        { File: 'outputs/bayer-gray/middle-ground/grayscale_template.h', 
+                   Line: 6, Column: 12 }
+Function:        average2
+Args:
+  - String:          ''''
+  - Callee:          _mm256_srli_epi32
+  - String:          ''' inlined into '''
+  - Caller:          average2
+    DebugLoc:        { File: 'outputs/bayer-gray/middle-ground/grayscale_template.h', 
+                       Line: 5, Column: 0 }
+  - String:          ''''
+  - String:          ' with '
+  - String:          '(cost=always)'
+  - String:          ': '
+  - Reason:          always inline attribute
+  - String:          ' at callsite '
+  - String:          average2
+  - String:          ':'
+  - Line:            '2'
+  - String:          ':'
+  - Column:          '12'
+  - String:          ';'
+...
+--- !Passed
+Pass:            inline
+Name:            AlwaysInline
+DebugLoc:        { File: 'outputs/bayer-gray/middle-ground/grayscale_template.h', 
+                   Line: 12, Column: 12 }
+Function:        average4
+Args:
+  - String:          ''''
+  - Callee:          _mm256_srli_epi32
+  - String:          ''' inlined into '''
+  - Caller:          average4
+    DebugLoc:        { File: 'outputs/bayer-gray/middle-ground/grayscale_template.h', 
+                       Line: 11, Column: 0 }
+  - String:          ''''
+  - String:          ' with '
+  - String:          '(cost=always)'
+  - String:          ': '
+  - Reason:          always inline attribute
+  - String:          ' at callsite '
+  - String:          average4
+  - String:          ':'
+  - Line:            '3'
+  - String:          ':'
+  - Column:          '12'
+  - String:          ';'
+...
+--- !Passed
+Pass:            inline
+Name:            AlwaysInline
+DebugLoc:        { File: 'outputs/bayer-gray/middle-ground/grayscale_template.h', 
+                   Line: 24, Column: 14 }
+Function:        grayscale
+Args:
+  - String:          ''''
+  - Callee:          _mm256_add_epi32
+  - String:          ''' inlined into '''
+  - Caller:          grayscale
+    DebugLoc:        { File: 'outputs/bayer-gray/middle-ground/grayscale_template.h', 
+                       Line: 18, Column: 0 }
+  - String:          ''''
+  - String:          ' with '
+  - String:          '(cost=always)'
+  - String:          ': '
+  - Reason:          always inline attribute
+  - String:          ' at callsite '
+  - String:          grayscale
+  - String:          ':'
+  - Line:            '9'
+  - String:          ':'
+  - Column:          '14'
+  - String:          ';'
+...
+--- !Passed
+Pass:            inline
+Name:            AlwaysInline
+DebugLoc:        { File: 'outputs/bayer-gray/middle-ground/grayscale_template.h', 
+                   Line: 23, Column: 14 }
+Function:        grayscale
+Args:
+  - String:          ''''
+  - Callee:          _mm256_add_epi32
+  - String:          ''' inlined into '''
+  - Caller:          grayscale
+    DebugLoc:        { File: 'outputs/bayer-gray/middle-ground/grayscale_template.h', 
+                       Line: 18, Column: 0 }
+  - String:          ''''
+  - String:          ' with '
+  - String:          '(cost=always)'
+  - String:          ': '
+  - Reason:          always inline attribute
+  - String:          ' at callsite '
+  - String:          grayscale
+  - String:          ':'
+  - Line:            '8'
+  - String:          ':'
+  - Column:          '14'
+  - String:          ';'
+...
+--- !Passed
+Pass:            inline
+Name:            AlwaysInline
+DebugLoc:        { File: 'outputs/bayer-gray/middle-ground/grayscale_template.h', 
+                   Line: 22, Column: 14 }
+Function:        grayscale
+Args:
+  - String:          ''''
+  - Callee:          _mm256_add_epi32
+  - String:          ''' inlined into '''
+  - Caller:          grayscale
+    DebugLoc:        { File: 'outputs/bayer-gray/middle-ground/grayscale_template.h', 
+                       Line: 18, Column: 0 }
+  - String:          ''''
+  - String:          ' with '
+  - String:          '(cost=always)'
+  - String:          ': '
+  - Reason:          always inline attribute
+  - String:          ' at callsite '
+  - String:          grayscale
+  - String:          ':'
+  - Line:            '7'
+  - String:          ':'
+  - Column:          '14'
+  - String:          ';'
+...
+--- !Passed
+Pass:            inline
+Name:            AlwaysInline
+DebugLoc:        { File: 'outputs/bayer-gray/middle-ground/grayscale_template.h', 
+                   Line: 21, Column: 14 }
+Function:        grayscale
+Args:
+  - String:          ''''
+  - Callee:          _mm256_add_epi32
+  - String:          ''' inlined into '''
+  - Caller:          grayscale
+    DebugLoc:        { File: 'outputs/bayer-gray/middle-ground/grayscale_template.h', 
+                       Line: 18, Column: 0 }
+  - String:          ''''
+  - String:          ' with '
+  - String:          '(cost=always)'
+  - String:          ': '
+  - Reason:          always inline attribute
+  - String:          ' at callsite '
+  - String:          grayscale
+  - String:          ':'
+  - Line:            '6'
+  - String:          ':'
+  - Column:          '14'
+  - String:          ';'
+...
+--- !Passed
+Pass:            inline
+Name:            AlwaysInline
+DebugLoc:        { File: 'outputs/bayer-gray/middle-ground/grayscale_template.h', 
+                   Line: 20, Column: 21 }
+Function:        grayscale
+Args:
+  - String:          ''''
+  - Callee:          _mm256_add_epi32
+  - String:          ''' inlined into '''
+  - Caller:          grayscale
+    DebugLoc:        { File: 'outputs/bayer-gray/middle-ground/grayscale_template.h', 
+                       Line: 18, Column: 0 }
+  - String:          ''''
+  - String:          ' with '
+  - String:          '(cost=always)'
+  - String:          ': '
+  - Reason:          always inline attribute
+  - String:          ' at callsite '
+  - String:          grayscale
+  - String:          ':'
+  - Line:            '5'
+  - String:          ':'
+  - Column:          '21'
+  - String:          ';'
+...
+--- !Passed
+Pass:            inline
+Name:            AlwaysInline
+DebugLoc:        { File: 'outputs/bayer-gray/middle-ground/grayscale_template.h', 
+                   Line: 20, Column: 26 }
+Function:        grayscale
+Args:
+  - String:          ''''
+  - Callee:          _mm256_add_epi32
+  - String:          ''' inlined into '''
+  - Caller:          grayscale
+    DebugLoc:        { File: 'outputs/bayer-gray/middle-ground/grayscale_template.h', 
+                       Line: 18, Column: 0 }
+  - String:          ''''
+  - String:          ' with '
+  - String:          '(cost=always)'
+  - String:          ': '
+  - Reason:          always inline attribute
+  - String:          ' at callsite '
+  - String:          grayscale
+  - String:          ':'
+  - Line:            '5'
+  - String:          ':'
+  - Column:          '26'
+  - String:          ';'
+...
+--- !Passed
+Pass:            inline
+Name:            AlwaysInline
+DebugLoc:        { File: 'outputs/bayer-gray/middle-ground/grayscale_template.h', 
+                   Line: 6, Column: 17 }
+Function:        average2
+Args:
+  - String:          ''''
+  - Callee:          _mm256_add_epi32
+  - String:          ''' inlined into '''
+  - Caller:          average2
+    DebugLoc:        { File: 'outputs/bayer-gray/middle-ground/grayscale_template.h', 
+                       Line: 5, Column: 0 }
+  - String:          ''''
+  - String:          ' with '
+  - String:          '(cost=always)'
+  - String:          ': '
+  - Reason:          always inline attribute
+  - String:          ' at callsite '
+  - String:          average2
+  - String:          ':'
+  - Line:            '2'
+  - String:          ':'
+  - Column:          '17'
+  - String:          ';'
+...
+--- !Passed
+Pass:            inline
+Name:            AlwaysInline
+DebugLoc:        { File: 'outputs/bayer-gray/middle-ground/grayscale_template.h', 
+                   Line: 12, Column: 17 }
+Function:        average4
+Args:
+  - String:          ''''
+  - Callee:          _mm256_add_epi32
+  - String:          ''' inlined into '''
+  - Caller:          average4
+    DebugLoc:        { File: 'outputs/bayer-gray/middle-ground/grayscale_template.h', 
+                       Line: 11, Column: 0 }
+  - String:          ''''
+  - String:          ' with '
+  - String:          '(cost=always)'
+  - String:          ': '
+  - Reason:          always inline attribute
+  - String:          ' at callsite '
+  - String:          average4
+  - String:          ':'
+  - Line:            '3'
+  - String:          ':'
+  - Column:          '17'
+  - String:          ';'
+...
+--- !Passed
+Pass:            inline
+Name:            AlwaysInline
+DebugLoc:        { File: 'outputs/bayer-gray/middle-ground/grayscale_template.h', 
+                   Line: 12, Column: 34 }
+Function:        average4
+Args:
+  - String:          ''''
+  - Callee:          _mm256_add_epi32
+  - String:          ''' inlined into '''
+  - Caller:          average4
+    DebugLoc:        { File: 'outputs/bayer-gray/middle-ground/grayscale_template.h', 
+                       Line: 11, Column: 0 }
+  - String:          ''''
+  - String:          ' with '
+  - String:          '(cost=always)'
+  - String:          ': '
+  - Reason:          always inline attribute
+  - String:          ' at callsite '
+  - String:          average4
+  - String:          ':'
+  - Line:            '3'
+  - String:          ':'
+  - Column:          '34'
+  - String:          ';'
+...
+--- !Passed
+Pass:            inline
+Name:            AlwaysInline
+DebugLoc:        { File: 'outputs/bayer-gray/middle-ground/grayscale_template.h', 
+                   Line: 12, Column: 22 }
+Function:        average4
+Args:
+  - String:          ''''
+  - Callee:          _mm256_add_epi32
+  - String:          ''' inlined into '''
+  - Caller:          average4
+    DebugLoc:        { File: 'outputs/bayer-gray/middle-ground/grayscale_template.h', 
+                       Line: 11, Column: 0 }
+  - String:          ''''
+  - String:          ' with '
+  - String:          '(cost=always)'
+  - String:          ': '
+  - Reason:          always inline attribute
+  - String:          ' at callsite '
+  - String:          average4
+  - String:          ':'
+  - Line:            '3'
+  - String:          ':'
+  - Column:          '22'
+  - String:          ';'
+...
+--- !Passed
+Pass:            inline
+Name:            AlwaysInline
+DebugLoc:        { File: 'outputs/bayer-gray/middle-ground/x86.c', Line: 18, 
+                   Column: 27 }
+Function:        load_cells
+Args:
+  - String:          ''''
+  - Callee:          _mm_loadu_si128
+  - String:          ''' inlined into '''
+  - Caller:          load_cells
+    DebugLoc:        { File: 'outputs/bayer-gray/middle-ground/x86.c', 
+                       Line: 17, Column: 0 }
+  - String:          ''''
+  - String:          ' with '
+  - String:          '(cost=always)'
+  - String:          ': '
+  - Reason:          always inline attribute
+  - String:          ' at callsite '
+  - String:          load_cells
+  - String:          ':'
+  - Line:            '2'
+  - String:          ':'
+  - Column:          '27'
+  - String:          ';'
+...
+--- !Passed
+Pass:            inline
+Name:            AlwaysInline
+DebugLoc:        { File: 'outputs/bayer-gray/middle-ground/x86.c', Line: 19, 
+                   Column: 12 }
+Function:        load_cells
+Args:
+  - String:          ''''
+  - Callee:          _mm256_cvtepu16_epi32
+  - String:          ''' inlined into '''
+  - Caller:          load_cells
+    DebugLoc:        { File: 'outputs/bayer-gray/middle-ground/x86.c', 
+                       Line: 17, Column: 0 }
+  - String:          ''''
+  - String:          ' with '
+  - String:          '(cost=always)'
+  - String:          ': '
+  - Reason:          always inline attribute
+  - String:          ' at callsite '
+  - String:          load_cells
+  - String:          ':'
+  - Line:            '3'
+  - String:          ':'
+  - Column:          '12'
+  - String:          ';'
+...
+--- !Passed
+Pass:            inline
+Name:            AlwaysInline
+DebugLoc:        { File: 'outputs/bayer-gray/middle-ground/x86.c', Line: 19, 
+                   Column: 34 }
+Function:        load_cells
+Args:
+  - String:          ''''
+  - Callee:          _mm_and_si128
+  - String:          ''' inlined into '''
+  - Caller:          load_cells
+    DebugLoc:        { File: 'outputs/bayer-gray/middle-ground/x86.c', 
+                       Line: 17, Column: 0 }
+  - String:          ''''
+  - String:          ' with '
+  - String:          '(cost=always)'
+  - String:          ': '
+  - Reason:          always inline attribute
+  - String:          ' at callsite '
+  - String:          load_cells
+  - String:          ':'
+  - Line:            '3'
+  - String:          ':'
+  - Column:          '34'
+  - String:          ';'
+...
+--- !Passed
+Pass:            inline
+Name:            AlwaysInline
+DebugLoc:        { File: 'outputs/bayer-gray/middle-ground/x86.c', Line: 19, 
+                   Column: 55 }
+Function:        load_cells
+Args:
+  - String:          ''''
+  - Callee:          _mm_set1_epi16
+  - String:          ''' inlined into '''
+  - Caller:          load_cells
+    DebugLoc:        { File: 'outputs/bayer-gray/middle-ground/x86.c', 
+                       Line: 17, Column: 0 }
+  - String:          ''''
+  - String:          ' with '
+  - String:          '(cost=always)'
+  - String:          ': '
+  - Reason:          always inline attribute
+  - String:          ' at callsite '
+  - String:          load_cells
+  - String:          ':'
+  - Line:            '3'
+  - String:          ':'
+  - Column:          '55'
+  - String:          ';'
+...
+--- !Passed
+Pass:            inline
+Name:            AlwaysInline
+DebugLoc:        { File: 'outputs/bayer-gray/middle-ground/x86.c', Line: 19, 
+                   Column: 55 }
+Function:        load_cells
+Args:
+  - String:          ''''
+  - Callee:          _mm_set_epi16
+  - String:          ''' inlined into '''
+  - Caller:          load_cells
+    DebugLoc:        { File: 'outputs/bayer-gray/middle-ground/x86.c', 
+                       Line: 17, Column: 0 }
+  - String:          ''''
+  - String:          ' with '
+  - String:          '(cost=always)'
+  - String:          ': '
+  - Reason:          always inline attribute
+  - String:          ' at callsite '
+  - String:          load_cells
+  - String:          ':'
+  - Line:            '3'
+  - String:          ':'
+  - Column:          '55'
+  - String:          ';'
+...
+--- !Passed
+Pass:            inline
+Name:            AlwaysInline
+DebugLoc:        { File: 'outputs/bayer-gray/middle-ground/grayscale_template.h', 
+                   Line: 23, Column: 19 }
+Function:        grayscale
+Args:
+  - String:          ''''
+  - Callee:          _mm256_mullo_epi32
+  - String:          ''' inlined into '''
+  - Caller:          grayscale
+    DebugLoc:        { File: 'outputs/bayer-gray/middle-ground/grayscale_template.h', 
+                       Line: 18, Column: 0 }
+  - String:          ''''
+  - String:          ' with '
+  - String:          '(cost=always)'
+  - String:          ': '
+  - Reason:          always inline attribute
+  - String:          ' at callsite '
+  - String:          grayscale
+  - String:          ':'
+  - Line:            '8'
+  - String:          ':'
+  - Column:          '19'
+  - String:          ';'
+...
+--- !Passed
+Pass:            inline
+Name:            AlwaysInline
+DebugLoc:        { File: 'outputs/bayer-gray/middle-ground/grayscale_template.h', 
+                   Line: 20, Column: 75 }
+Function:        grayscale
+Args:
+  - String:          ''''
+  - Callee:          _mm256_mullo_epi32
+  - String:          ''' inlined into '''
+  - Caller:          grayscale
+    DebugLoc:        { File: 'outputs/bayer-gray/middle-ground/grayscale_template.h', 
+                       Line: 18, Column: 0 }
+  - String:          ''''
+  - String:          ' with '
+  - String:          '(cost=always)'
+  - String:          ': '
+  - Reason:          always inline attribute
+  - String:          ' at callsite '
+  - String:          grayscale
+  - String:          ':'
+  - Line:            '5'
+  - String:          ':'
+  - Column:          '75'
+  - String:          ';'
+...
+--- !Passed
+Pass:            inline
+Name:            AlwaysInline
+DebugLoc:        { File: 'outputs/bayer-gray/middle-ground/grayscale_template.h', 
+                   Line: 20, Column: 54 }
+Function:        grayscale
+Args:
+  - String:          ''''
+  - Callee:          _mm256_mullo_epi32
+  - String:          ''' inlined into '''
+  - Caller:          grayscale
+    DebugLoc:        { File: 'outputs/bayer-gray/middle-ground/grayscale_template.h', 
+                       Line: 18, Column: 0 }
+  - String:          ''''
+  - String:          ' with '
+  - String:          '(cost=always)'
+  - String:          ': '
+  - Reason:          always inline attribute
+  - String:          ' at callsite '
+  - String:          grayscale
+  - String:          ':'
+  - Line:            '5'
+  - String:          ':'
+  - Column:          '54'
+  - String:          ';'
+...
+--- !Passed
+Pass:            inline
+Name:            AlwaysInline
+DebugLoc:        { File: 'outputs/bayer-gray/middle-ground/grayscale_template.h', 
+                   Line: 20, Column: 31 }
+Function:        grayscale
+Args:
+  - String:          ''''
+  - Callee:          _mm256_mullo_epi32
+  - String:          ''' inlined into '''
+  - Caller:          grayscale
+    DebugLoc:        { File: 'outputs/bayer-gray/middle-ground/grayscale_template.h', 
+                       Line: 18, Column: 0 }
+  - String:          ''''
+  - String:          ' with '
+  - String:          '(cost=always)'
+  - String:          ': '
+  - Reason:          always inline attribute
+  - String:          ' at callsite '
+  - String:          grayscale
+  - String:          ':'
+  - Line:            '5'
+  - String:          ':'
+  - Column:          '31'
+  - String:          ';'
+...
+--- !Passed
+Pass:            inline
+Name:            AlwaysInline
+DebugLoc:        { File: 'outputs/bayer-gray/middle-ground/grayscale_template.h', 
+                   Line: 25, Column: 36 }
+Function:        grayscale
+Args:
+  - String:          ''''
+  - Callee:          _mm256_set1_epi32
+  - String:          ''' inlined into '''
+  - Caller:          grayscale
+    DebugLoc:        { File: 'outputs/bayer-gray/middle-ground/grayscale_template.h', 
+                       Line: 18, Column: 0 }
+  - String:          ''''
+  - String:          ' with '
+  - String:          '(cost=always)'
+  - String:          ': '
+  - Reason:          always inline attribute
+  - String:          ' at callsite '
+  - String:          grayscale
+  - String:          ':'
+  - Line:            '10'
+  - String:          ':'
+  - Column:          '36'
+  - String:          ';'
+...
+--- !Passed
+Pass:            inline
+Name:            AlwaysInline
+DebugLoc:        { File: 'outputs/bayer-gray/middle-ground/grayscale_template.h', 
+                   Line: 25, Column: 17 }
+Function:        grayscale
+Args:
+  - String:          ''''
+  - Callee:          _mm256_set1_epi32
+  - String:          ''' inlined into '''
+  - Caller:          grayscale
+    DebugLoc:        { File: 'outputs/bayer-gray/middle-ground/grayscale_template.h', 
+                       Line: 18, Column: 0 }
+  - String:          ''''
+  - String:          ' with '
+  - String:          '(cost=always)'
+  - String:          ': '
+  - Reason:          always inline attribute
+  - String:          ' at callsite '
+  - String:          grayscale
+  - String:          ':'
+  - Line:            '10'
+  - String:          ':'
+  - Column:          '17'
+  - String:          ';'
+...
+--- !Passed
+Pass:            inline
+Name:            AlwaysInline
+DebugLoc:        { File: 'outputs/bayer-gray/middle-ground/grayscale_template.h', 
+                   Line: 24, Column: 22 }
+Function:        grayscale
+Args:
+  - String:          ''''
+  - Callee:          _mm256_set1_epi32
+  - String:          ''' inlined into '''
+  - Caller:          grayscale
+    DebugLoc:        { File: 'outputs/bayer-gray/middle-ground/grayscale_template.h', 
+                       Line: 18, Column: 0 }
+  - String:          ''''
+  - String:          ' with '
+  - String:          '(cost=always)'
+  - String:          ': '
+  - Reason:          always inline attribute
+  - String:          ' at callsite '
+  - String:          grayscale
+  - String:          ':'
+  - Line:            '9'
+  - String:          ':'
+  - Column:          '22'
+  - String:          ';'
+...
+--- !Passed
+Pass:            inline
+Name:            AlwaysInline
+DebugLoc:        { File: 'outputs/bayer-gray/middle-ground/grayscale_template.h', 
+                   Line: 23, Column: 35 }
+Function:        grayscale
+Args:
+  - String:          ''''
+  - Callee:          _mm256_set1_epi32
+  - String:          ''' inlined into '''
+  - Caller:          grayscale
+    DebugLoc:        { File: 'outputs/bayer-gray/middle-ground/grayscale_template.h', 
+                       Line: 18, Column: 0 }
+  - String:          ''''
+  - String:          ' with '
+  - String:          '(cost=always)'
+  - String:          ': '
+  - Reason:          always inline attribute
+  - String:          ' at callsite '
+  - String:          grayscale
+  - String:          ':'
+  - Line:            '8'
+  - String:          ':'
+  - Column:          '35'
+  - String:          ';'
+...
+--- !Passed
+Pass:            inline
+Name:            AlwaysInline
+DebugLoc:        { File: 'outputs/bayer-gray/middle-ground/grayscale_template.h', 
+                   Line: 23, Column: 19 }
+Function:        grayscale
+Args:
+  - String:          ''''
+  - Callee:          _mm256_set1_epi32
+  - String:          ''' inlined into '''
+  - Caller:          grayscale
+    DebugLoc:        { File: 'outputs/bayer-gray/middle-ground/grayscale_template.h', 
+                       Line: 18, Column: 0 }
+  - String:          ''''
+  - String:          ' with '
+  - String:          '(cost=always)'
+  - String:          ': '
+  - Reason:          always inline attribute
+  - String:          ' at callsite '
+  - String:          grayscale
+  - String:          ':'
+  - Line:            '8'
+  - String:          ':'
+  - Column:          '19'
+  - String:          ';'
+...
+--- !Passed
+Pass:            inline
+Name:            AlwaysInline
+DebugLoc:        { File: 'outputs/bayer-gray/middle-ground/grayscale_template.h', 
+                   Line: 22, Column: 26 }
+Function:        grayscale
+Args:
+  - String:          ''''
+  - Callee:          _mm256_set1_epi32
+  - String:          ''' inlined into '''
+  - Caller:          grayscale
+    DebugLoc:        { File: 'outputs/bayer-gray/middle-ground/grayscale_template.h', 
+                       Line: 18, Column: 0 }
+  - String:          ''''
+  - String:          ' with '
+  - String:          '(cost=always)'
+  - String:          ': '
+  - Reason:          always inline attribute
+  - String:          ' at callsite '
+  - String:          grayscale
+  - String:          ':'
+  - Line:            '7'
+  - String:          ':'
+  - Column:          '26'
+  - String:          ';'
+...
+--- !Passed
+Pass:            inline
+Name:            AlwaysInline
+DebugLoc:        { File: 'outputs/bayer-gray/middle-ground/grayscale_template.h', 
+                   Line: 21, Column: 22 }
+Function:        grayscale
+Args:
+  - String:          ''''
+  - Callee:          _mm256_set1_epi32
+  - String:          ''' inlined into '''
+  - Caller:          grayscale
+    DebugLoc:        { File: 'outputs/bayer-gray/middle-ground/grayscale_template.h', 
+                       Line: 18, Column: 0 }
+  - String:          ''''
+  - String:          ' with '
+  - String:          '(cost=always)'
+  - String:          ': '
+  - Reason:          always inline attribute
+  - String:          ' at callsite '
+  - String:          grayscale
+  - String:          ':'
+  - Line:            '6'
+  - String:          ':'
+  - Column:          '22'
+  - String:          ';'
+...
+--- !Passed
+Pass:            inline
+Name:            AlwaysInline
+DebugLoc:        { File: 'outputs/bayer-gray/middle-ground/grayscale_template.h', 
+                   Line: 20, Column: 75 }
+Function:        grayscale
+Args:
+  - String:          ''''
+  - Callee:          _mm256_set1_epi32
+  - String:          ''' inlined into '''
+  - Caller:          grayscale
+    DebugLoc:        { File: 'outputs/bayer-gray/middle-ground/grayscale_template.h', 
+                       Line: 18, Column: 0 }
+  - String:          ''''
+  - String:          ' with '
+  - String:          '(cost=always)'
+  - String:          ': '
+  - Reason:          always inline attribute
+  - String:          ' at callsite '
+  - String:          grayscale
+  - String:          ':'
+  - Line:            '5'
+  - String:          ':'
+  - Column:          '75'
+  - String:          ';'
+...
+--- !Passed
+Pass:            inline
+Name:            AlwaysInline
+DebugLoc:        { File: 'outputs/bayer-gray/middle-ground/grayscale_template.h', 
+                   Line: 20, Column: 54 }
+Function:        grayscale
+Args:
+  - String:          ''''
+  - Callee:          _mm256_set1_epi32
+  - String:          ''' inlined into '''
+  - Caller:          grayscale
+    DebugLoc:        { File: 'outputs/bayer-gray/middle-ground/grayscale_template.h', 
+                       Line: 18, Column: 0 }
+  - String:          ''''
+  - String:          ' with '
+  - String:          '(cost=always)'
+  - String:          ': '
+  - Reason:          always inline attribute
+  - String:          ' at callsite '
+  - String:          grayscale
+  - String:          ':'
+  - Line:            '5'
+  - String:          ':'
+  - Column:          '54'
+  - String:          ';'
+...
+--- !Passed
+Pass:            inline
+Name:            AlwaysInline
+DebugLoc:        { File: 'outputs/bayer-gray/middle-ground/grayscale_template.h', 
+                   Line: 20, Column: 31 }
+Function:        grayscale
+Args:
+  - String:          ''''
+  - Callee:          _mm256_set1_epi32
+  - String:          ''' inlined into '''
+  - Caller:          grayscale
+    DebugLoc:        { File: 'outputs/bayer-gray/middle-ground/grayscale_template.h', 
+                       Line: 18, Column: 0 }
+  - String:          ''''
+  - String:          ' with '
+  - String:          '(cost=always)'
+  - String:          ': '
+  - Reason:          always inline attribute
+  - String:          ' at callsite '
+  - String:          grayscale
+  - String:          ':'
+  - Line:            '5'
+  - String:          ':'
+  - Column:          '31'
+  - String:          ';'
+...
+--- !Passed
+Pass:            inline
+Name:            AlwaysInline
+DebugLoc:        { File: 'outputs/bayer-gray/middle-ground/grayscale_template.h', 
+                   Line: 25, Column: 28 }
+Function:        grayscale
+Args:
+  - String:          ''''
+  - Callee:          _mm256_min_epi32
+  - String:          ''' inlined into '''
+  - Caller:          grayscale
+    DebugLoc:        { File: 'outputs/bayer-gray/middle-ground/grayscale_template.h', 
+                       Line: 18, Column: 0 }
+  - String:          ''''
+  - String:          ' with '
+  - String:          '(cost=always)'
+  - String:          ': '
+  - Reason:          always inline attribute
+  - String:          ' at callsite '
+  - String:          grayscale
+  - String:          ':'
+  - Line:            '10'
+  - String:          ':'
+  - Column:          '28'
+  - String:          ';'
+...
+--- !Passed
+Pass:            inline
+Name:            AlwaysInline
+DebugLoc:        { File: 'outputs/bayer-gray/middle-ground/grayscale_template.h', 
+                   Line: 22, Column: 9 }
+Function:        grayscale
+Args:
+  - String:          ''''
+  - Callee:          _mm256_min_epi32
+  - String:          ''' inlined into '''
+  - Caller:          grayscale
+    DebugLoc:        { File: 'outputs/bayer-gray/middle-ground/grayscale_template.h', 
+                       Line: 18, Column: 0 }
+  - String:          ''''
+  - String:          ' with '
+  - String:          '(cost=always)'
+  - String:          ': '
+  - Reason:          always inline attribute
+  - String:          ' at callsite '
+  - String:          grayscale
+  - String:          ':'
+  - Line:            '7'
+  - String:          ':'
+  - Column:          '9'
+  - String:          ';'
+...
+--- !Passed
+Pass:            inline
+Name:            AlwaysInline
+DebugLoc:        { File: 'outputs/bayer-gray/middle-ground/grayscale_template.h', 
+                   Line: 24, Column: 9 }
+Function:        grayscale
+Args:
+  - String:          ''''
+  - Callee:          _mm256_srai_epi32
+  - String:          ''' inlined into '''
+  - Caller:          grayscale
+    DebugLoc:        { File: 'outputs/bayer-gray/middle-ground/grayscale_template.h', 
+                       Line: 18, Column: 0 }
+  - String:          ''''
+  - String:          ' with '
+  - String:          '(cost=always)'
+  - String:          ': '
+  - Reason:          always inline attribute
+  - String:          ' at callsite '
+  - String:          grayscale
+  - String:          ':'
+  - Line:            '9'
+  - String:          ':'
+  - Column:          '9'
+  - String:          ';'
+...
+--- !Passed
+Pass:            inline
+Name:            AlwaysInline
+DebugLoc:        { File: 'outputs/bayer-gray/middle-ground/grayscale_template.h', 
+                   Line: 23, Column: 9 }
+Function:        grayscale
+Args:
+  - String:          ''''
+  - Callee:          _mm256_srai_epi32
+  - String:          ''' inlined into '''
+  - Caller:          grayscale
+    DebugLoc:        { File: 'outputs/bayer-gray/middle-ground/grayscale_template.h', 
+                       Line: 18, Column: 0 }
+  - String:          ''''
+  - String:          ' with '
+  - String:          '(cost=always)'
+  - String:          ': '
+  - Reason:          always inline attribute
+  - String:          ' at callsite '
+  - String:          grayscale
+  - String:          ':'
+  - Line:            '8'
+  - String:          ':'
+  - Column:          '9'
+  - String:          ';'
+...
+--- !Passed
+Pass:            inline
+Name:            AlwaysInline
+DebugLoc:        { File: 'outputs/bayer-gray/middle-ground/grayscale_template.h', 
+                   Line: 25, Column: 12 }
+Function:        grayscale
+Args:
+  - String:          ''''
+  - Callee:          _mm256_max_epi32
+  - String:          ''' inlined into '''
+  - Caller:          grayscale
+    DebugLoc:        { File: 'outputs/bayer-gray/middle-ground/grayscale_template.h', 
+                       Line: 18, Column: 0 }
+  - String:          ''''
+  - String:          ' with '
+  - String:          '(cost=always)'
+  - String:          ': '
+  - Reason:          always inline attribute
+  - String:          ' at callsite '
+  - String:          grayscale
+  - String:          ':'
+  - Line:            '10'
+  - String:          ':'
+  - Column:          '12'
+  - String:          ';'
+...
+--- !Passed
+Pass:            inline
+Name:            AlwaysInline
+DebugLoc:        { File: 'outputs/bayer-gray/middle-ground/grayscale_template.h', 
+                   Line: 20, Column: 31 }
+Function:        grayscale
+Args:
+  - String:          ''''
+  - Callee:          _mm256_set_epi32
+  - String:          ''' inlined into '''
+  - Caller:          grayscale
+    DebugLoc:        { File: 'outputs/bayer-gray/middle-ground/grayscale_template.h', 
+                       Line: 18, Column: 0 }
+  - String:          ''''
+  - String:          ' with '
+  - String:          '(cost=always)'
+  - String:          ': '
+  - Reason:          always inline attribute
+  - String:          ' at callsite '
+  - String:          grayscale
+  - String:          ':'
+  - Line:            '5'
+  - String:          ':'
+  - Column:          '31'
+  - String:          ';'
+...
+--- !Passed
+Pass:            inline
+Name:            AlwaysInline
+DebugLoc:        { File: 'outputs/bayer-gray/middle-ground/grayscale_template.h', 
+                   Line: 20, Column: 54 }
+Function:        grayscale
+Args:
+  - String:          ''''
+  - Callee:          _mm256_set_epi32
+  - String:          ''' inlined into '''
+  - Caller:          grayscale
+    DebugLoc:        { File: 'outputs/bayer-gray/middle-ground/grayscale_template.h', 
+                       Line: 18, Column: 0 }
+  - String:          ''''
+  - String:          ' with '
+  - String:          '(cost=always)'
+  - String:          ': '
+  - Reason:          always inline attribute
+  - String:          ' at callsite '
+  - String:          grayscale
+  - String:          ':'
+  - Line:            '5'
+  - String:          ':'
+  - Column:          '54'
+  - String:          ';'
+...
+--- !Passed
+Pass:            inline
+Name:            AlwaysInline
+DebugLoc:        { File: 'outputs/bayer-gray/middle-ground/grayscale_template.h', 
+                   Line: 20, Column: 75 }
+Function:        grayscale
+Args:
+  - String:          ''''
+  - Callee:          _mm256_set_epi32
+  - String:          ''' inlined into '''
+  - Caller:          grayscale
+    DebugLoc:        { File: 'outputs/bayer-gray/middle-ground/grayscale_template.h', 
+                       Line: 18, Column: 0 }
+  - String:          ''''
+  - String:          ' with '
+  - String:          '(cost=always)'
+  - String:          ': '
+  - Reason:          always inline attribute
+  - String:          ' at callsite '
+  - String:          grayscale
+  - String:          ':'
+  - Line:            '5'
+  - String:          ':'
+  - Column:          '75'
+  - String:          ';'
+...
+--- !Passed
+Pass:            inline
+Name:            AlwaysInline
+DebugLoc:        { File: 'outputs/bayer-gray/middle-ground/grayscale_template.h', 
+                   Line: 21, Column: 22 }
+Function:        grayscale
+Args:
+  - String:          ''''
+  - Callee:          _mm256_set_epi32
+  - String:          ''' inlined into '''
+  - Caller:          grayscale
+    DebugLoc:        { File: 'outputs/bayer-gray/middle-ground/grayscale_template.h', 
+                       Line: 18, Column: 0 }
+  - String:          ''''
+  - String:          ' with '
+  - String:          '(cost=always)'
+  - String:          ': '
+  - Reason:          always inline attribute
+  - String:          ' at callsite '
+  - String:          grayscale
+  - String:          ':'
+  - Line:            '6'
+  - String:          ':'
+  - Column:          '22'
+  - String:          ';'
+...
+--- !Passed
+Pass:            inline
+Name:            AlwaysInline
+DebugLoc:        { File: 'outputs/bayer-gray/middle-ground/grayscale_template.h', 
+                   Line: 22, Column: 26 }
+Function:        grayscale
+Args:
+  - String:          ''''
+  - Callee:          _mm256_set_epi32
+  - String:          ''' inlined into '''
+  - Caller:          grayscale
+    DebugLoc:        { File: 'outputs/bayer-gray/middle-ground/grayscale_template.h', 
+                       Line: 18, Column: 0 }
+  - String:          ''''
+  - String:          ' with '
+  - String:          '(cost=always)'
+  - String:          ': '
+  - Reason:          always inline attribute
+  - String:          ' at callsite '
+  - String:          grayscale
+  - String:          ':'
+  - Line:            '7'
+  - String:          ':'
+  - Column:          '26'
+  - String:          ';'
+...
+--- !Passed
+Pass:            inline
+Name:            AlwaysInline
+DebugLoc:        { File: 'outputs/bayer-gray/middle-ground/grayscale_template.h', 
+                   Line: 23, Column: 19 }
+Function:        grayscale
+Args:
+  - String:          ''''
+  - Callee:          _mm256_set_epi32
+  - String:          ''' inlined into '''
+  - Caller:          grayscale
+    DebugLoc:        { File: 'outputs/bayer-gray/middle-ground/grayscale_template.h', 
+                       Line: 18, Column: 0 }
+  - String:          ''''
+  - String:          ' with '
+  - String:          '(cost=always)'
+  - String:          ': '
+  - Reason:          always inline attribute
+  - String:          ' at callsite '
+  - String:          grayscale
+  - String:          ':'
+  - Line:            '8'
+  - String:          ':'
+  - Column:          '19'
+  - String:          ';'
+...
+--- !Passed
+Pass:            inline
+Name:            AlwaysInline
+DebugLoc:        { File: 'outputs/bayer-gray/middle-ground/grayscale_template.h', 
+                   Line: 23, Column: 35 }
+Function:        grayscale
+Args:
+  - String:          ''''
+  - Callee:          _mm256_set_epi32
+  - String:          ''' inlined into '''
+  - Caller:          grayscale
+    DebugLoc:        { File: 'outputs/bayer-gray/middle-ground/grayscale_template.h', 
+                       Line: 18, Column: 0 }
+  - String:          ''''
+  - String:          ' with '
+  - String:          '(cost=always)'
+  - String:          ': '
+  - Reason:          always inline attribute
+  - String:          ' at callsite '
+  - String:          grayscale
+  - String:          ':'
+  - Line:            '8'
+  - String:          ':'
+  - Column:          '35'
+  - String:          ';'
+...
+--- !Passed
+Pass:            inline
+Name:            AlwaysInline
+DebugLoc:        { File: 'outputs/bayer-gray/middle-ground/grayscale_template.h', 
+                   Line: 24, Column: 22 }
+Function:        grayscale
+Args:
+  - String:          ''''
+  - Callee:          _mm256_set_epi32
+  - String:          ''' inlined into '''
+  - Caller:          grayscale
+    DebugLoc:        { File: 'outputs/bayer-gray/middle-ground/grayscale_template.h', 
+                       Line: 18, Column: 0 }
+  - String:          ''''
+  - String:          ' with '
+  - String:          '(cost=always)'
+  - String:          ': '
+  - Reason:          always inline attribute
+  - String:          ' at callsite '
+  - String:          grayscale
+  - String:          ':'
+  - Line:            '9'
+  - String:          ':'
+  - Column:          '22'
+  - String:          ';'
+...
+--- !Passed
+Pass:            inline
+Name:            AlwaysInline
+DebugLoc:        { File: 'outputs/bayer-gray/middle-ground/grayscale_template.h', 
+                   Line: 25, Column: 17 }
+Function:        grayscale
+Args:
+  - String:          ''''
+  - Callee:          _mm256_set_epi32
+  - String:          ''' inlined into '''
+  - Caller:          grayscale
+    DebugLoc:        { File: 'outputs/bayer-gray/middle-ground/grayscale_template.h', 
+                       Line: 18, Column: 0 }
+  - String:          ''''
+  - String:          ' with '
+  - String:          '(cost=always)'
+  - String:          ': '
+  - Reason:          always inline attribute
+  - String:          ' at callsite '
+  - String:          grayscale
+  - String:          ':'
+  - Line:            '10'
+  - String:          ':'
+  - Column:          '17'
+  - String:          ';'
+...
+--- !Passed
+Pass:            inline
+Name:            AlwaysInline
+DebugLoc:        { File: 'outputs/bayer-gray/middle-ground/grayscale_template.h', 
+                   Line: 25, Column: 36 }
+Function:        grayscale
+Args:
+  - String:          ''''
+  - Callee:          _mm256_set_epi32
+  - String:          ''' inlined into '''
+  - Caller:          grayscale
+    DebugLoc:        { File: 'outputs/bayer-gray/middle-ground/grayscale_template.h', 
+                       Line: 18, Column: 0 }
+  - String:          ''''
+  - String:          ' with '
+  - String:          '(cost=always)'
+  - String:          ': '
+  - Reason:          always inline attribute
+  - String:          ' at callsite '
+  - String:          grayscale
+  - String:          ':'
+  - Line:            '10'
+  - String:          ':'
+  - Column:          '36'
+  - String:          ';'
+...
+--- !Passed
+Pass:            inline
+Name:            AlwaysInline
+DebugLoc:        { File: 'outputs/bayer-gray/middle-ground/x86.c', Line: 36, 
+                   Column: 21 }
+Function:        store_cells
+Args:
+  - String:          ''''
+  - Callee:          _mm_packus_epi32
+  - String:          ''' inlined into '''
+  - Caller:          store_cells
+    DebugLoc:        { File: 'outputs/bayer-gray/middle-ground/x86.c', 
+                       Line: 23, Column: 0 }
+  - String:          ''''
+  - String:          ' with '
+  - String:          '(cost=always)'
+  - String:          ': '
+  - Reason:          always inline attribute
+  - String:          ' at callsite '
+  - String:          store_cells
+  - String:          ':'
+  - Line:            '14'
+  - String:          ':'
+  - Column:          '21'
+  - String:          ';'
+...
+--- !Passed
+Pass:            inline
+Name:            AlwaysInline
+DebugLoc:        { File: 'outputs/bayer-gray/middle-ground/x86.c', Line: 34, 
+                   Column: 22 }
+Function:        store_cells
+Args:
+  - String:          ''''
+  - Callee:          _mm_packus_epi32
+  - String:          ''' inlined into '''
+  - Caller:          store_cells
+    DebugLoc:        { File: 'outputs/bayer-gray/middle-ground/x86.c', 
+                       Line: 23, Column: 0 }
+  - String:          ''''
+  - String:          ' with '
+  - String:          '(cost=always)'
+  - String:          ': '
+  - Reason:          always inline attribute
+  - String:          ' at callsite '
+  - String:          store_cells
+  - String:          ':'
+  - Line:            '12'
+  - String:          ':'
+  - Column:          '22'
+  - String:          ';'
+...
+--- !Passed
+Pass:            inline
+Name:            AlwaysInline
+DebugLoc:        { File: 'outputs/bayer-gray/middle-ground/x86.c', Line: 36, 
+                   Column: 38 }
+Function:        store_cells
+Args:
+  - String:          ''''
+  - Callee:          _mm256_castsi256_si128
+  - String:          ''' inlined into '''
+  - Caller:          store_cells
+    DebugLoc:        { File: 'outputs/bayer-gray/middle-ground/x86.c', 
+                       Line: 23, Column: 0 }
+  - String:          ''''
+  - String:          ' with '
+  - String:          '(cost=always)'
+  - String:          ': '
+  - Reason:          always inline attribute
+  - String:          ' at callsite '
+  - String:          store_cells
+  - String:          ':'
+  - Line:            '14'
+  - String:          ':'
+  - Column:          '38'
+  - String:          ';'
+...
+--- !Passed
+Pass:            inline
+Name:            AlwaysInline
+DebugLoc:        { File: 'outputs/bayer-gray/middle-ground/x86.c', Line: 34, 
+                   Column: 39 }
+Function:        store_cells
+Args:
+  - String:          ''''
+  - Callee:          _mm256_castsi256_si128
+  - String:          ''' inlined into '''
+  - Caller:          store_cells
+    DebugLoc:        { File: 'outputs/bayer-gray/middle-ground/x86.c', 
+                       Line: 23, Column: 0 }
+  - String:          ''''
+  - String:          ' with '
+  - String:          '(cost=always)'
+  - String:          ': '
+  - Reason:          always inline attribute
+  - String:          ' at callsite '
+  - String:          store_cells
+  - String:          ':'
+  - Line:            '12'
+  - String:          ':'
+  - Column:          '39'
+  - String:          ';'
+...
+--- !Passed
+Pass:            inline
+Name:            AlwaysInline
+DebugLoc:        { File: 'outputs/bayer-gray/middle-ground/x86.c', Line: 38, 
+                   Column: 21 }
+Function:        store_cells
+Args:
+  - String:          ''''
+  - Callee:          _mm_packus_epi16
+  - String:          ''' inlined into '''
+  - Caller:          store_cells
+    DebugLoc:        { File: 'outputs/bayer-gray/middle-ground/x86.c', 
+                       Line: 23, Column: 0 }
+  - String:          ''''
+  - String:          ' with '
+  - String:          '(cost=always)'
+  - String:          ': '
+  - Reason:          always inline attribute
+  - String:          ' at callsite '
+  - String:          store_cells
+  - String:          ':'
+  - Line:            '16'
+  - String:          ':'
+  - Column:          '21'
+  - String:          ';'
+...
+--- !Passed
+Pass:            inline
+Name:            AlwaysInline
+DebugLoc:        { File: 'outputs/bayer-gray/middle-ground/x86.c', Line: 39, 
+                   Column: 5 }
+Function:        store_cells
+Args:
+  - String:          ''''
+  - Callee:          _mm_storeu_si128
+  - String:          ''' inlined into '''
+  - Caller:          store_cells
+    DebugLoc:        { File: 'outputs/bayer-gray/middle-ground/x86.c', 
+                       Line: 23, Column: 0 }
+  - String:          ''''
+  - String:          ' with '
+  - String:          '(cost=always)'
+  - String:          ': '
+  - Reason:          always inline attribute
+  - String:          ' at callsite '
+  - String:          store_cells
+  - String:          ':'
+  - Line:            '17'
+  - String:          ':'
+  - Column:          '5'
+  - String:          ';'
+...
+--- !Passed
+Pass:            inline
+Name:            AlwaysInline
+DebugLoc:        { File: 'outputs/bayer-gray/middle-ground/x86.c', Line: 39, 
+                   Column: 38 }
+Function:        store_cells
+Args:
+  - String:          ''''
+  - Callee:          _mm_unpacklo_epi8
+  - String:          ''' inlined into '''
+  - Caller:          store_cells
+    DebugLoc:        { File: 'outputs/bayer-gray/middle-ground/x86.c', 
+                       Line: 23, Column: 0 }
+  - String:          ''''
+  - String:          ' with '
+  - String:          '(cost=always)'
+  - String:          ': '
+  - Reason:          always inline attribute
+  - String:          ' at callsite '
+  - String:          store_cells
+  - String:          ':'
+  - Line:            '17'
+  - String:          ':'
+  - Column:          '38'
+  - String:          ';'
+...
+--- !Passed
+Pass:            argpromotion
+Name:            ArgumentPromoted
+DebugLoc:        { File: 'outputs/bayer-gray/middle-ground/x86.c', Line: 17, 
+                   Column: 0 }
+Function:        load_cells
+Args:
+  - String:          'promoting argument '
+  - ArgName:         ''
+  - String:          '('
+  - ArgIndex:        '0'
+  - String:          ')'
+  - String:          ' to pass by value'
+...
+--- !Passed
+Pass:            argpromotion
+Name:            ArgumentPromoted
+DebugLoc:        { File: 'outputs/bayer-gray/middle-ground/grayscale_template.h', 
+                   Line: 11, Column: 0 }
+Function:        average4
+Args:
+  - String:          'promoting argument '
+  - ArgName:         ''
+  - String:          '('
+  - ArgIndex:        '0'
+  - String:          ')'
+  - String:          ' to pass by value'
+...
+--- !Passed
+Pass:            argpromotion
+Name:            ArgumentPromoted
+DebugLoc:        { File: 'outputs/bayer-gray/middle-ground/grayscale_template.h', 
+                   Line: 11, Column: 0 }
+Function:        average4
+Args:
+  - String:          'promoting argument '
+  - ArgName:         ''
+  - String:          '('
+  - ArgIndex:        '1'
+  - String:          ')'
+  - String:          ' to pass by value'
+...
+--- !Passed
+Pass:            argpromotion
+Name:            ArgumentPromoted
+DebugLoc:        { File: 'outputs/bayer-gray/middle-ground/grayscale_template.h', 
+                   Line: 11, Column: 0 }
+Function:        average4
+Args:
+  - String:          'promoting argument '
+  - ArgName:         ''
+  - String:          '('
+  - ArgIndex:        '2'
+  - String:          ')'
+  - String:          ' to pass by value'
+...
+--- !Passed
+Pass:            argpromotion
+Name:            ArgumentPromoted
+DebugLoc:        { File: 'outputs/bayer-gray/middle-ground/grayscale_template.h', 
+                   Line: 11, Column: 0 }
+Function:        average4
+Args:
+  - String:          'promoting argument '
+  - ArgName:         ''
+  - String:          '('
+  - ArgIndex:        '3'
+  - String:          ')'
+  - String:          ' to pass by value'
+...
+--- !Passed
+Pass:            argpromotion
+Name:            ArgumentPromoted
+DebugLoc:        { File: 'outputs/bayer-gray/middle-ground/grayscale_template.h', 
+                   Line: 5, Column: 0 }
+Function:        average2
+Args:
+  - String:          'promoting argument '
+  - ArgName:         ''
+  - String:          '('
+  - ArgIndex:        '0'
+  - String:          ')'
+  - String:          ' to pass by value'
+...
+--- !Passed
+Pass:            argpromotion
+Name:            ArgumentPromoted
+DebugLoc:        { File: 'outputs/bayer-gray/middle-ground/grayscale_template.h', 
+                   Line: 5, Column: 0 }
+Function:        average2
+Args:
+  - String:          'promoting argument '
+  - ArgName:         ''
+  - String:          '('
+  - ArgIndex:        '1'
+  - String:          ')'
+  - String:          ' to pass by value'
+...
+--- !Passed
+Pass:            argpromotion
+Name:            ArgumentPromoted
+DebugLoc:        { File: 'outputs/bayer-gray/middle-ground/x86.c', Line: 23, 
+                   Column: 0 }
+Function:        store_cells
+Args:
+  - String:          'promoting argument '
+  - ArgName:         ''
+  - String:          '('
+  - ArgIndex:        '1'
+  - String:          ')'
+  - String:          ' to pass by value'
+...
+--- !Passed
+Pass:            argpromotion
+Name:            ArgumentPromoted
+DebugLoc:        { File: 'outputs/bayer-gray/middle-ground/x86.c', Line: 23, 
+                   Column: 0 }
+Function:        store_cells
+Args:
+  - String:          'promoting argument '
+  - ArgName:         ''
+  - String:          '('
+  - ArgIndex:        '2'
+  - String:          ')'
+  - String:          ' to pass by value'
+...
+--- !Passed
+Pass:            argpromotion
+Name:            ArgumentPromoted
+DebugLoc:        { File: 'outputs/bayer-gray/middle-ground/grayscale_template.h', 
+                   Line: 18, Column: 0 }
+Function:        grayscale
+Args:
+  - String:          'promoting argument '
+  - ArgName:         ''
+  - String:          '('
+  - ArgIndex:        '0'
+  - String:          ')'
+  - String:          ' to pass by value'
+...
+--- !Passed
+Pass:            argpromotion
+Name:            ArgumentPromoted
+DebugLoc:        { File: 'outputs/bayer-gray/middle-ground/grayscale_template.h', 
+                   Line: 18, Column: 0 }
+Function:        grayscale
+Args:
+  - String:          'promoting argument '
+  - ArgName:         ''
+  - String:          '('
+  - ArgIndex:        '1'
+  - String:          ')'
+  - String:          ' to pass by value'
+...
+--- !Passed
+Pass:            argpromotion
+Name:            ArgumentPromoted
+DebugLoc:        { File: 'outputs/bayer-gray/middle-ground/grayscale_template.h', 
+                   Line: 18, Column: 0 }
+Function:        grayscale
+Args:
+  - String:          'promoting argument '
+  - ArgName:         ''
+  - String:          '('
+  - ArgIndex:        '2'
+  - String:          ')'
+  - String:          ' to pass by value'
+...
+--- !Passed
+Pass:            inline
+Name:            Inlined
+DebugLoc:        { File: 'outputs/bayer-gray/middle-ground/grayscale_template.h', 
+                   Line: 39, Column: 30 }
+Function:        candidate_block
+Args:
+  - String:          ''''
+  - Callee:          load_cells
+    DebugLoc:        { File: 'outputs/bayer-gray/middle-ground/x86.c', 
+                       Line: 17, Column: 0 }
+  - String:          ''' inlined into '''
+  - Caller:          candidate_block
+    DebugLoc:        { File: 'outputs/bayer-gray/middle-ground/grayscale_template.h', 
+                       Line: 30, Column: 0 }
+  - String:          ''''
+  - String:          ' with '
+  - String:          '(cost='
+  - Cost:            '-25'
+  - String:          ', threshold='
+  - Threshold:       '974'
+  - String:          ')'
+  - String:          ' at callsite '
+  - String:          candidate_block
+  - String:          ':'
+  - Line:            '11'
+  - String:          ':'
+  - Column:          '30'
+  - String:          ';'
+...
+--- !Passed
+Pass:            inline
+Name:            Inlined
+DebugLoc:        { File: 'outputs/bayer-gray/middle-ground/grayscale_template.h', 
+                   Line: 39, Column: 53 }
+Function:        candidate_block
+Args:
+  - String:          ''''
+  - Callee:          load_cells
+    DebugLoc:        { File: 'outputs/bayer-gray/middle-ground/x86.c', 
+                       Line: 17, Column: 0 }
+  - String:          ''' inlined into '''
+  - Caller:          candidate_block
+    DebugLoc:        { File: 'outputs/bayer-gray/middle-ground/grayscale_template.h', 
+                       Line: 30, Column: 0 }
+  - String:          ''''
+  - String:          ' with '
+  - String:          '(cost='
+  - Cost:            '-25'
+  - String:          ', threshold='
+  - Threshold:       '974'
+  - String:          ')'
+  - String:          ' at callsite '
+  - String:          candidate_block
+  - String:          ':'
+  - Line:            '11'
+  - String:          ':'
+  - Column:          '53'
+  - String:          ';'
+...
+--- !Passed
+Pass:            inline
+Name:            Inlined
+DebugLoc:        { File: 'outputs/bayer-gray/middle-ground/grayscale_template.h', 
+                   Line: 40, Column: 30 }
+Function:        candidate_block
+Args:
+  - String:          ''''
+  - Callee:          load_cells
+    DebugLoc:        { File: 'outputs/bayer-gray/middle-ground/x86.c', 
+                       Line: 17, Column: 0 }
+  - String:          ''' inlined into '''
+  - Caller:          candidate_block
+    DebugLoc:        { File: 'outputs/bayer-gray/middle-ground/grayscale_template.h', 
+                       Line: 30, Column: 0 }
+  - String:          ''''
+  - String:          ' with '
+  - String:          '(cost='
+  - Cost:            '-25'
+  - String:          ', threshold='
+  - Threshold:       '974'
+  - String:          ')'
+  - String:          ' at callsite '
+  - String:          candidate_block
+  - String:          ':'
+  - Line:            '12'
+  - String:          ':'
+  - Column:          '30'
+  - String:          ';'
+...
+--- !Passed
+Pass:            inline
+Name:            Inlined
+DebugLoc:        { File: 'outputs/bayer-gray/middle-ground/grayscale_template.h', 
+                   Line: 40, Column: 54 }
+Function:        candidate_block
+Args:
+  - String:          ''''
+  - Callee:          load_cells
+    DebugLoc:        { File: 'outputs/bayer-gray/middle-ground/x86.c', 
+                       Line: 17, Column: 0 }
+  - String:          ''' inlined into '''
+  - Caller:          candidate_block
+    DebugLoc:        { File: 'outputs/bayer-gray/middle-ground/grayscale_template.h', 
+                       Line: 30, Column: 0 }
+  - String:          ''''
+  - String:          ' with '
+  - String:          '(cost='
+  - Cost:            '-25'
+  - String:          ', threshold='
+  - Threshold:       '974'
+  - String:          ')'
+  - String:          ' at callsite '
+  - String:          candidate_block
+  - String:          ':'
+  - Line:            '12'
+  - String:          ':'
+  - Column:          '54'
+  - String:          ';'
+...
+--- !Passed
+Pass:            inline
+Name:            Inlined
+DebugLoc:        { File: 'outputs/bayer-gray/middle-ground/grayscale_template.h', 
+                   Line: 39, Column: 21 }
+Function:        candidate_block
+Args:
+  - String:          ''''
+  - Callee:          average4
+    DebugLoc:        { File: 'outputs/bayer-gray/middle-ground/grayscale_template.h', 
+                       Line: 11, Column: 0 }
+  - String:          ''' inlined into '''
+  - Caller:          candidate_block
+    DebugLoc:        { File: 'outputs/bayer-gray/middle-ground/grayscale_template.h', 
+                       Line: 30, Column: 0 }
+  - String:          ''''
+  - String:          ' with '
+  - String:          '(cost='
+  - Cost:            '-30'
+  - String:          ', threshold='
+  - Threshold:       '974'
+  - String:          ')'
+  - String:          ' at callsite '
+  - String:          candidate_block
+  - String:          ':'
+  - Line:            '11'
+  - String:          ':'
+  - Column:          '21'
+  - String:          ';'
+...
+--- !Passed
+Pass:            inline
+Name:            Inlined
+DebugLoc:        { File: 'outputs/bayer-gray/middle-ground/grayscale_template.h', 
+                   Line: 41, Column: 32 }
+Function:        candidate_block
+Args:
+  - String:          ''''
+  - Callee:          load_cells
+    DebugLoc:        { File: 'outputs/bayer-gray/middle-ground/x86.c', 
+                       Line: 17, Column: 0 }
+  - String:          ''' inlined into '''
+  - Caller:          candidate_block
+    DebugLoc:        { File: 'outputs/bayer-gray/middle-ground/grayscale_template.h', 
+                       Line: 30, Column: 0 }
+  - String:          ''''
+  - String:          ' with '
+  - String:          '(cost='
+  - Cost:            '-25'
+  - String:          ', threshold='
+  - Threshold:       '974'
+  - String:          ')'
+  - String:          ' at callsite '
+  - String:          candidate_block
+  - String:          ':'
+  - Line:            '13'
+  - String:          ':'
+  - Column:          '32'
+  - String:          ';'
+...
+--- !Passed
+Pass:            inline
+Name:            Inlined
+DebugLoc:        { File: 'outputs/bayer-gray/middle-ground/grayscale_template.h', 
+                   Line: 41, Column: 51 }
+Function:        candidate_block
+Args:
+  - String:          ''''
+  - Callee:          load_cells
+    DebugLoc:        { File: 'outputs/bayer-gray/middle-ground/x86.c', 
+                       Line: 17, Column: 0 }
+  - String:          ''' inlined into '''
+  - Caller:          candidate_block
+    DebugLoc:        { File: 'outputs/bayer-gray/middle-ground/grayscale_template.h', 
+                       Line: 30, Column: 0 }
+  - String:          ''''
+  - String:          ' with '
+  - String:          '(cost='
+  - Cost:            '-25'
+  - String:          ', threshold='
+  - Threshold:       '974'
+  - String:          ')'
+  - String:          ' at callsite '
+  - String:          candidate_block
+  - String:          ':'
+  - Line:            '13'
+  - String:          ':'
+  - Column:          '51'
+  - String:          ';'
+...
+--- !Passed
+Pass:            inline
+Name:            Inlined
+DebugLoc:        { File: 'outputs/bayer-gray/middle-ground/grayscale_template.h', 
+                   Line: 42, Column: 32 }
+Function:        candidate_block
+Args:
+  - String:          ''''
+  - Callee:          load_cells
+    DebugLoc:        { File: 'outputs/bayer-gray/middle-ground/x86.c', 
+                       Line: 17, Column: 0 }
+  - String:          ''' inlined into '''
+  - Caller:          candidate_block
+    DebugLoc:        { File: 'outputs/bayer-gray/middle-ground/grayscale_template.h', 
+                       Line: 30, Column: 0 }
+  - String:          ''''
+  - String:          ' with '
+  - String:          '(cost='
+  - Cost:            '-25'
+  - String:          ', threshold='
+  - Threshold:       '974'
+  - String:          ')'
+  - String:          ' at callsite '
+  - String:          candidate_block
+  - String:          ':'
+  - Line:            '14'
+  - String:          ':'
+  - Column:          '32'
+  - String:          ';'
+...
+--- !Passed
+Pass:            inline
+Name:            Inlined
+DebugLoc:        { File: 'outputs/bayer-gray/middle-ground/grayscale_template.h', 
+                   Line: 42, Column: 53 }
+Function:        candidate_block
+Args:
+  - String:          ''''
+  - Callee:          load_cells
+    DebugLoc:        { File: 'outputs/bayer-gray/middle-ground/x86.c', 
+                       Line: 17, Column: 0 }
+  - String:          ''' inlined into '''
+  - Caller:          candidate_block
+    DebugLoc:        { File: 'outputs/bayer-gray/middle-ground/grayscale_template.h', 
+                       Line: 30, Column: 0 }
+  - String:          ''''
+  - String:          ' with '
+  - String:          '(cost='
+  - Cost:            '-25'
+  - String:          ', threshold='
+  - Threshold:       '974'
+  - String:          ')'
+  - String:          ' at callsite '
+  - String:          candidate_block
+  - String:          ':'
+  - Line:            '14'
+  - String:          ':'
+  - Column:          '53'
+  - String:          ';'
+...
+--- !Passed
+Pass:            inline
+Name:            Inlined
+DebugLoc:        { File: 'outputs/bayer-gray/middle-ground/grayscale_template.h', 
+                   Line: 41, Column: 23 }
+Function:        candidate_block
+Args:
+  - String:          ''''
+  - Callee:          average4
+    DebugLoc:        { File: 'outputs/bayer-gray/middle-ground/grayscale_template.h', 
+                       Line: 11, Column: 0 }
+  - String:          ''' inlined into '''
+  - Caller:          candidate_block
+    DebugLoc:        { File: 'outputs/bayer-gray/middle-ground/grayscale_template.h', 
+                       Line: 30, Column: 0 }
+  - String:          ''''
+  - String:          ' with '
+  - String:          '(cost='
+  - Cost:            '-30'
+  - String:          ', threshold='
+  - Threshold:       '974'
+  - String:          ')'
+  - String:          ' at callsite '
+  - String:          candidate_block
+  - String:          ':'
+  - Line:            '13'
+  - String:          ':'
+  - Column:          '23'
+  - String:          ';'
+...
+--- !Passed
+Pass:            inline
+Name:            Inlined
+DebugLoc:        { File: 'outputs/bayer-gray/middle-ground/grayscale_template.h', 
+                   Line: 43, Column: 22 }
+Function:        candidate_block
+Args:
+  - String:          ''''
+  - Callee:          load_cells
+    DebugLoc:        { File: 'outputs/bayer-gray/middle-ground/x86.c', 
+                       Line: 17, Column: 0 }
+  - String:          ''' inlined into '''
+  - Caller:          candidate_block
+    DebugLoc:        { File: 'outputs/bayer-gray/middle-ground/grayscale_template.h', 
+                       Line: 30, Column: 0 }
+  - String:          ''''
+  - String:          ' with '
+  - String:          '(cost='
+  - Cost:            '-25'
+  - String:          ', threshold='
+  - Threshold:       '974'
+  - String:          ')'
+  - String:          ' at callsite '
+  - String:          candidate_block
+  - String:          ':'
+  - Line:            '15'
+  - String:          ':'
+  - Column:          '22'
+  - String:          ';'
+...
+--- !Passed
+Pass:            inline
+Name:            Inlined
+DebugLoc:        { File: 'outputs/bayer-gray/middle-ground/grayscale_template.h', 
+                   Line: 44, Column: 30 }
+Function:        candidate_block
+Args:
+  - String:          ''''
+  - Callee:          load_cells
+    DebugLoc:        { File: 'outputs/bayer-gray/middle-ground/x86.c', 
+                       Line: 17, Column: 0 }
+  - String:          ''' inlined into '''
+  - Caller:          candidate_block
+    DebugLoc:        { File: 'outputs/bayer-gray/middle-ground/grayscale_template.h', 
+                       Line: 30, Column: 0 }
+  - String:          ''''
+  - String:          ' with '
+  - String:          '(cost='
+  - Cost:            '-25'
+  - String:          ', threshold='
+  - Threshold:       '974'
+  - String:          ')'
+  - String:          ' at callsite '
+  - String:          candidate_block
+  - String:          ':'
+  - Line:            '16'
+  - String:          ':'
+  - Column:          '30'
+  - String:          ';'
+...
+--- !Passed
+Pass:            inline
+Name:            Inlined
+DebugLoc:        { File: 'outputs/bayer-gray/middle-ground/grayscale_template.h', 
+                   Line: 44, Column: 53 }
+Function:        candidate_block
+Args:
+  - String:          ''''
+  - Callee:          load_cells
+    DebugLoc:        { File: 'outputs/bayer-gray/middle-ground/x86.c', 
+                       Line: 17, Column: 0 }
+  - String:          ''' inlined into '''
+  - Caller:          candidate_block
+    DebugLoc:        { File: 'outputs/bayer-gray/middle-ground/grayscale_template.h', 
+                       Line: 30, Column: 0 }
+  - String:          ''''
+  - String:          ' with '
+  - String:          '(cost='
+  - Cost:            '-25'
+  - String:          ', threshold='
+  - Threshold:       '974'
+  - String:          ')'
+  - String:          ' at callsite '
+  - String:          candidate_block
+  - String:          ':'
+  - Line:            '16'
+  - String:          ':'
+  - Column:          '53'
+  - String:          ';'
+...
+--- !Passed
+Pass:            inline
+Name:            Inlined
+DebugLoc:        { File: 'outputs/bayer-gray/middle-ground/grayscale_template.h', 
+                   Line: 44, Column: 21 }
+Function:        candidate_block
+Args:
+  - String:          ''''
+  - Callee:          average2
+    DebugLoc:        { File: 'outputs/bayer-gray/middle-ground/grayscale_template.h', 
+                       Line: 5, Column: 0 }
+  - String:          ''' inlined into '''
+  - Caller:          candidate_block
+    DebugLoc:        { File: 'outputs/bayer-gray/middle-ground/grayscale_template.h', 
+                       Line: 30, Column: 0 }
+  - String:          ''''
+  - String:          ' with '
+  - String:          '(cost='
+  - Cost:            '-30'
+  - String:          ', threshold='
+  - Threshold:       '974'
+  - String:          ')'
+  - String:          ' at callsite '
+  - String:          candidate_block
+  - String:          ':'
+  - Line:            '16'
+  - String:          ':'
+  - Column:          '21'
+  - String:          ';'
+...
+--- !Passed
+Pass:            inline
+Name:            Inlined
+DebugLoc:        { File: 'outputs/bayer-gray/middle-ground/grayscale_template.h', 
+                   Line: 45, Column: 23 }
+Function:        candidate_block
+Args:
+  - String:          ''''
+  - Callee:          load_cells
+    DebugLoc:        { File: 'outputs/bayer-gray/middle-ground/x86.c', 
+                       Line: 17, Column: 0 }
+  - String:          ''' inlined into '''
+  - Caller:          candidate_block
+    DebugLoc:        { File: 'outputs/bayer-gray/middle-ground/grayscale_template.h', 
+                       Line: 30, Column: 0 }
+  - String:          ''''
+  - String:          ' with '
+  - String:          '(cost='
+  - Cost:            '-25'
+  - String:          ', threshold='
+  - Threshold:       '974'
+  - String:          ')'
+  - String:          ' at callsite '
+  - String:          candidate_block
+  - String:          ':'
+  - Line:            '17'
+  - String:          ':'
+  - Column:          '23'
+  - String:          ';'
+...
+--- !Passed
+Pass:            inline
+Name:            Inlined
+DebugLoc:        { File: 'outputs/bayer-gray/middle-ground/grayscale_template.h', 
+                   Line: 46, Column: 31 }
+Function:        candidate_block
+Args:
+  - String:          ''''
+  - Callee:          load_cells
+    DebugLoc:        { File: 'outputs/bayer-gray/middle-ground/x86.c', 
+                       Line: 17, Column: 0 }
+  - String:          ''' inlined into '''
+  - Caller:          candidate_block
+    DebugLoc:        { File: 'outputs/bayer-gray/middle-ground/grayscale_template.h', 
+                       Line: 30, Column: 0 }
+  - String:          ''''
+  - String:          ' with '
+  - String:          '(cost='
+  - Cost:            '-25'
+  - String:          ', threshold='
+  - Threshold:       '974'
+  - String:          ')'
+  - String:          ' at callsite '
+  - String:          candidate_block
+  - String:          ':'
+  - Line:            '18'
+  - String:          ':'
+  - Column:          '31'
+  - String:          ';'
+...
+--- !Passed
+Pass:            inline
+Name:            Inlined
+DebugLoc:        { File: 'outputs/bayer-gray/middle-ground/grayscale_template.h', 
+                   Line: 46, Column: 48 }
+Function:        candidate_block
+Args:
+  - String:          ''''
+  - Callee:          load_cells
+    DebugLoc:        { File: 'outputs/bayer-gray/middle-ground/x86.c', 
+                       Line: 17, Column: 0 }
+  - String:          ''' inlined into '''
+  - Caller:          candidate_block
+    DebugLoc:        { File: 'outputs/bayer-gray/middle-ground/grayscale_template.h', 
+                       Line: 30, Column: 0 }
+  - String:          ''''
+  - String:          ' with '
+  - String:          '(cost='
+  - Cost:            '-25'
+  - String:          ', threshold='
+  - Threshold:       '974'
+  - String:          ')'
+  - String:          ' at callsite '
+  - String:          candidate_block
+  - String:          ':'
+  - Line:            '18'
+  - String:          ':'
+  - Column:          '48'
+  - String:          ';'
+...
+--- !Passed
+Pass:            inline
+Name:            Inlined
+DebugLoc:        { File: 'outputs/bayer-gray/middle-ground/grayscale_template.h', 
+                   Line: 46, Column: 22 }
+Function:        candidate_block
+Args:
+  - String:          ''''
+  - Callee:          average2
+    DebugLoc:        { File: 'outputs/bayer-gray/middle-ground/grayscale_template.h', 
+                       Line: 5, Column: 0 }
+  - String:          ''' inlined into '''
+  - Caller:          candidate_block
+    DebugLoc:        { File: 'outputs/bayer-gray/middle-ground/grayscale_template.h', 
+                       Line: 30, Column: 0 }
+  - String:          ''''
+  - String:          ' with '
+  - String:          '(cost='
+  - Cost:            '-30'
+  - String:          ', threshold='
+  - Threshold:       '974'
+  - String:          ')'
+  - String:          ' at callsite '
+  - String:          candidate_block
+  - String:          ':'
+  - Line:            '18'
+  - String:          ':'
+  - Column:          '22'
+  - String:          ';'
+...
+--- !Passed
+Pass:            inline
+Name:            Inlined
+DebugLoc:        { File: 'outputs/bayer-gray/middle-ground/grayscale_template.h', 
+                   Line: 47, Column: 30 }
+Function:        candidate_block
+Args:
+  - String:          ''''
+  - Callee:          load_cells
+    DebugLoc:        { File: 'outputs/bayer-gray/middle-ground/x86.c', 
+                       Line: 17, Column: 0 }
+  - String:          ''' inlined into '''
+  - Caller:          candidate_block
+    DebugLoc:        { File: 'outputs/bayer-gray/middle-ground/grayscale_template.h', 
+                       Line: 30, Column: 0 }
+  - String:          ''''
+  - String:          ' with '
+  - String:          '(cost='
+  - Cost:            '-25'
+  - String:          ', threshold='
+  - Threshold:       '974'
+  - String:          ')'
+  - String:          ' at callsite '
+  - String:          candidate_block
+  - String:          ':'
+  - Line:            '19'
+  - String:          ':'
+  - Column:          '30'
+  - String:          ';'
+...
+--- !Passed
+Pass:            inline
+Name:            Inlined
+DebugLoc:        { File: 'outputs/bayer-gray/middle-ground/grayscale_template.h', 
+                   Line: 47, Column: 54 }
+Function:        candidate_block
+Args:
+  - String:          ''''
+  - Callee:          load_cells
+    DebugLoc:        { File: 'outputs/bayer-gray/middle-ground/x86.c', 
+                       Line: 17, Column: 0 }
+  - String:          ''' inlined into '''
+  - Caller:          candidate_block
+    DebugLoc:        { File: 'outputs/bayer-gray/middle-ground/grayscale_template.h', 
+                       Line: 30, Column: 0 }
+  - String:          ''''
+  - String:          ' with '
+  - String:          '(cost='
+  - Cost:            '-25'
+  - String:          ', threshold='
+  - Threshold:       '974'
+  - String:          ')'
+  - String:          ' at callsite '
+  - String:          candidate_block
+  - String:          ':'
+  - Line:            '19'
+  - String:          ':'
+  - Column:          '54'
+  - String:          ';'
+...
+--- !Passed
+Pass:            inline
+Name:            Inlined
+DebugLoc:        { File: 'outputs/bayer-gray/middle-ground/grayscale_template.h', 
+                   Line: 47, Column: 21 }
+Function:        candidate_block
+Args:
+  - String:          ''''
+  - Callee:          average2
+    DebugLoc:        { File: 'outputs/bayer-gray/middle-ground/grayscale_template.h', 
+                       Line: 5, Column: 0 }
+  - String:          ''' inlined into '''
+  - Caller:          candidate_block
+    DebugLoc:        { File: 'outputs/bayer-gray/middle-ground/grayscale_template.h', 
+                       Line: 30, Column: 0 }
+  - String:          ''''
+  - String:          ' with '
+  - String:          '(cost='
+  - Cost:            '-30'
+  - String:          ', threshold='
+  - Threshold:       '974'
+  - String:          ')'
+  - String:          ' at callsite '
+  - String:          candidate_block
+  - String:          ':'
+  - Line:            '19'
+  - String:          ':'
+  - Column:          '21'
+  - String:          ';'
+...
+--- !Passed
+Pass:            inline
+Name:            Inlined
+DebugLoc:        { File: 'outputs/bayer-gray/middle-ground/grayscale_template.h', 
+                   Line: 48, Column: 23 }
+Function:        candidate_block
+Args:
+  - String:          ''''
+  - Callee:          load_cells
+    DebugLoc:        { File: 'outputs/bayer-gray/middle-ground/x86.c', 
+                       Line: 17, Column: 0 }
+  - String:          ''' inlined into '''
+  - Caller:          candidate_block
+    DebugLoc:        { File: 'outputs/bayer-gray/middle-ground/grayscale_template.h', 
+                       Line: 30, Column: 0 }
+  - String:          ''''
+  - String:          ' with '
+  - String:          '(cost='
+  - Cost:            '-25'
+  - String:          ', threshold='
+  - Threshold:       '974'
+  - String:          ')'
+  - String:          ' at callsite '
+  - String:          candidate_block
+  - String:          ':'
+  - Line:            '20'
+  - String:          ':'
+  - Column:          '23'
+  - String:          ';'
+...
+--- !Passed
+Pass:            inline
+Name:            Inlined
+DebugLoc:        { File: 'outputs/bayer-gray/middle-ground/grayscale_template.h', 
+                   Line: 49, Column: 31 }
+Function:        candidate_block
+Args:
+  - String:          ''''
+  - Callee:          load_cells
+    DebugLoc:        { File: 'outputs/bayer-gray/middle-ground/x86.c', 
+                       Line: 17, Column: 0 }
+  - String:          ''' inlined into '''
+  - Caller:          candidate_block
+    DebugLoc:        { File: 'outputs/bayer-gray/middle-ground/grayscale_template.h', 
+                       Line: 30, Column: 0 }
+  - String:          ''''
+  - String:          ' with '
+  - String:          '(cost='
+  - Cost:            '-25'
+  - String:          ', threshold='
+  - Threshold:       '974'
+  - String:          ')'
+  - String:          ' at callsite '
+  - String:          candidate_block
+  - String:          ':'
+  - Line:            '21'
+  - String:          ':'
+  - Column:          '31'
+  - String:          ';'
+...
+--- !Passed
+Pass:            inline
+Name:            Inlined
+DebugLoc:        { File: 'outputs/bayer-gray/middle-ground/grayscale_template.h', 
+                   Line: 49, Column: 48 }
+Function:        candidate_block
+Args:
+  - String:          ''''
+  - Callee:          load_cells
+    DebugLoc:        { File: 'outputs/bayer-gray/middle-ground/x86.c', 
+                       Line: 17, Column: 0 }
+  - String:          ''' inlined into '''
+  - Caller:          candidate_block
+    DebugLoc:        { File: 'outputs/bayer-gray/middle-ground/grayscale_template.h', 
+                       Line: 30, Column: 0 }
+  - String:          ''''
+  - String:          ' with '
+  - String:          '(cost='
+  - Cost:            '-25'
+  - String:          ', threshold='
+  - Threshold:       '974'
+  - String:          ')'
+  - String:          ' at callsite '
+  - String:          candidate_block
+  - String:          ':'
+  - Line:            '21'
+  - String:          ':'
+  - Column:          '48'
+  - String:          ';'
+...
+--- !Passed
+Pass:            inline
+Name:            Inlined
+DebugLoc:        { File: 'outputs/bayer-gray/middle-ground/grayscale_template.h', 
+                   Line: 49, Column: 22 }
+Function:        candidate_block
+Args:
+  - String:          ''''
+  - Callee:          average2
+    DebugLoc:        { File: 'outputs/bayer-gray/middle-ground/grayscale_template.h', 
+                       Line: 5, Column: 0 }
+  - String:          ''' inlined into '''
+  - Caller:          candidate_block
+    DebugLoc:        { File: 'outputs/bayer-gray/middle-ground/grayscale_template.h', 
+                       Line: 30, Column: 0 }
+  - String:          ''''
+  - String:          ' with '
+  - String:          '(cost='
+  - Cost:            '-30'
+  - String:          ', threshold='
+  - Threshold:       '974'
+  - String:          ')'
+  - String:          ' at callsite '
+  - String:          candidate_block
+  - String:          ':'
+  - Line:            '21'
+  - String:          ':'
+  - Column:          '22'
+  - String:          ';'
+...
+--- !Passed
+Pass:            inline
+Name:            Inlined
+DebugLoc:        { File: 'outputs/bayer-gray/middle-ground/grayscale_template.h', 
+                   Line: 50, Column: 21 }
+Function:        candidate_block
+Args:
+  - String:          ''''
+  - Callee:          load_cells
+    DebugLoc:        { File: 'outputs/bayer-gray/middle-ground/x86.c', 
+                       Line: 17, Column: 0 }
+  - String:          ''' inlined into '''
+  - Caller:          candidate_block
+    DebugLoc:        { File: 'outputs/bayer-gray/middle-ground/grayscale_template.h', 
+                       Line: 30, Column: 0 }
+  - String:          ''''
+  - String:          ' with '
+  - String:          '(cost='
+  - Cost:            '-25'
+  - String:          ', threshold='
+  - Threshold:       '974'
+  - String:          ')'
+  - String:          ' at callsite '
+  - String:          candidate_block
+  - String:          ':'
+  - Line:            '22'
+  - String:          ':'
+  - Column:          '21'
+  - String:          ';'
+...
+--- !Passed
+Pass:            inline
+Name:            Inlined
+DebugLoc:        { File: 'outputs/bayer-gray/middle-ground/grayscale_template.h', 
+                   Line: 51, Column: 32 }
+Function:        candidate_block
+Args:
+  - String:          ''''
+  - Callee:          load_cells
+    DebugLoc:        { File: 'outputs/bayer-gray/middle-ground/x86.c', 
+                       Line: 17, Column: 0 }
+  - String:          ''' inlined into '''
+  - Caller:          candidate_block
+    DebugLoc:        { File: 'outputs/bayer-gray/middle-ground/grayscale_template.h', 
+                       Line: 30, Column: 0 }
+  - String:          ''''
+  - String:          ' with '
+  - String:          '(cost='
+  - Cost:            '-25'
+  - String:          ', threshold='
+  - Threshold:       '974'
+  - String:          ')'
+  - String:          ' at callsite '
+  - String:          candidate_block
+  - String:          ':'
+  - Line:            '23'
+  - String:          ':'
+  - Column:          '32'
+  - String:          ';'
+...
+--- !Passed
+Pass:            inline
+Name:            Inlined
+DebugLoc:        { File: 'outputs/bayer-gray/middle-ground/grayscale_template.h', 
+                   Line: 51, Column: 53 }
+Function:        candidate_block
+Args:
+  - String:          ''''
+  - Callee:          load_cells
+    DebugLoc:        { File: 'outputs/bayer-gray/middle-ground/x86.c', 
+                       Line: 17, Column: 0 }
+  - String:          ''' inlined into '''
+  - Caller:          candidate_block
+    DebugLoc:        { File: 'outputs/bayer-gray/middle-ground/grayscale_template.h', 
+                       Line: 30, Column: 0 }
+  - String:          ''''
+  - String:          ' with '
+  - String:          '(cost='
+  - Cost:            '-25'
+  - String:          ', threshold='
+  - Threshold:       '974'
+  - String:          ')'
+  - String:          ' at callsite '
+  - String:          candidate_block
+  - String:          ':'
+  - Line:            '23'
+  - String:          ':'
+  - Column:          '53'
+  - String:          ';'
+...
+--- !Passed
+Pass:            inline
+Name:            Inlined
+DebugLoc:        { File: 'outputs/bayer-gray/middle-ground/grayscale_template.h', 
+                   Line: 52, Column: 32 }
+Function:        candidate_block
+Args:
+  - String:          ''''
+  - Callee:          load_cells
+    DebugLoc:        { File: 'outputs/bayer-gray/middle-ground/x86.c', 
+                       Line: 17, Column: 0 }
+  - String:          ''' inlined into '''
+  - Caller:          candidate_block
+    DebugLoc:        { File: 'outputs/bayer-gray/middle-ground/grayscale_template.h', 
+                       Line: 30, Column: 0 }
+  - String:          ''''
+  - String:          ' with '
+  - String:          '(cost='
+  - Cost:            '-25'
+  - String:          ', threshold='
+  - Threshold:       '974'
+  - String:          ')'
+  - String:          ' at callsite '
+  - String:          candidate_block
+  - String:          ':'
+  - Line:            '24'
+  - String:          ':'
+  - Column:          '32'
+  - String:          ';'
+...
+--- !Passed
+Pass:            inline
+Name:            Inlined
+DebugLoc:        { File: 'outputs/bayer-gray/middle-ground/grayscale_template.h', 
+                   Line: 52, Column: 56 }
+Function:        candidate_block
+Args:
+  - String:          ''''
+  - Callee:          load_cells
+    DebugLoc:        { File: 'outputs/bayer-gray/middle-ground/x86.c', 
+                       Line: 17, Column: 0 }
+  - String:          ''' inlined into '''
+  - Caller:          candidate_block
+    DebugLoc:        { File: 'outputs/bayer-gray/middle-ground/grayscale_template.h', 
+                       Line: 30, Column: 0 }
+  - String:          ''''
+  - String:          ' with '
+  - String:          '(cost='
+  - Cost:            '-25'
+  - String:          ', threshold='
+  - Threshold:       '974'
+  - String:          ')'
+  - String:          ' at callsite '
+  - String:          candidate_block
+  - String:          ':'
+  - Line:            '24'
+  - String:          ':'
+  - Column:          '56'
+  - String:          ';'
+...
+--- !Passed
+Pass:            inline
+Name:            Inlined
+DebugLoc:        { File: 'outputs/bayer-gray/middle-ground/grayscale_template.h', 
+                   Line: 51, Column: 23 }
+Function:        candidate_block
+Args:
+  - String:          ''''
+  - Callee:          average4
+    DebugLoc:        { File: 'outputs/bayer-gray/middle-ground/grayscale_template.h', 
+                       Line: 11, Column: 0 }
+  - String:          ''' inlined into '''
+  - Caller:          candidate_block
+    DebugLoc:        { File: 'outputs/bayer-gray/middle-ground/grayscale_template.h', 
+                       Line: 30, Column: 0 }
+  - String:          ''''
+  - String:          ' with '
+  - String:          '(cost='
+  - Cost:            '-30'
+  - String:          ', threshold='
+  - Threshold:       '974'
+  - String:          ')'
+  - String:          ' at callsite '
+  - String:          candidate_block
+  - String:          ':'
+  - Line:            '23'
+  - String:          ':'
+  - Column:          '23'
+  - String:          ';'
+...
+--- !Passed
+Pass:            inline
+Name:            Inlined
+DebugLoc:        { File: 'outputs/bayer-gray/middle-ground/grayscale_template.h', 
+                   Line: 53, Column: 31 }
+Function:        candidate_block
+Args:
+  - String:          ''''
+  - Callee:          load_cells
+    DebugLoc:        { File: 'outputs/bayer-gray/middle-ground/x86.c', 
+                       Line: 17, Column: 0 }
+  - String:          ''' inlined into '''
+  - Caller:          candidate_block
+    DebugLoc:        { File: 'outputs/bayer-gray/middle-ground/grayscale_template.h', 
+                       Line: 30, Column: 0 }
+  - String:          ''''
+  - String:          ' with '
+  - String:          '(cost='
+  - Cost:            '-25'
+  - String:          ', threshold='
+  - Threshold:       '974'
+  - String:          ')'
+  - String:          ' at callsite '
+  - String:          candidate_block
+  - String:          ':'
+  - Line:            '25'
+  - String:          ':'
+  - Column:          '31'
+  - String:          ';'
+...
+--- !Passed
+Pass:            inline
+Name:            Inlined
+DebugLoc:        { File: 'outputs/bayer-gray/middle-ground/grayscale_template.h', 
+                   Line: 53, Column: 48 }
+Function:        candidate_block
+Args:
+  - String:          ''''
+  - Callee:          load_cells
+    DebugLoc:        { File: 'outputs/bayer-gray/middle-ground/x86.c', 
+                       Line: 17, Column: 0 }
+  - String:          ''' inlined into '''
+  - Caller:          candidate_block
+    DebugLoc:        { File: 'outputs/bayer-gray/middle-ground/grayscale_template.h', 
+                       Line: 30, Column: 0 }
+  - String:          ''''
+  - String:          ' with '
+  - String:          '(cost='
+  - Cost:            '-25'
+  - String:          ', threshold='
+  - Threshold:       '974'
+  - String:          ')'
+  - String:          ' at callsite '
+  - String:          candidate_block
+  - String:          ':'
+  - Line:            '25'
+  - String:          ':'
+  - Column:          '48'
+  - String:          ';'
+...
+--- !Passed
+Pass:            inline
+Name:            Inlined
+DebugLoc:        { File: 'outputs/bayer-gray/middle-ground/grayscale_template.h', 
+                   Line: 54, Column: 31 }
+Function:        candidate_block
+Args:
+  - String:          ''''
+  - Callee:          load_cells
+    DebugLoc:        { File: 'outputs/bayer-gray/middle-ground/x86.c', 
+                       Line: 17, Column: 0 }
+  - String:          ''' inlined into '''
+  - Caller:          candidate_block
+    DebugLoc:        { File: 'outputs/bayer-gray/middle-ground/grayscale_template.h', 
+                       Line: 30, Column: 0 }
+  - String:          ''''
+  - String:          ' with '
+  - String:          '(cost='
+  - Cost:            '-25'
+  - String:          ', threshold='
+  - Threshold:       '974'
+  - String:          ')'
+  - String:          ' at callsite '
+  - String:          candidate_block
+  - String:          ':'
+  - Line:            '26'
+  - String:          ':'
+  - Column:          '31'
+  - String:          ';'
+...
+--- !Passed
+Pass:            inline
+Name:            Inlined
+DebugLoc:        { File: 'outputs/bayer-gray/middle-ground/grayscale_template.h', 
+                   Line: 54, Column: 50 }
+Function:        candidate_block
+Args:
+  - String:          ''''
+  - Callee:          load_cells
+    DebugLoc:        { File: 'outputs/bayer-gray/middle-ground/x86.c', 
+                       Line: 17, Column: 0 }
+  - String:          ''' inlined into '''
+  - Caller:          candidate_block
+    DebugLoc:        { File: 'outputs/bayer-gray/middle-ground/grayscale_template.h', 
+                       Line: 30, Column: 0 }
+  - String:          ''''
+  - String:          ' with '
+  - String:          '(cost='
+  - Cost:            '-25'
+  - String:          ', threshold='
+  - Threshold:       '974'
+  - String:          ')'
+  - String:          ' at callsite '
+  - String:          candidate_block
+  - String:          ':'
+  - Line:            '26'
+  - String:          ':'
+  - Column:          '50'
+  - String:          ';'
+...
+--- !Passed
+Pass:            inline
+Name:            Inlined
+DebugLoc:        { File: 'outputs/bayer-gray/middle-ground/grayscale_template.h', 
+                   Line: 53, Column: 22 }
+Function:        candidate_block
+Args:
+  - String:          ''''
+  - Callee:          average4
+    DebugLoc:        { File: 'outputs/bayer-gray/middle-ground/grayscale_template.h', 
+                       Line: 11, Column: 0 }
+  - String:          ''' inlined into '''
+  - Caller:          candidate_block
+    DebugLoc:        { File: 'outputs/bayer-gray/middle-ground/grayscale_template.h', 
+                       Line: 30, Column: 0 }
+  - String:          ''''
+  - String:          ' with '
+  - String:          '(cost='
+  - Cost:            '-30'
+  - String:          ', threshold='
+  - Threshold:       '974'
+  - String:          ')'
+  - String:          ' at callsite '
+  - String:          candidate_block
+  - String:          ':'
+  - Line:            '25'
+  - String:          ':'
+  - Column:          '22'
+  - String:          ';'
+...
+--- !Passed
+Pass:            inline
+Name:            Inlined
+DebugLoc:        { File: 'outputs/bayer-gray/middle-ground/grayscale_template.h', 
+                   Line: 56, Column: 30 }
+Function:        candidate_block
+Args:
+  - String:          ''''
+  - Callee:          load_cells
+    DebugLoc:        { File: 'outputs/bayer-gray/middle-ground/x86.c', 
+                       Line: 17, Column: 0 }
+  - String:          ''' inlined into '''
+  - Caller:          candidate_block
+    DebugLoc:        { File: 'outputs/bayer-gray/middle-ground/grayscale_template.h', 
+                       Line: 30, Column: 0 }
+  - String:          ''''
+  - String:          ' with '
+  - String:          '(cost='
+  - Cost:            '-25'
+  - String:          ', threshold='
+  - Threshold:       '974'
+  - String:          ')'
+  - String:          ' at callsite '
+  - String:          candidate_block
+  - String:          ':'
+  - Line:            '28'
+  - String:          ':'
+  - Column:          '30'
+  - String:          ';'
+...
+--- !Passed
+Pass:            inline
+Name:            Inlined
+DebugLoc:        { File: 'outputs/bayer-gray/middle-ground/grayscale_template.h', 
+                   Line: 56, Column: 49 }
+Function:        candidate_block
+Args:
+  - String:          ''''
+  - Callee:          load_cells
+    DebugLoc:        { File: 'outputs/bayer-gray/middle-ground/x86.c', 
+                       Line: 17, Column: 0 }
+  - String:          ''' inlined into '''
+  - Caller:          candidate_block
+    DebugLoc:        { File: 'outputs/bayer-gray/middle-ground/grayscale_template.h', 
+                       Line: 30, Column: 0 }
+  - String:          ''''
+  - String:          ' with '
+  - String:          '(cost='
+  - Cost:            '-25'
+  - String:          ', threshold='
+  - Threshold:       '974'
+  - String:          ')'
+  - String:          ' at callsite '
+  - String:          candidate_block
+  - String:          ':'
+  - Line:            '28'
+  - String:          ':'
+  - Column:          '49'
+  - String:          ';'
+...
+--- !Passed
+Pass:            inline
+Name:            Inlined
+DebugLoc:        { File: 'outputs/bayer-gray/middle-ground/grayscale_template.h', 
+                   Line: 56, Column: 21 }
+Function:        candidate_block
+Args:
+  - String:          ''''
+  - Callee:          average2
+    DebugLoc:        { File: 'outputs/bayer-gray/middle-ground/grayscale_template.h', 
+                       Line: 5, Column: 0 }
+  - String:          ''' inlined into '''
+  - Caller:          candidate_block
+    DebugLoc:        { File: 'outputs/bayer-gray/middle-ground/grayscale_template.h', 
+                       Line: 30, Column: 0 }
+  - String:          ''''
+  - String:          ' with '
+  - String:          '(cost='
+  - Cost:            '-30'
+  - String:          ', threshold='
+  - Threshold:       '974'
+  - String:          ')'
+  - String:          ' at callsite '
+  - String:          candidate_block
+  - String:          ':'
+  - Line:            '28'
+  - String:          ':'
+  - Column:          '21'
+  - String:          ';'
+...
+--- !Passed
+Pass:            inline
+Name:            Inlined
+DebugLoc:        { File: 'outputs/bayer-gray/middle-ground/grayscale_template.h', 
+                   Line: 57, Column: 23 }
+Function:        candidate_block
+Args:
+  - String:          ''''
+  - Callee:          load_cells
+    DebugLoc:        { File: 'outputs/bayer-gray/middle-ground/x86.c', 
+                       Line: 17, Column: 0 }
+  - String:          ''' inlined into '''
+  - Caller:          candidate_block
+    DebugLoc:        { File: 'outputs/bayer-gray/middle-ground/grayscale_template.h', 
+                       Line: 30, Column: 0 }
+  - String:          ''''
+  - String:          ' with '
+  - String:          '(cost='
+  - Cost:            '-25'
+  - String:          ', threshold='
+  - Threshold:       '974'
+  - String:          ')'
+  - String:          ' at callsite '
+  - String:          candidate_block
+  - String:          ':'
+  - Line:            '29'
+  - String:          ':'
+  - Column:          '23'
+  - String:          ';'
+...
+--- !Passed
+Pass:            inline
+Name:            Inlined
+DebugLoc:        { File: 'outputs/bayer-gray/middle-ground/grayscale_template.h', 
+                   Line: 58, Column: 31 }
+Function:        candidate_block
+Args:
+  - String:          ''''
+  - Callee:          load_cells
+    DebugLoc:        { File: 'outputs/bayer-gray/middle-ground/x86.c', 
+                       Line: 17, Column: 0 }
+  - String:          ''' inlined into '''
+  - Caller:          candidate_block
+    DebugLoc:        { File: 'outputs/bayer-gray/middle-ground/grayscale_template.h', 
+                       Line: 30, Column: 0 }
+  - String:          ''''
+  - String:          ' with '
+  - String:          '(cost='
+  - Cost:            '-25'
+  - String:          ', threshold='
+  - Threshold:       '974'
+  - String:          ')'
+  - String:          ' at callsite '
+  - String:          candidate_block
+  - String:          ':'
+  - Line:            '30'
+  - String:          ':'
+  - Column:          '31'
+  - String:          ';'
+...
+--- !Passed
+Pass:            inline
+Name:            Inlined
+DebugLoc:        { File: 'outputs/bayer-gray/middle-ground/grayscale_template.h', 
+                   Line: 58, Column: 52 }
+Function:        candidate_block
+Args:
+  - String:          ''''
+  - Callee:          load_cells
+    DebugLoc:        { File: 'outputs/bayer-gray/middle-ground/x86.c', 
+                       Line: 17, Column: 0 }
+  - String:          ''' inlined into '''
+  - Caller:          candidate_block
+    DebugLoc:        { File: 'outputs/bayer-gray/middle-ground/grayscale_template.h', 
+                       Line: 30, Column: 0 }
+  - String:          ''''
+  - String:          ' with '
+  - String:          '(cost='
+  - Cost:            '-25'
+  - String:          ', threshold='
+  - Threshold:       '974'
+  - String:          ')'
+  - String:          ' at callsite '
+  - String:          candidate_block
+  - String:          ':'
+  - Line:            '30'
+  - String:          ':'
+  - Column:          '52'
+  - String:          ';'
+...
+--- !Passed
+Pass:            inline
+Name:            Inlined
+DebugLoc:        { File: 'outputs/bayer-gray/middle-ground/grayscale_template.h', 
+                   Line: 58, Column: 22 }
+Function:        candidate_block
+Args:
+  - String:          ''''
+  - Callee:          average2
+    DebugLoc:        { File: 'outputs/bayer-gray/middle-ground/grayscale_template.h', 
+                       Line: 5, Column: 0 }
+  - String:          ''' inlined into '''
+  - Caller:          candidate_block
+    DebugLoc:        { File: 'outputs/bayer-gray/middle-ground/grayscale_template.h', 
+                       Line: 30, Column: 0 }
+  - String:          ''''
+  - String:          ' with '
+  - String:          '(cost='
+  - Cost:            '-30'
+  - String:          ', threshold='
+  - Threshold:       '974'
+  - String:          ')'
+  - String:          ' at callsite '
+  - String:          candidate_block
+  - String:          ':'
+  - Line:            '30'
+  - String:          ':'
+  - Column:          '22'
+  - String:          ';'
+...
+--- !Passed
+Pass:            inline
+Name:            Inlined
+DebugLoc:        { File: 'outputs/bayer-gray/middle-ground/grayscale_template.h', 
+                   Line: 59, Column: 30 }
+Function:        candidate_block
+Args:
+  - String:          ''''
+  - Callee:          load_cells
+    DebugLoc:        { File: 'outputs/bayer-gray/middle-ground/x86.c', 
+                       Line: 17, Column: 0 }
+  - String:          ''' inlined into '''
+  - Caller:          candidate_block
+    DebugLoc:        { File: 'outputs/bayer-gray/middle-ground/grayscale_template.h', 
+                       Line: 30, Column: 0 }
+  - String:          ''''
+  - String:          ' with '
+  - String:          '(cost='
+  - Cost:            '-25'
+  - String:          ', threshold='
+  - Threshold:       '974'
+  - String:          ')'
+  - String:          ' at callsite '
+  - String:          candidate_block
+  - String:          ':'
+  - Line:            '31'
+  - String:          ':'
+  - Column:          '30'
+  - String:          ';'
+...
+--- !Passed
+Pass:            inline
+Name:            Inlined
+DebugLoc:        { File: 'outputs/bayer-gray/middle-ground/grayscale_template.h', 
+                   Line: 59, Column: 49 }
+Function:        candidate_block
+Args:
+  - String:          ''''
+  - Callee:          load_cells
+    DebugLoc:        { File: 'outputs/bayer-gray/middle-ground/x86.c', 
+                       Line: 17, Column: 0 }
+  - String:          ''' inlined into '''
+  - Caller:          candidate_block
+    DebugLoc:        { File: 'outputs/bayer-gray/middle-ground/grayscale_template.h', 
+                       Line: 30, Column: 0 }
+  - String:          ''''
+  - String:          ' with '
+  - String:          '(cost='
+  - Cost:            '-25'
+  - String:          ', threshold='
+  - Threshold:       '974'
+  - String:          ')'
+  - String:          ' at callsite '
+  - String:          candidate_block
+  - String:          ':'
+  - Line:            '31'
+  - String:          ':'
+  - Column:          '49'
+  - String:          ';'
+...
+--- !Passed
+Pass:            inline
+Name:            Inlined
+DebugLoc:        { File: 'outputs/bayer-gray/middle-ground/grayscale_template.h', 
+                   Line: 60, Column: 30 }
+Function:        candidate_block
+Args:
+  - String:          ''''
+  - Callee:          load_cells
+    DebugLoc:        { File: 'outputs/bayer-gray/middle-ground/x86.c', 
+                       Line: 17, Column: 0 }
+  - String:          ''' inlined into '''
+  - Caller:          candidate_block
+    DebugLoc:        { File: 'outputs/bayer-gray/middle-ground/grayscale_template.h', 
+                       Line: 30, Column: 0 }
+  - String:          ''''
+  - String:          ' with '
+  - String:          '(cost='
+  - Cost:            '-25'
+  - String:          ', threshold='
+  - Threshold:       '974'
+  - String:          ')'
+  - String:          ' at callsite '
+  - String:          candidate_block
+  - String:          ':'
+  - Line:            '32'
+  - String:          ':'
+  - Column:          '30'
+  - String:          ';'
+...
+--- !Passed
+Pass:            inline
+Name:            Inlined
+DebugLoc:        { File: 'outputs/bayer-gray/middle-ground/grayscale_template.h', 
+                   Line: 60, Column: 50 }
+Function:        candidate_block
+Args:
+  - String:          ''''
+  - Callee:          load_cells
+    DebugLoc:        { File: 'outputs/bayer-gray/middle-ground/x86.c', 
+                       Line: 17, Column: 0 }
+  - String:          ''' inlined into '''
+  - Caller:          candidate_block
+    DebugLoc:        { File: 'outputs/bayer-gray/middle-ground/grayscale_template.h', 
+                       Line: 30, Column: 0 }
+  - String:          ''''
+  - String:          ' with '
+  - String:          '(cost='
+  - Cost:            '-25'
+  - String:          ', threshold='
+  - Threshold:       '974'
+  - String:          ')'
+  - String:          ' at callsite '
+  - String:          candidate_block
+  - String:          ':'
+  - Line:            '32'
+  - String:          ':'
+  - Column:          '50'
+  - String:          ';'
+...
+--- !Passed
+Pass:            inline
+Name:            Inlined
+DebugLoc:        { File: 'outputs/bayer-gray/middle-ground/grayscale_template.h', 
+                   Line: 59, Column: 21 }
+Function:        candidate_block
+Args:
+  - String:          ''''
+  - Callee:          average4
+    DebugLoc:        { File: 'outputs/bayer-gray/middle-ground/grayscale_template.h', 
+                       Line: 11, Column: 0 }
+  - String:          ''' inlined into '''
+  - Caller:          candidate_block
+    DebugLoc:        { File: 'outputs/bayer-gray/middle-ground/grayscale_template.h', 
+                       Line: 30, Column: 0 }
+  - String:          ''''
+  - String:          ' with '
+  - String:          '(cost='
+  - Cost:            '-30'
+  - String:          ', threshold='
+  - Threshold:       '974'
+  - String:          ')'
+  - String:          ' at callsite '
+  - String:          candidate_block
+  - String:          ':'
+  - Line:            '31'
+  - String:          ':'
+  - Column:          '21'
+  - String:          ';'
+...
+--- !Passed
+Pass:            inline
+Name:            Inlined
+DebugLoc:        { File: 'outputs/bayer-gray/middle-ground/grayscale_template.h', 
+                   Line: 61, Column: 32 }
+Function:        candidate_block
+Args:
+  - String:          ''''
+  - Callee:          load_cells
+    DebugLoc:        { File: 'outputs/bayer-gray/middle-ground/x86.c', 
+                       Line: 17, Column: 0 }
+  - String:          ''' inlined into '''
+  - Caller:          candidate_block
+    DebugLoc:        { File: 'outputs/bayer-gray/middle-ground/grayscale_template.h', 
+                       Line: 30, Column: 0 }
+  - String:          ''''
+  - String:          ' with '
+  - String:          '(cost='
+  - Cost:            '-25'
+  - String:          ', threshold='
+  - Threshold:       '974'
+  - String:          ')'
+  - String:          ' at callsite '
+  - String:          candidate_block
+  - String:          ':'
+  - Line:            '33'
+  - String:          ':'
+  - Column:          '32'
+  - String:          ';'
+...
+--- !Passed
+Pass:            inline
+Name:            Inlined
+DebugLoc:        { File: 'outputs/bayer-gray/middle-ground/grayscale_template.h', 
+                   Line: 61, Column: 55 }
+Function:        candidate_block
+Args:
+  - String:          ''''
+  - Callee:          load_cells
+    DebugLoc:        { File: 'outputs/bayer-gray/middle-ground/x86.c', 
+                       Line: 17, Column: 0 }
+  - String:          ''' inlined into '''
+  - Caller:          candidate_block
+    DebugLoc:        { File: 'outputs/bayer-gray/middle-ground/grayscale_template.h', 
+                       Line: 30, Column: 0 }
+  - String:          ''''
+  - String:          ' with '
+  - String:          '(cost='
+  - Cost:            '-25'
+  - String:          ', threshold='
+  - Threshold:       '974'
+  - String:          ')'
+  - String:          ' at callsite '
+  - String:          candidate_block
+  - String:          ':'
+  - Line:            '33'
+  - String:          ':'
+  - Column:          '55'
+  - String:          ';'
+...
+--- !Passed
+Pass:            inline
+Name:            Inlined
+DebugLoc:        { File: 'outputs/bayer-gray/middle-ground/grayscale_template.h', 
+                   Line: 62, Column: 32 }
+Function:        candidate_block
+Args:
+  - String:          ''''
+  - Callee:          load_cells
+    DebugLoc:        { File: 'outputs/bayer-gray/middle-ground/x86.c', 
+                       Line: 17, Column: 0 }
+  - String:          ''' inlined into '''
+  - Caller:          candidate_block
+    DebugLoc:        { File: 'outputs/bayer-gray/middle-ground/grayscale_template.h', 
+                       Line: 30, Column: 0 }
+  - String:          ''''
+  - String:          ' with '
+  - String:          '(cost='
+  - Cost:            '-25'
+  - String:          ', threshold='
+  - Threshold:       '974'
+  - String:          ')'
+  - String:          ' at callsite '
+  - String:          candidate_block
+  - String:          ':'
+  - Line:            '34'
+  - String:          ':'
+  - Column:          '32'
+  - String:          ';'
+...
+--- !Passed
+Pass:            inline
+Name:            Inlined
+DebugLoc:        { File: 'outputs/bayer-gray/middle-ground/grayscale_template.h', 
+                   Line: 62, Column: 53 }
+Function:        candidate_block
+Args:
+  - String:          ''''
+  - Callee:          load_cells
+    DebugLoc:        { File: 'outputs/bayer-gray/middle-ground/x86.c', 
+                       Line: 17, Column: 0 }
+  - String:          ''' inlined into '''
+  - Caller:          candidate_block
+    DebugLoc:        { File: 'outputs/bayer-gray/middle-ground/grayscale_template.h', 
+                       Line: 30, Column: 0 }
+  - String:          ''''
+  - String:          ' with '
+  - String:          '(cost='
+  - Cost:            '-25'
+  - String:          ', threshold='
+  - Threshold:       '974'
+  - String:          ')'
+  - String:          ' at callsite '
+  - String:          candidate_block
+  - String:          ':'
+  - Line:            '34'
+  - String:          ':'
+  - Column:          '53'
+  - String:          ';'
+...
+--- !Passed
+Pass:            inline
+Name:            Inlined
+DebugLoc:        { File: 'outputs/bayer-gray/middle-ground/grayscale_template.h', 
+                   Line: 61, Column: 23 }
+Function:        candidate_block
+Args:
+  - String:          ''''
+  - Callee:          average4
+    DebugLoc:        { File: 'outputs/bayer-gray/middle-ground/grayscale_template.h', 
+                       Line: 11, Column: 0 }
+  - String:          ''' inlined into '''
+  - Caller:          candidate_block
+    DebugLoc:        { File: 'outputs/bayer-gray/middle-ground/grayscale_template.h', 
+                       Line: 30, Column: 0 }
+  - String:          ''''
+  - String:          ' with '
+  - String:          '(cost='
+  - Cost:            '-30'
+  - String:          ', threshold='
+  - Threshold:       '974'
+  - String:          ')'
+  - String:          ' at callsite '
+  - String:          candidate_block
+  - String:          ':'
+  - Line:            '33'
+  - String:          ':'
+  - Column:          '23'
+  - String:          ';'
+...
+--- !Passed
+Pass:            inline
+Name:            Inlined
+DebugLoc:        { File: 'outputs/bayer-gray/middle-ground/grayscale_template.h', 
+                   Line: 63, Column: 22 }
+Function:        candidate_block
+Args:
+  - String:          ''''
+  - Callee:          load_cells
+    DebugLoc:        { File: 'outputs/bayer-gray/middle-ground/x86.c', 
+                       Line: 17, Column: 0 }
+  - String:          ''' inlined into '''
+  - Caller:          candidate_block
+    DebugLoc:        { File: 'outputs/bayer-gray/middle-ground/grayscale_template.h', 
+                       Line: 30, Column: 0 }
+  - String:          ''''
+  - String:          ' with '
+  - String:          '(cost='
+  - Cost:            '-25'
+  - String:          ', threshold='
+  - Threshold:       '974'
+  - String:          ')'
+  - String:          ' at callsite '
+  - String:          candidate_block
+  - String:          ':'
+  - Line:            '35'
+  - String:          ':'
+  - Column:          '22'
+  - String:          ';'
+...
+--- !Passed
+Pass:            inline
+Name:            Inlined
+DebugLoc:        { File: 'outputs/bayer-gray/middle-ground/grayscale_template.h', 
+                   Line: 64, Column: 21 }
+Function:        candidate_block
+Args:
+  - String:          ''''
+  - Callee:          load_cells
+    DebugLoc:        { File: 'outputs/bayer-gray/middle-ground/x86.c', 
+                       Line: 17, Column: 0 }
+  - String:          ''' inlined into '''
+  - Caller:          candidate_block
+    DebugLoc:        { File: 'outputs/bayer-gray/middle-ground/grayscale_template.h', 
+                       Line: 30, Column: 0 }
+  - String:          ''''
+  - String:          ' with '
+  - String:          '(cost='
+  - Cost:            '-25'
+  - String:          ', threshold='
+  - Threshold:       '974'
+  - String:          ')'
+  - String:          ' at callsite '
+  - String:          candidate_block
+  - String:          ':'
+  - Line:            '36'
+  - String:          ':'
+  - Column:          '21'
+  - String:          ';'
+...
+--- !Passed
+Pass:            inline
+Name:            Inlined
+DebugLoc:        { File: 'outputs/bayer-gray/middle-ground/grayscale_template.h', 
+                   Line: 65, Column: 32 }
+Function:        candidate_block
+Args:
+  - String:          ''''
+  - Callee:          load_cells
+    DebugLoc:        { File: 'outputs/bayer-gray/middle-ground/x86.c', 
+                       Line: 17, Column: 0 }
+  - String:          ''' inlined into '''
+  - Caller:          candidate_block
+    DebugLoc:        { File: 'outputs/bayer-gray/middle-ground/grayscale_template.h', 
+                       Line: 30, Column: 0 }
+  - String:          ''''
+  - String:          ' with '
+  - String:          '(cost='
+  - Cost:            '-25'
+  - String:          ', threshold='
+  - Threshold:       '974'
+  - String:          ')'
+  - String:          ' at callsite '
+  - String:          candidate_block
+  - String:          ':'
+  - Line:            '37'
+  - String:          ':'
+  - Column:          '32'
+  - String:          ';'
+...
+--- !Passed
+Pass:            inline
+Name:            Inlined
+DebugLoc:        { File: 'outputs/bayer-gray/middle-ground/grayscale_template.h', 
+                   Line: 65, Column: 49 }
+Function:        candidate_block
+Args:
+  - String:          ''''
+  - Callee:          load_cells
+    DebugLoc:        { File: 'outputs/bayer-gray/middle-ground/x86.c', 
+                       Line: 17, Column: 0 }
+  - String:          ''' inlined into '''
+  - Caller:          candidate_block
+    DebugLoc:        { File: 'outputs/bayer-gray/middle-ground/grayscale_template.h', 
+                       Line: 30, Column: 0 }
+  - String:          ''''
+  - String:          ' with '
+  - String:          '(cost='
+  - Cost:            '-25'
+  - String:          ', threshold='
+  - Threshold:       '974'
+  - String:          ')'
+  - String:          ' at callsite '
+  - String:          candidate_block
+  - String:          ':'
+  - Line:            '37'
+  - String:          ':'
+  - Column:          '49'
+  - String:          ';'
+...
+--- !Passed
+Pass:            inline
+Name:            Inlined
+DebugLoc:        { File: 'outputs/bayer-gray/middle-ground/grayscale_template.h', 
+                   Line: 66, Column: 32 }
+Function:        candidate_block
+Args:
+  - String:          ''''
+  - Callee:          load_cells
+    DebugLoc:        { File: 'outputs/bayer-gray/middle-ground/x86.c', 
+                       Line: 17, Column: 0 }
+  - String:          ''' inlined into '''
+  - Caller:          candidate_block
+    DebugLoc:        { File: 'outputs/bayer-gray/middle-ground/grayscale_template.h', 
+                       Line: 30, Column: 0 }
+  - String:          ''''
+  - String:          ' with '
+  - String:          '(cost='
+  - Cost:            '-25'
+  - String:          ', threshold='
+  - Threshold:       '974'
+  - String:          ')'
+  - String:          ' at callsite '
+  - String:          candidate_block
+  - String:          ':'
+  - Line:            '38'
+  - String:          ':'
+  - Column:          '32'
+  - String:          ';'
+...
+--- !Passed
+Pass:            inline
+Name:            Inlined
+DebugLoc:        { File: 'outputs/bayer-gray/middle-ground/grayscale_template.h', 
+                   Line: 66, Column: 56 }
+Function:        candidate_block
+Args:
+  - String:          ''''
+  - Callee:          load_cells
+    DebugLoc:        { File: 'outputs/bayer-gray/middle-ground/x86.c', 
+                       Line: 17, Column: 0 }
+  - String:          ''' inlined into '''
+  - Caller:          candidate_block
+    DebugLoc:        { File: 'outputs/bayer-gray/middle-ground/grayscale_template.h', 
+                       Line: 30, Column: 0 }
+  - String:          ''''
+  - String:          ' with '
+  - String:          '(cost='
+  - Cost:            '-25'
+  - String:          ', threshold='
+  - Threshold:       '974'
+  - String:          ')'
+  - String:          ' at callsite '
+  - String:          candidate_block
+  - String:          ':'
+  - Line:            '38'
+  - String:          ':'
+  - Column:          '56'
+  - String:          ';'
+...
+--- !Passed
+Pass:            inline
+Name:            Inlined
+DebugLoc:        { File: 'outputs/bayer-gray/middle-ground/grayscale_template.h', 
+                   Line: 65, Column: 23 }
+Function:        candidate_block
+Args:
+  - String:          ''''
+  - Callee:          average4
+    DebugLoc:        { File: 'outputs/bayer-gray/middle-ground/grayscale_template.h', 
+                       Line: 11, Column: 0 }
+  - String:          ''' inlined into '''
+  - Caller:          candidate_block
+    DebugLoc:        { File: 'outputs/bayer-gray/middle-ground/grayscale_template.h', 
+                       Line: 30, Column: 0 }
+  - String:          ''''
+  - String:          ' with '
+  - String:          '(cost='
+  - Cost:            '-30'
+  - String:          ', threshold='
+  - Threshold:       '974'
+  - String:          ')'
+  - String:          ' at callsite '
+  - String:          candidate_block
+  - String:          ':'
+  - Line:            '37'
+  - String:          ':'
+  - Column:          '23'
+  - String:          ';'
+...
+--- !Passed
+Pass:            inline
+Name:            Inlined
+DebugLoc:        { File: 'outputs/bayer-gray/middle-ground/grayscale_template.h', 
+                   Line: 67, Column: 31 }
+Function:        candidate_block
+Args:
+  - String:          ''''
+  - Callee:          load_cells
+    DebugLoc:        { File: 'outputs/bayer-gray/middle-ground/x86.c', 
+                       Line: 17, Column: 0 }
+  - String:          ''' inlined into '''
+  - Caller:          candidate_block
+    DebugLoc:        { File: 'outputs/bayer-gray/middle-ground/grayscale_template.h', 
+                       Line: 30, Column: 0 }
+  - String:          ''''
+  - String:          ' with '
+  - String:          '(cost='
+  - Cost:            '-25'
+  - String:          ', threshold='
+  - Threshold:       '974'
+  - String:          ')'
+  - String:          ' at callsite '
+  - String:          candidate_block
+  - String:          ':'
+  - Line:            '39'
+  - String:          ':'
+  - Column:          '31'
+  - String:          ';'
+...
+--- !Passed
+Pass:            inline
+Name:            Inlined
+DebugLoc:        { File: 'outputs/bayer-gray/middle-ground/grayscale_template.h', 
+                   Line: 67, Column: 52 }
+Function:        candidate_block
+Args:
+  - String:          ''''
+  - Callee:          load_cells
+    DebugLoc:        { File: 'outputs/bayer-gray/middle-ground/x86.c', 
+                       Line: 17, Column: 0 }
+  - String:          ''' inlined into '''
+  - Caller:          candidate_block
+    DebugLoc:        { File: 'outputs/bayer-gray/middle-ground/grayscale_template.h', 
+                       Line: 30, Column: 0 }
+  - String:          ''''
+  - String:          ' with '
+  - String:          '(cost='
+  - Cost:            '-25'
+  - String:          ', threshold='
+  - Threshold:       '974'
+  - String:          ')'
+  - String:          ' at callsite '
+  - String:          candidate_block
+  - String:          ':'
+  - Line:            '39'
+  - String:          ':'
+  - Column:          '52'
+  - String:          ';'
+...
+--- !Passed
+Pass:            inline
+Name:            Inlined
+DebugLoc:        { File: 'outputs/bayer-gray/middle-ground/grayscale_template.h', 
+                   Line: 68, Column: 31 }
+Function:        candidate_block
+Args:
+  - String:          ''''
+  - Callee:          load_cells
+    DebugLoc:        { File: 'outputs/bayer-gray/middle-ground/x86.c', 
+                       Line: 17, Column: 0 }
+  - String:          ''' inlined into '''
+  - Caller:          candidate_block
+    DebugLoc:        { File: 'outputs/bayer-gray/middle-ground/grayscale_template.h', 
+                       Line: 30, Column: 0 }
+  - String:          ''''
+  - String:          ' with '
+  - String:          '(cost='
+  - Cost:            '-25'
+  - String:          ', threshold='
+  - Threshold:       '974'
+  - String:          ')'
+  - String:          ' at callsite '
+  - String:          candidate_block
+  - String:          ':'
+  - Line:            '40'
+  - String:          ':'
+  - Column:          '31'
+  - String:          ';'
+...
+--- !Passed
+Pass:            inline
+Name:            Inlined
+DebugLoc:        { File: 'outputs/bayer-gray/middle-ground/grayscale_template.h', 
+                   Line: 68, Column: 54 }
+Function:        candidate_block
+Args:
+  - String:          ''''
+  - Callee:          load_cells
+    DebugLoc:        { File: 'outputs/bayer-gray/middle-ground/x86.c', 
+                       Line: 17, Column: 0 }
+  - String:          ''' inlined into '''
+  - Caller:          candidate_block
+    DebugLoc:        { File: 'outputs/bayer-gray/middle-ground/grayscale_template.h', 
+                       Line: 30, Column: 0 }
+  - String:          ''''
+  - String:          ' with '
+  - String:          '(cost='
+  - Cost:            '-25'
+  - String:          ', threshold='
+  - Threshold:       '974'
+  - String:          ')'
+  - String:          ' at callsite '
+  - String:          candidate_block
+  - String:          ':'
+  - Line:            '40'
+  - String:          ':'
+  - Column:          '54'
+  - String:          ';'
+...
+--- !Passed
+Pass:            inline
+Name:            Inlined
+DebugLoc:        { File: 'outputs/bayer-gray/middle-ground/grayscale_template.h', 
+                   Line: 67, Column: 22 }
+Function:        candidate_block
+Args:
+  - String:          ''''
+  - Callee:          average4
+    DebugLoc:        { File: 'outputs/bayer-gray/middle-ground/grayscale_template.h', 
+                       Line: 11, Column: 0 }
+  - String:          ''' inlined into '''
+  - Caller:          candidate_block
+    DebugLoc:        { File: 'outputs/bayer-gray/middle-ground/grayscale_template.h', 
+                       Line: 30, Column: 0 }
+  - String:          ''''
+  - String:          ' with '
+  - String:          '(cost='
+  - Cost:            '-15030'
+  - String:          ', threshold='
+  - Threshold:       '974'
+  - String:          ')'
+  - String:          ' at callsite '
+  - String:          candidate_block
+  - String:          ':'
+  - Line:            '39'
+  - String:          ':'
+  - Column:          '22'
+  - String:          ';'
+...
+--- !Passed
+Pass:            inline
+Name:            Inlined
+DebugLoc:        { File: 'outputs/bayer-gray/middle-ground/grayscale_template.h', 
+                   Line: 69, Column: 30 }
+Function:        candidate_block
+Args:
+  - String:          ''''
+  - Callee:          load_cells
+    DebugLoc:        { File: 'outputs/bayer-gray/middle-ground/x86.c', 
+                       Line: 17, Column: 0 }
+  - String:          ''' inlined into '''
+  - Caller:          candidate_block
+    DebugLoc:        { File: 'outputs/bayer-gray/middle-ground/grayscale_template.h', 
+                       Line: 30, Column: 0 }
+  - String:          ''''
+  - String:          ' with '
+  - String:          '(cost='
+  - Cost:            '-25'
+  - String:          ', threshold='
+  - Threshold:       '974'
+  - String:          ')'
+  - String:          ' at callsite '
+  - String:          candidate_block
+  - String:          ':'
+  - Line:            '41'
+  - String:          ':'
+  - Column:          '30'
+  - String:          ';'
+...
+--- !Passed
+Pass:            inline
+Name:            Inlined
+DebugLoc:        { File: 'outputs/bayer-gray/middle-ground/grayscale_template.h', 
+                   Line: 69, Column: 50 }
+Function:        candidate_block
+Args:
+  - String:          ''''
+  - Callee:          load_cells
+    DebugLoc:        { File: 'outputs/bayer-gray/middle-ground/x86.c', 
+                       Line: 17, Column: 0 }
+  - String:          ''' inlined into '''
+  - Caller:          candidate_block
+    DebugLoc:        { File: 'outputs/bayer-gray/middle-ground/grayscale_template.h', 
+                       Line: 30, Column: 0 }
+  - String:          ''''
+  - String:          ' with '
+  - String:          '(cost='
+  - Cost:            '-25'
+  - String:          ', threshold='
+  - Threshold:       '974'
+  - String:          ')'
+  - String:          ' at callsite '
+  - String:          candidate_block
+  - String:          ':'
+  - Line:            '41'
+  - String:          ':'
+  - Column:          '50'
+  - String:          ';'
+...
+--- !Passed
+Pass:            inline
+Name:            Inlined
+DebugLoc:        { File: 'outputs/bayer-gray/middle-ground/grayscale_template.h', 
+                   Line: 69, Column: 21 }
+Function:        candidate_block
+Args:
+  - String:          ''''
+  - Callee:          average2
+    DebugLoc:        { File: 'outputs/bayer-gray/middle-ground/grayscale_template.h', 
+                       Line: 5, Column: 0 }
+  - String:          ''' inlined into '''
+  - Caller:          candidate_block
+    DebugLoc:        { File: 'outputs/bayer-gray/middle-ground/grayscale_template.h', 
+                       Line: 30, Column: 0 }
+  - String:          ''''
+  - String:          ' with '
+  - String:          '(cost='
+  - Cost:            '-30'
+  - String:          ', threshold='
+  - Threshold:       '974'
+  - String:          ')'
+  - String:          ' at callsite '
+  - String:          candidate_block
+  - String:          ':'
+  - Line:            '41'
+  - String:          ':'
+  - Column:          '21'
+  - String:          ';'
+...
+--- !Passed
+Pass:            inline
+Name:            Inlined
+DebugLoc:        { File: 'outputs/bayer-gray/middle-ground/grayscale_template.h', 
+                   Line: 70, Column: 23 }
+Function:        candidate_block
+Args:
+  - String:          ''''
+  - Callee:          load_cells
+    DebugLoc:        { File: 'outputs/bayer-gray/middle-ground/x86.c', 
+                       Line: 17, Column: 0 }
+  - String:          ''' inlined into '''
+  - Caller:          candidate_block
+    DebugLoc:        { File: 'outputs/bayer-gray/middle-ground/grayscale_template.h', 
+                       Line: 30, Column: 0 }
+  - String:          ''''
+  - String:          ' with '
+  - String:          '(cost='
+  - Cost:            '-25'
+  - String:          ', threshold='
+  - Threshold:       '974'
+  - String:          ')'
+  - String:          ' at callsite '
+  - String:          candidate_block
+  - String:          ':'
+  - Line:            '42'
+  - String:          ':'
+  - Column:          '23'
+  - String:          ';'
+...
+--- !Passed
+Pass:            inline
+Name:            Inlined
+DebugLoc:        { File: 'outputs/bayer-gray/middle-ground/grayscale_template.h', 
+                   Line: 71, Column: 31 }
+Function:        candidate_block
+Args:
+  - String:          ''''
+  - Callee:          load_cells
+    DebugLoc:        { File: 'outputs/bayer-gray/middle-ground/x86.c', 
+                       Line: 17, Column: 0 }
+  - String:          ''' inlined into '''
+  - Caller:          candidate_block
+    DebugLoc:        { File: 'outputs/bayer-gray/middle-ground/grayscale_template.h', 
+                       Line: 30, Column: 0 }
+  - String:          ''''
+  - String:          ' with '
+  - String:          '(cost='
+  - Cost:            '-25'
+  - String:          ', threshold='
+  - Threshold:       '974'
+  - String:          ')'
+  - String:          ' at callsite '
+  - String:          candidate_block
+  - String:          ':'
+  - Line:            '43'
+  - String:          ':'
+  - Column:          '31'
+  - String:          ';'
+...
+--- !Passed
+Pass:            inline
+Name:            Inlined
+DebugLoc:        { File: 'outputs/bayer-gray/middle-ground/grayscale_template.h', 
+                   Line: 71, Column: 52 }
+Function:        candidate_block
+Args:
+  - String:          ''''
+  - Callee:          load_cells
+    DebugLoc:        { File: 'outputs/bayer-gray/middle-ground/x86.c', 
+                       Line: 17, Column: 0 }
+  - String:          ''' inlined into '''
+  - Caller:          candidate_block
+    DebugLoc:        { File: 'outputs/bayer-gray/middle-ground/grayscale_template.h', 
+                       Line: 30, Column: 0 }
+  - String:          ''''
+  - String:          ' with '
+  - String:          '(cost='
+  - Cost:            '-15025'
+  - String:          ', threshold='
+  - Threshold:       '974'
+  - String:          ')'
+  - String:          ' at callsite '
+  - String:          candidate_block
+  - String:          ':'
+  - Line:            '43'
+  - String:          ':'
+  - Column:          '52'
+  - String:          ';'
+...
+--- !Passed
+Pass:            inline
+Name:            Inlined
+DebugLoc:        { File: 'outputs/bayer-gray/middle-ground/grayscale_template.h', 
+                   Line: 71, Column: 22 }
+Function:        candidate_block
+Args:
+  - String:          ''''
+  - Callee:          average2
+    DebugLoc:        { File: 'outputs/bayer-gray/middle-ground/grayscale_template.h', 
+                       Line: 5, Column: 0 }
+  - String:          ''' inlined into '''
+  - Caller:          candidate_block
+    DebugLoc:        { File: 'outputs/bayer-gray/middle-ground/grayscale_template.h', 
+                       Line: 30, Column: 0 }
+  - String:          ''''
+  - String:          ' with '
+  - String:          '(cost='
+  - Cost:            '-15030'
+  - String:          ', threshold='
+  - Threshold:       '974'
+  - String:          ')'
+  - String:          ' at callsite '
+  - String:          candidate_block
+  - String:          ':'
+  - Line:            '43'
+  - String:          ':'
+  - Column:          '22'
+  - String:          ';'
+...
+--- !Passed
+Pass:            inline
+Name:            Inlined
+DebugLoc:        { File: 'outputs/bayer-gray/middle-ground/grayscale_template.h', 
+                   Line: 85, Column: 9 }
+Function:        candidate_block
+Args:
+  - String:          ''''
+  - Callee:          store_cells
+    DebugLoc:        { File: 'outputs/bayer-gray/middle-ground/x86.c', 
+                       Line: 23, Column: 0 }
+  - String:          ''' inlined into '''
+  - Caller:          candidate_block
+    DebugLoc:        { File: 'outputs/bayer-gray/middle-ground/grayscale_template.h', 
+                       Line: 30, Column: 0 }
+  - String:          ''''
+  - String:          ' with '
+  - String:          '(cost='
+  - Cost:            '-15005'
+  - String:          ', threshold='
+  - Threshold:       '974'
+  - String:          ')'
+  - String:          ' at callsite '
+  - String:          candidate_block
+  - String:          ':'
+  - Line:            '57'
+  - String:          ':'
+  - Column:          '9'
+  - String:          ';'
+...
+--- !Passed
+Pass:            inline
+Name:            Inlined
+DebugLoc:        { File: 'outputs/bayer-gray/middle-ground/grayscale_template.h', 
+                   Line: 82, Column: 28 }
+Function:        candidate_block
+Args:
+  - String:          ''''
+  - Callee:          grayscale
+    DebugLoc:        { File: 'outputs/bayer-gray/middle-ground/grayscale_template.h', 
+                       Line: 18, Column: 0 }
+  - String:          ''' inlined into '''
+  - Caller:          candidate_block
+    DebugLoc:        { File: 'outputs/bayer-gray/middle-ground/grayscale_template.h', 
+                       Line: 30, Column: 0 }
+  - String:          ''''
+  - String:          ' with '
+  - String:          '(cost='
+  - Cost:            '-14955'
+  - String:          ', threshold='
+  - Threshold:       '1574'
+  - String:          ')'
+  - String:          ' at callsite '
+  - String:          candidate_block
+  - String:          ':'
+  - Line:            '54'
+  - String:          ':'
+  - Column:          '28'
+  - String:          ';'
+...
+--- !Passed
+Pass:            licm
+Name:            Hoisted
+DebugLoc:        { File: 'outputs/bayer-gray/middle-ground/grayscale_template.h', 
+                   Line: 82, Column: 38 }
+Function:        candidate_block
+Args:
+  - String:          'hoisting '
+  - Inst:            zext
+    DebugLoc:        { File: 'outputs/bayer-gray/middle-ground/grayscale_template.h', 
+                       Line: 82, Column: 38 }
+...
+--- !Passed
+Pass:            licm
+Name:            Hoisted
+DebugLoc:        { File: 'outputs/bayer-gray/middle-ground/grayscale_template.h', 
+                   Line: 82, Column: 38 }
+Function:        candidate_block
+Args:
+  - String:          'hoisting '
+  - Inst:            getelementptr
+    DebugLoc:        { File: 'outputs/bayer-gray/middle-ground/grayscale_template.h', 
+                       Line: 82, Column: 38 }
+...
+--- !Passed
+Pass:            licm
+Name:            Hoisted
+DebugLoc:        { File: 'outputs/bayer-gray/middle-ground/grayscale_template.h', 
+                   Line: 82, Column: 56 }
+Function:        candidate_block
+Args:
+  - String:          'hoisting '
+  - Inst:            getelementptr
+    DebugLoc:        { File: 'outputs/bayer-gray/middle-ground/grayscale_template.h', 
+                       Line: 82, Column: 56 }
+...
+--- !Passed
+Pass:            licm
+Name:            Hoisted
+DebugLoc:        { File: 'outputs/bayer-gray/middle-ground/grayscale_template.h', 
+                   Line: 83, Column: 39 }
+Function:        candidate_block
+Args:
+  - String:          'hoisting '
+  - Inst:            getelementptr
+    DebugLoc:        { File: 'outputs/bayer-gray/middle-ground/grayscale_template.h', 
+                       Line: 83, Column: 39 }
+...
+--- !Passed
+Pass:            licm
+Name:            Hoisted
+DebugLoc:        { File: 'outputs/bayer-gray/middle-ground/grayscale_template.h', 
+                   Line: 20, Column: 31 }
+Function:        candidate_block
+Args:
+  - String:          'hoisting '
+  - Inst:            insertelement
+    DebugLoc:        { File: 'outputs/bayer-gray/middle-ground/grayscale_template.h', 
+                       Line: 20, Column: 31 }
+...
+--- !Passed
+Pass:            licm
+Name:            Hoisted
+DebugLoc:        { File: 'outputs/bayer-gray/middle-ground/grayscale_template.h', 
+                   Line: 20, Column: 31 }
+Function:        candidate_block
+Args:
+  - String:          'hoisting '
+  - Inst:            shufflevector
+    DebugLoc:        { File: 'outputs/bayer-gray/middle-ground/grayscale_template.h', 
+                       Line: 20, Column: 31 }
+...
+--- !Passed
+Pass:            licm
+Name:            Hoisted
+DebugLoc:        { File: 'outputs/bayer-gray/middle-ground/grayscale_template.h', 
+                   Line: 20, Column: 75 }
+Function:        candidate_block
+Args:
+  - String:          'hoisting '
+  - Inst:            insertelement
+    DebugLoc:        { File: 'outputs/bayer-gray/middle-ground/grayscale_template.h', 
+                       Line: 20, Column: 75 }
+...
+--- !Passed
+Pass:            licm
+Name:            Hoisted
+DebugLoc:        { File: 'outputs/bayer-gray/middle-ground/grayscale_template.h', 
+                   Line: 20, Column: 75 }
+Function:        candidate_block
+Args:
+  - String:          'hoisting '
+  - Inst:            shufflevector
+    DebugLoc:        { File: 'outputs/bayer-gray/middle-ground/grayscale_template.h', 
+                       Line: 20, Column: 75 }
+...
+--- !Passed
+Pass:            licm
+Name:            Hoisted
+Function:        candidate_block
+Args:
+  - String:          'hoisting '
+  - Inst:            insertelement
+...
+--- !Passed
+Pass:            licm
+Name:            Hoisted
+Function:        candidate_block
+Args:
+  - String:          'hoisting '
+  - Inst:            shufflevector
+...
+--- !Passed
+Pass:            licm
+Name:            Hoisted
+Function:        candidate_block
+Args:
+  - String:          'hoisting '
+  - Inst:            insertelement
+...
+--- !Passed
+Pass:            licm
+Name:            Hoisted
+Function:        candidate_block
+Args:
+  - String:          'hoisting '
+  - Inst:            shufflevector
+...
+--- !Missed
+Pass:            licm
+Name:            LoadWithLoopInvariantAddressInvalidated
+DebugLoc:        { File: 'outputs/bayer-gray/middle-ground/grayscale_template.h', 
+                   Line: 85, Column: 45 }
+Function:        candidate_block
+Args:
+  - String:          failed to move load with loop-invariant address because the loop may invalidate its value
+...
+--- !Passed
+Pass:            licm
+Name:            Hoisted
+DebugLoc:        { File: 'outputs/bayer-gray/middle-ground/grayscale_template.h', 
+                   Line: 85, Column: 54 }
+Function:        candidate_block
+Args:
+  - String:          'hoisting '
+  - Inst:            getelementptr
+    DebugLoc:        { File: 'outputs/bayer-gray/middle-ground/grayscale_template.h', 
+                       Line: 85, Column: 54 }
+...
+--- !Missed
+Pass:            licm
+Name:            LoadWithLoopInvariantAddressInvalidated
+DebugLoc:        { File: 'outputs/bayer-gray/middle-ground/grayscale_template.h', 
+                   Line: 85, Column: 54 }
+Function:        candidate_block
+Args:
+  - String:          failed to move load with loop-invariant address because the loop may invalidate its value
+...
+--- !Missed
+Pass:            licm
+Name:            LoadWithLoopInvariantAddressInvalidated
+DebugLoc:        { File: 'outputs/bayer-gray/middle-ground/grayscale_template.h', 
+                   Line: 85, Column: 45 }
+Function:        candidate_block
+Args:
+  - String:          failed to move load with loop-invariant address because the loop may invalidate its value
+...
+--- !Missed
+Pass:            licm
+Name:            LoadWithLoopInvariantAddressInvalidated
+DebugLoc:        { File: 'outputs/bayer-gray/middle-ground/grayscale_template.h', 
+                   Line: 85, Column: 54 }
+Function:        candidate_block
+Args:
+  - String:          failed to move load with loop-invariant address because the loop may invalidate its value
+...
+--- !Passed
+Pass:            loop-unroll
+Name:            FullyUnrolled
+DebugLoc:        { File: 'outputs/bayer-gray/middle-ground/grayscale_template.h', 
+                   Line: 81, Column: 9 }
+Function:        candidate_block
+Args:
+  - String:          'completely unrolled loop with '
+  - UnrollCount:     '2'
+  - String:          ' iterations'
+...
+--- !Passed
+Pass:            loop-unroll
+Name:            FullyUnrolled
+DebugLoc:        { File: 'outputs/bayer-gray/middle-ground/grayscale_template.h', 
+                   Line: 76, Column: 5 }
+Function:        candidate_block
+Args:
+  - String:          'completely unrolled loop with '
+  - UnrollCount:     '2'
+  - String:          ' iterations'
+...
+--- !Missed
+Pass:            slp-vectorizer
+Name:            NotBeneficial
+DebugLoc:        { File: 'outputs/bayer-gray/middle-ground/grayscale_template.h', 
+                   Line: 34, Column: 30 }
+Function:        candidate_block
+Args:
+  - String:          'List vectorization was possible but not beneficial with cost '
+  - Cost:            '0'
+  - String:          ' >= '
+  - Treshold:        '0'
+...
+--- !Missed
+Pass:            slp-vectorizer
+Name:            NotBeneficial
+DebugLoc:        { File: 'outputs/bayer-gray/middle-ground/grayscale_template.h', 
+                   Line: 34, Column: 30 }
+Function:        candidate_block
+Args:
+  - String:          'List vectorization was possible but not beneficial with cost '
+  - Cost:            '0'
+  - String:          ' >= '
+  - Treshold:        '0'
+...
+--- !Missed
+Pass:            slp-vectorizer
+Name:            NotPossible
+DebugLoc:        { File: 'outputs/bayer-gray/middle-ground/grayscale_template.h', 
+                   Line: 34, Column: 35 }
+Function:        candidate_block
+Args:
+  - String:          'Cannot SLP vectorize list: vectorization was impossible'
+  - String:          ' with available vectorization factors'
+...
+--- !Missed
+Pass:            slp-vectorizer
+Name:            NotBeneficial
+DebugLoc:        { File: 'outputs/bayer-gray/middle-ground/grayscale_template.h', 
+                   Line: 34, Column: 35 }
+Function:        candidate_block
+Args:
+  - String:          'List vectorization was possible but not beneficial with cost '
+  - Cost:            '0'
+  - String:          ' >= '
+  - Treshold:        '0'
+...
+--- !Missed
+Pass:            slp-vectorizer
+Name:            NotBeneficial
+DebugLoc:        { File: 'outputs/bayer-gray/middle-ground/grayscale_template.h', 
+                   Line: 34, Column: 35 }
+Function:        candidate_block
+Args:
+  - String:          'List vectorization was possible but not beneficial with cost '
+  - Cost:            '0'
+  - String:          ' >= '
+  - Treshold:        '0'
+...
+--- !Missed
+Pass:            regalloc
+Name:            SpillReloadCopies
+DebugLoc:        { File: 'outputs/bayer-gray/middle-ground/grayscale_template.h', 
+                   Line: 28, Column: 1 }
+Function:        candidate_block
+Args:
+  - NumSpills:       '6'
+  - String:          ' spills '
+  - TotalSpillsCost: '3.000000e+00'
+  - String:          ' total spills cost '
+  - NumFoldedReloads: '3'
+  - String:          ' folded reloads '
+  - TotalFoldedReloadsCost: '3.000000e+00'
+  - String:          ' total folded reloads cost '
+  - NumVRCopies:     '1'
+  - String:          ' virtual registers copies '
+  - TotalCopiesCost: '1.000000e+00'
+  - String:          ' total copies cost '
+  - String:          generated in function
+...
+--- !Analysis
+Pass:            prolog-epilog
+Name:            StackSize
+DebugLoc:        { File: 'outputs/bayer-gray/middle-ground/grayscale_template.h', 
+                   Line: 30, Column: 0 }
+Function:        candidate_block
+Args:
+  - NumStackBytes:   '0'
+  - String:          ' stack bytes in function '''
+  - Function:        candidate_block
+  - String:          ''''
+...
+--- !Analysis
+Pass:            asm-printer
+Name:            InstructionMix
+DebugLoc:        { File: 'outputs/bayer-gray/middle-ground/grayscale_template.h', 
+                   Line: 0, Column: 0 }
+Function:        candidate_block
+Args:
+  - String:          'BasicBlock: '
+  - BasicBlock:      ''
+  - String:          "\n"
+  - String:          CMP32ri
+  - String:          ': '
+  - INST_CMP32ri:    '1'
+  - String:          "\n"
+  - String:          JCC_1
+  - String:          ': '
+  - INST_JCC_1:      '1'
+  - String:          "\n"
+  - String:          MOV64rr
+  - String:          ': '
+  - INST_MOV64rr:    '1'
+  - String:          "\n"
+  - String:          NEG64r
+  - String:          ': '
+  - INST_NEG64r:     '1'
+  - String:          "\n"
+...
+--- !Analysis
+Pass:            asm-printer
+Name:            InstructionMix
+DebugLoc:        { File: 'outputs/bayer-gray/middle-ground/grayscale_template.h', 
+                   Line: 0, Column: 0 }
+Function:        candidate_block
+Args:
+  - String:          'BasicBlock: '
+  - BasicBlock:      ''
+  - String:          "\n"
+  - String:          VPANDrr
+  - String:          ': '
+  - INST_VPANDrr:    '13'
+  - String:          "\n"
+  - String:          VPANDrm
+  - String:          ': '
+  - INST_VPANDrm:    '9'
+  - String:          "\n"
+  - String:          VPMOVZXWDYrr
+  - String:          ': '
+  - INST_VPMOVZXWDYrr: '8'
+  - String:          "\n"
+  - String:          VPADDWrr
+  - String:          ': '
+  - INST_VPADDWrr:   '7'
+  - String:          "\n"
+  - String:          VMOVDQUrm
+  - String:          ': '
+  - INST_VMOVDQUrm:  '5'
+  - String:          "\n"
+  - String:          VPADDDYrr
+  - String:          ': '
+  - INST_VPADDDYrr:  '5'
+  - String:          "\n"
+  - String:          VPSRLWri
+  - String:          ': '
+  - INST_VPSRLWri:   '5'
+  - String:          "\n"
+  - String:          VPADDBrr
+  - String:          ': '
+  - INST_VPADDBrr:   '3'
+  - String:          "\n"
+  - String:          VPSRLDYri
+  - String:          ': '
+  - INST_VPSRLDYri:  '3'
+  - String:          "\n"
+  - String:          VPXORrr
+  - String:          ': '
+  - INST_VPXORrr:    '3'
+  - String:          "\n"
+  - String:          VMOVDQAmr
+  - String:          ': '
+  - INST_VMOVDQAmr:  '2'
+  - String:          "\n"
+  - String:          VMOVDQArm
+  - String:          ': '
+  - INST_VMOVDQArm:  '2'
+  - String:          "\n"
+  - String:          JMP_1
+  - String:          ': '
+  - INST_JMP_1:      '1'
+  - String:          "\n"
+  - String:          VMOVDQUYmr
+  - String:          ': '
+  - INST_VMOVDQUYmr: '1'
+  - String:          "\n"
+  - String:          VPBROADCASTWrm
+  - String:          ': '
+  - INST_VPBROADCASTWrm: '1'
+  - String:          "\n"
+  - String:          VPMOVZXBDYrr
+  - String:          ': '
+  - INST_VPMOVZXBDYrr: '1'
+  - String:          "\n"
+  - String:          VPSHUFBrm
+  - String:          ': '
+  - INST_VPSHUFBrm:  '1'
+  - String:          "\n"
+...
+--- !Analysis
+Pass:            asm-printer
+Name:            InstructionMix
+DebugLoc:        { File: 'outputs/bayer-gray/middle-ground/grayscale_template.h', 
+                   Line: 0, Column: 0 }
+Function:        candidate_block
+Args:
+  - String:          'BasicBlock: '
+  - BasicBlock:      ''
+  - String:          "\n"
+  - String:          VPANDrr
+  - String:          ': '
+  - INST_VPANDrr:    '16'
+  - String:          "\n"
+  - String:          VPADDWrr
+  - String:          ': '
+  - INST_VPADDWrr:   '11'
+  - String:          "\n"
+  - String:          VPANDrm
+  - String:          ': '
+  - INST_VPANDrm:    '8'
+  - String:          "\n"
+  - String:          VPSRLWri
+  - String:          ': '
+  - INST_VPSRLWri:   '8'
+  - String:          "\n"
+  - String:          VMOVDQUrm
+  - String:          ': '
+  - INST_VMOVDQUrm:  '6'
+  - String:          "\n"
+  - String:          VPMOVZXWDYrr
+  - String:          ': '
+  - INST_VPMOVZXWDYrr: '5'
+  - String:          "\n"
+  - String:          VPADDBrr
+  - String:          ': '
+  - INST_VPADDBrr:   '4'
+  - String:          "\n"
+  - String:          VPXORrr
+  - String:          ': '
+  - INST_VPXORrr:    '4'
+  - String:          "\n"
+  - String:          VMOVDQAmr
+  - String:          ': '
+  - INST_VMOVDQAmr:  '2'
+  - String:          "\n"
+  - String:          VMOVDQArm
+  - String:          ': '
+  - INST_VMOVDQArm:  '2'
+  - String:          "\n"
+  - String:          VPMOVZXBDYrr
+  - String:          ': '
+  - INST_VPMOVZXBDYrr: '2'
+  - String:          "\n"
+  - String:          VPSHUFBrr
+  - String:          ': '
+  - INST_VPSHUFBrr:  '2'
+  - String:          "\n"
+  - String:          VMOVDQUYmr
+  - String:          ': '
+  - INST_VMOVDQUYmr: '1'
+  - String:          "\n"
+  - String:          VMOVQI2PQIrm
+  - String:          ': '
+  - INST_VMOVQI2PQIrm: '1'
+  - String:          "\n"
+  - String:          VPBROADCASTWrm
+  - String:          ': '
+  - INST_VPBROADCASTWrm: '1'
+  - String:          "\n"
+...
+--- !Analysis
+Pass:            asm-printer
+Name:            InstructionMix
+DebugLoc:        { File: 'outputs/bayer-gray/middle-ground/grayscale_template.h', 
+                   Line: 0, Column: 0 }
+Function:        candidate_block
+Args:
+  - String:          'BasicBlock: '
+  - BasicBlock:      ''
+  - String:          "\n"
+  - String:          VPADDDYrr
+  - String:          ': '
+  - INST_VPADDDYrr:  '20'
+  - String:          "\n"
+  - String:          VPMULLDYrr
+  - String:          ': '
+  - INST_VPMULLDYrr: '15'
+  - String:          "\n"
+  - String:          VPBROADCASTDYrm
+  - String:          ': '
+  - INST_VPBROADCASTDYrm: '8'
+  - String:          "\n"
+  - String:          VPMINUDYrr
+  - String:          ': '
+  - INST_VPMINUDYrr: '7'
+  - String:          "\n"
+  - String:          VPSRLDYri
+  - String:          ': '
+  - INST_VPSRLDYri:  '7'
+  - String:          "\n"
+  - String:          VPSRADYri
+  - String:          ': '
+  - INST_VPSRADYri:  '5'
+  - String:          "\n"
+  - String:          VEXTRACTI128rri
+  - String:          ': '
+  - INST_VEXTRACTI128rri: '4'
+  - String:          "\n"
+  - String:          VPACKUSDWrr
+  - String:          ': '
+  - INST_VPACKUSDWrr: '4'
+  - String:          "\n"
+  - String:          VPANDYrr
+  - String:          ': '
+  - INST_VPANDYrr:   '4'
+  - String:          "\n"
+  - String:          MOV32ri
+  - String:          ': '
+  - INST_MOV32ri:    '3'
+  - String:          "\n"
+  - String:          VPMOVZXWDYrr
+  - String:          ': '
+  - INST_VPMOVZXWDYrr: '3'
+  - String:          "\n"
+  - String:          CMOV32rr
+  - String:          ': '
+  - INST_CMOV32rr:   '2'
+  - String:          "\n"
+  - String:          SETCCr
+  - String:          ': '
+  - INST_SETCCr:     '2'
+  - String:          "\n"
+  - String:          VMOVDI2PDIrr
+  - String:          ': '
+  - INST_VMOVDI2PDIrr: '2'
+  - String:          "\n"
+  - String:          VMOVDQUmr
+  - String:          ': '
+  - INST_VMOVDQUmr:  '2'
+  - String:          "\n"
+  - String:          VPACKUSWBrr
+  - String:          ': '
+  - INST_VPACKUSWBrr: '2'
+  - String:          "\n"
+  - String:          VPBROADCASTDYrr
+  - String:          ': '
+  - INST_VPBROADCASTDYrr: '2'
+  - String:          "\n"
+  - String:          VPMOVZXWDYrm
+  - String:          ': '
+  - INST_VPMOVZXWDYrm: '2'
+  - String:          "\n"
+  - String:          VPSHUFBrr
+  - String:          ': '
+  - INST_VPSHUFBrr:  '2'
+  - String:          "\n"
+  - String:          CMP32ri
+  - String:          ': '
+  - INST_CMP32ri:    '1'
+  - String:          "\n"
+  - String:          OR8rr
+  - String:          ': '
+  - INST_OR8rr:      '1'
+  - String:          "\n"
+  - String:          RET64
+  - String:          ': '
+  - INST_RET64:      '1'
+  - String:          "\n"
+  - String:          TEST32rr
+  - String:          ': '
+  - INST_TEST32rr:   '1'
+  - String:          "\n"
+  - String:          VMOVDQArm
+  - String:          ': '
+  - INST_VMOVDQArm:  '1'
+  - String:          "\n"
+  - String:          VPMAXSDYrr
+  - String:          ': '
+  - INST_VPMAXSDYrr: '1'
+  - String:          "\n"
+  - String:          VPMINSDYrr
+  - String:          ': '
+  - INST_VPMINSDYrr: '1'
+  - String:          "\n"
+  - String:          VPMULLDYrm
+  - String:          ': '
+  - INST_VPMULLDYrm: '1'
+  - String:          "\n"
+  - String:          VPXORrr
+  - String:          ': '
+  - INST_VPXORrr:    '1'
+  - String:          "\n"
+  - String:          VZEROUPPER
+  - String:          ': '
+  - INST_VZEROUPPER: '1'
+  - String:          "\n"
+...
+--- !Analysis
+Pass:            asm-printer
+Name:            InstructionCount
+DebugLoc:        { File: 'outputs/bayer-gray/middle-ground/grayscale_template.h', 
+                   Line: 30, Column: 0 }
+Function:        candidate_block
+Args:
+  - NumInstructions: '253'
+  - String:          ' instructions in function'
+...

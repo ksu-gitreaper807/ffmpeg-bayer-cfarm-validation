@@ -1,0 +1,3 @@
+Native ARM GCC 15.3.0, GNU size text column (includes read-only data):
+previous libswscale/aarch64/bayer_gray.o: 1276 bytes
+candidate libswscale/aarch64/bayer_gray.o: 872 bytes

@@ -1,0 +1,2 @@
+/job/outputs/bayer-gray/middle-ground/grayscale_template.h:81:9: optimized: loop with 2 iterations completely unrolled (header execution count 357878152)
+/job/outputs/bayer-gray/middle-ground/grayscale_template.h:76:5: optimized: loop with 2 iterations completely unrolled (header execution count 178912238)

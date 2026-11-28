@@ -1,0 +1,12 @@
+/sys/devices/system/cpu/cpu0/cpu_capacity 1024
+/sys/devices/system/cpu/cpu1/cpu_capacity 1024
+/sys/devices/system/cpu/cpu10/cpu_capacity 984
+/sys/devices/system/cpu/cpu11/cpu_capacity 984
+/sys/devices/system/cpu/cpu2/cpu_capacity 279
+/sys/devices/system/cpu/cpu3/cpu_capacity 279
+/sys/devices/system/cpu/cpu4/cpu_capacity 279
+/sys/devices/system/cpu/cpu5/cpu_capacity 279
+/sys/devices/system/cpu/cpu6/cpu_capacity 905
+/sys/devices/system/cpu/cpu7/cpu_capacity 905
+/sys/devices/system/cpu/cpu8/cpu_capacity 866
+/sys/devices/system/cpu/cpu9/cpu_capacity 866

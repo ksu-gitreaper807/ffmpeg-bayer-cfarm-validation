@@ -1,0 +1,1 @@
+Linux cfarm30.cfarm.net 7.3.0-11-generic #12-Ubuntu SMP PREEMPT_DYNAMIC Fri Nov  6 10:32:55 UTC 2026 aarch64 GNU/Linux

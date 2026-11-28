@@ -1,7 +1,9 @@
 # Integrated FFmpeg Bayer-to-grayscale performance validation
 
-The current AVX2/NEON-only PR revision has [fresh integrated validation and
-reproduction commands](integrated-avx2-neon-20261128/README.md). The historical
+The shared-SIMD follow-up has [x86/native ARM measurements, integrated platform
+checks and reproduction commands](shared-simd-20261128/README.md).
+The preceding AVX2/NEON-only revision has [integrated validation
+records](integrated-avx2-neon-20261128/README.md). The historical
 records below remain pinned to the earlier integration.
 
 Additional [native CFarm prototype results](native-cfarm-20261128/README.md)
