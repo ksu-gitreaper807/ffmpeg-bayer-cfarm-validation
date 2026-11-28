@@ -1,0 +1,17 @@
+checkasm:
+ - Random seed: 3517335342
+NEON:
+ - sw_scale.bayer_gray    [OK]
+ - sw_scale.hscale        [OK]
+ - sw_scale.yuv2yuv1      [OK]
+ - sw_scale.yuv2yuvX_8    [OK]
+ - sw_scale.yuv2yuvX_9LE  [OK]
+ - sw_scale.yuv2yuvX_9BE  [OK]
+ - sw_scale.yuv2yuvX_10LE [OK]
+ - sw_scale.yuv2yuvX_10BE [OK]
+ - sw_scale.yuv2yuvX_12LE [OK]
+ - sw_scale.yuv2yuvX_12BE [OK]
+ - sw_scale.yuv2yuvX_14LE [OK]
+ - sw_scale.yuv2yuvX_14BE [OK]
+ - sw_scale.yuv2nv12cX    [OK]
+checkasm: all 1608 tests passed

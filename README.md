@@ -1,5 +1,9 @@
 # Integrated FFmpeg Bayer-to-grayscale performance validation
 
+The current AVX2/NEON-only PR revision has [fresh integrated validation and
+reproduction commands](integrated-avx2-neon-20261128/README.md). The historical
+records below remain pinned to the earlier integration.
+
 Additional [native CFarm prototype results](native-cfarm-20261128/README.md)
 cover x86 AVX2/AVX-512, AArch64 NEON and big-endian POWER10. Those runs exercise
 the standalone prototype and are separate from the integrated-patch records below.

@@ -1,0 +1,29 @@
+checkasm:
+ - CPU: 12th Gen Intel(R) Core(TM) i7-12800H (000906A3)
+ - Random seed: 1628236599
+SSE2:
+ - sw_scale.hscale        [OK]
+ - sw_scale.yuv2yuv1      [OK]
+ - sw_scale.yuv2yuvX_8    [OK]
+ - sw_scale.yuv2yuvX_9LE  [OK]
+ - sw_scale.yuv2yuvX_10LE [OK]
+SSE3:
+ - sw_scale.yuv2yuvX_8    [OK]
+SSSE3:
+ - sw_scale.hscale        [OK]
+SSE4.1:
+ - sw_scale.hscale        [OK]
+ - sw_scale.yuv2yuvX_8    [OK]
+ - sw_scale.yuv2yuvX_9LE  [OK]
+ - sw_scale.yuv2yuvX_10LE [OK]
+AVX:
+ - sw_scale.yuv2yuv1      [OK]
+ - sw_scale.yuv2yuvX_8    [OK]
+ - sw_scale.yuv2yuvX_9LE  [OK]
+ - sw_scale.yuv2yuvX_10LE [OK]
+AVX2:
+ - sw_scale.bayer_gray    [OK]
+ - sw_scale.hscale        [OK]
+ - sw_scale.yuv2yuvX_8    [OK]
+ - sw_scale.yuv2nv12cX    [OK]
+checkasm: all 1728 tests passed

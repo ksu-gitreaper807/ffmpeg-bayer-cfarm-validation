@@ -1,0 +1,13 @@
+TEST    sws-bayer-gray
+CC	libswscale/tests/range_convert.o
+CC	libswscale/tests/unscaled_threaded.o
+CC	libswscale/tests/pixdesc_query.o
+CC	libswscale/tests/floatimg_cmp.o
+LD	libswscale/tests/range_convert
+LD	libswscale/tests/unscaled_threaded
+LD	libswscale/tests/pixdesc_query
+LD	libswscale/tests/floatimg_cmp
+TEST    sws-range-convert
+TEST    sws-unscaled-threaded
+TEST    sws-pixdesc-query
+TEST    sws-floatimg-cmp
