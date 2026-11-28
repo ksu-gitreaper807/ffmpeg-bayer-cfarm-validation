@@ -1,0 +1,145 @@
+pinned_cpu 0
+RUN 0 640 480 avx512 avx512 0.317800
+RUN 0 640 480 reference reference 2.080219
+RUN 0 640 480 reference reference 3.465533
+RUN 0 640 480 auto avx2 0.675093
+RUN 0 640 480 reference reference 2.123251
+RUN 0 640 480 reference reference 2.078107
+RUN 0 640 480 avx512 avx512 0.318622
+RUN 0 640 480 avx512 avx512 0.328095
+RUN 0 640 480 avx512 avx512 0.325672
+RUN 0 640 480 avx512 avx512 0.329233
+RUN 0 640 480 auto avx2 0.521092
+RUN 0 640 480 auto avx2 0.473429
+RUN 0 640 480 auto avx2 0.485994
+RUN 0 640 480 reference reference 2.081779
+RUN 0 640 480 auto avx2 0.470471
+SUMMARY fmt=0 size=640x480 variant=reference route=reference median_ms=2.081779 min_ms=2.078107 max_ms=3.465533
+SUMMARY fmt=0 size=640x480 variant=auto route=avx2 median_ms=0.485994 min_ms=0.470471 max_ms=0.675093
+SUMMARY fmt=0 size=640x480 variant=avx512 route=avx512 median_ms=0.325672 min_ms=0.317800 max_ms=0.329233
+RUN 1 640 480 avx512 avx512 0.331317
+RUN 1 640 480 auto avx2 0.475639
+RUN 1 640 480 avx512 avx512 0.330668
+RUN 1 640 480 reference reference 2.082179
+RUN 1 640 480 auto avx2 0.462649
+RUN 1 640 480 reference reference 2.070168
+RUN 1 640 480 reference reference 2.084710
+RUN 1 640 480 reference reference 2.073192
+RUN 1 640 480 auto avx2 0.457435
+RUN 1 640 480 avx512 avx512 0.329721
+RUN 1 640 480 auto avx2 0.466027
+RUN 1 640 480 avx512 avx512 0.327374
+RUN 1 640 480 reference reference 2.099816
+RUN 1 640 480 avx512 avx512 0.331142
+RUN 1 640 480 auto avx2 0.458367
+SUMMARY fmt=1 size=640x480 variant=reference route=reference median_ms=2.082179 min_ms=2.070168 max_ms=2.099816
+SUMMARY fmt=1 size=640x480 variant=auto route=avx2 median_ms=0.462649 min_ms=0.457435 max_ms=0.475639
+SUMMARY fmt=1 size=640x480 variant=avx512 route=avx512 median_ms=0.330668 min_ms=0.327374 max_ms=0.331317
+RUN 2 640 480 auto avx2 0.455916
+RUN 2 640 480 avx512 avx512 0.331096
+RUN 2 640 480 avx512 avx512 0.327955
+RUN 2 640 480 reference reference 2.088876
+RUN 2 640 480 auto avx2 0.474268
+RUN 2 640 480 avx512 avx512 0.327406
+RUN 2 640 480 auto avx2 0.456917
+RUN 2 640 480 auto avx2 0.490230
+RUN 2 640 480 avx512 avx512 0.331081
+RUN 2 640 480 auto avx2 0.473268
+RUN 2 640 480 reference reference 2.076943
+RUN 2 640 480 reference reference 2.073943
+RUN 2 640 480 reference reference 2.070750
+RUN 2 640 480 avx512 avx512 0.328243
+RUN 2 640 480 reference reference 2.081385
+SUMMARY fmt=2 size=640x480 variant=reference route=reference median_ms=2.076943 min_ms=2.070750 max_ms=2.088876
+SUMMARY fmt=2 size=640x480 variant=auto route=avx2 median_ms=0.473268 min_ms=0.455916 max_ms=0.490230
+SUMMARY fmt=2 size=640x480 variant=avx512 route=avx512 median_ms=0.328243 min_ms=0.327406 max_ms=0.331096
+RUN 3 640 480 avx512 avx512 0.312464
+RUN 3 640 480 auto avx2 0.455183
+RUN 3 640 480 reference reference 2.086775
+RUN 3 640 480 auto avx2 0.459429
+RUN 3 640 480 reference reference 2.080534
+RUN 3 640 480 reference reference 2.075317
+RUN 3 640 480 avx512 avx512 0.315005
+RUN 3 640 480 auto avx2 0.451465
+RUN 3 640 480 avx512 avx512 0.313248
+RUN 3 640 480 reference reference 2.072600
+RUN 3 640 480 auto avx2 0.462648
+RUN 3 640 480 reference reference 2.075981
+RUN 3 640 480 avx512 avx512 0.313296
+RUN 3 640 480 auto avx2 0.451719
+RUN 3 640 480 avx512 avx512 0.313921
+SUMMARY fmt=3 size=640x480 variant=reference route=reference median_ms=2.075981 min_ms=2.072600 max_ms=2.086775
+SUMMARY fmt=3 size=640x480 variant=auto route=avx2 median_ms=0.455183 min_ms=0.451465 max_ms=0.462648
+SUMMARY fmt=3 size=640x480 variant=avx512 route=avx512 median_ms=0.313296 min_ms=0.312464 max_ms=0.315005
+RUN 0 1920 1080 reference reference 14.667589
+RUN 0 1920 1080 reference reference 14.692386
+RUN 0 1920 1080 avx512 avx512 1.728786
+RUN 0 1920 1080 reference reference 14.698767
+RUN 0 1920 1080 reference reference 14.650175
+RUN 0 1920 1080 avx512 avx512 1.719969
+RUN 0 1920 1080 avx512 avx512 1.717300
+RUN 0 1920 1080 auto avx2 2.944240
+RUN 0 1920 1080 reference reference 14.623499
+RUN 0 1920 1080 avx512 avx512 1.712310
+RUN 0 1920 1080 auto avx2 2.886210
+RUN 0 1920 1080 auto avx2 2.930796
+RUN 0 1920 1080 auto avx2 2.923571
+RUN 0 1920 1080 auto avx2 2.934403
+RUN 0 1920 1080 avx512 avx512 1.740965
+SUMMARY fmt=0 size=1920x1080 variant=reference route=reference median_ms=14.667589 min_ms=14.623499 max_ms=14.698767
+SUMMARY fmt=0 size=1920x1080 variant=auto route=avx2 median_ms=2.930796 min_ms=2.886210 max_ms=2.944240
+SUMMARY fmt=0 size=1920x1080 variant=avx512 route=avx512 median_ms=1.719969 min_ms=1.712310 max_ms=1.740965
+RUN 1 1920 1080 auto avx2 3.047831
+RUN 1 1920 1080 avx512 avx512 1.748419
+RUN 1 1920 1080 reference reference 14.680933
+RUN 1 1920 1080 avx512 avx512 1.753173
+RUN 1 1920 1080 reference reference 14.721067
+RUN 1 1920 1080 auto avx2 3.011367
+RUN 1 1920 1080 avx512 avx512 1.748011
+RUN 1 1920 1080 auto avx2 3.035624
+RUN 1 1920 1080 reference reference 15.422376
+RUN 1 1920 1080 avx512 avx512 1.776759
+RUN 1 1920 1080 auto avx2 3.030923
+RUN 1 1920 1080 auto avx2 3.051150
+RUN 1 1920 1080 reference reference 14.651573
+RUN 1 1920 1080 reference reference 14.597980
+RUN 1 1920 1080 avx512 avx512 1.763983
+SUMMARY fmt=1 size=1920x1080 variant=reference route=reference median_ms=14.680933 min_ms=14.597980 max_ms=15.422376
+SUMMARY fmt=1 size=1920x1080 variant=auto route=avx2 median_ms=3.035624 min_ms=3.011367 max_ms=3.051150
+SUMMARY fmt=1 size=1920x1080 variant=avx512 route=avx512 median_ms=1.753173 min_ms=1.748011 max_ms=1.776759
+RUN 2 1920 1080 avx512 avx512 1.739872
+RUN 2 1920 1080 avx512 avx512 1.734075
+RUN 2 1920 1080 auto avx2 2.913046
+RUN 2 1920 1080 auto avx2 2.921582
+RUN 2 1920 1080 avx512 avx512 1.737213
+RUN 2 1920 1080 reference reference 14.617770
+RUN 2 1920 1080 auto avx2 2.901445
+RUN 2 1920 1080 auto avx2 2.897338
+RUN 2 1920 1080 reference reference 14.575453
+RUN 2 1920 1080 reference reference 14.649789
+RUN 2 1920 1080 avx512 avx512 1.760286
+RUN 2 1920 1080 reference reference 14.812749
+RUN 2 1920 1080 avx512 avx512 1.741175
+RUN 2 1920 1080 reference reference 14.869755
+RUN 2 1920 1080 auto avx2 2.957106
+SUMMARY fmt=2 size=1920x1080 variant=reference route=reference median_ms=14.649789 min_ms=14.575453 max_ms=14.869755
+SUMMARY fmt=2 size=1920x1080 variant=auto route=avx2 median_ms=2.913046 min_ms=2.897338 max_ms=2.957106
+SUMMARY fmt=2 size=1920x1080 variant=avx512 route=avx512 median_ms=1.739872 min_ms=1.734075 max_ms=1.760286
+RUN 3 1920 1080 auto avx2 2.941233
+RUN 3 1920 1080 auto avx2 2.988722
+RUN 3 1920 1080 avx512 avx512 1.714370
+RUN 3 1920 1080 avx512 avx512 1.739503
+RUN 3 1920 1080 reference reference 14.689493
+RUN 3 1920 1080 reference reference 14.622656
+RUN 3 1920 1080 reference reference 14.783543
+RUN 3 1920 1080 avx512 avx512 1.743554
+RUN 3 1920 1080 reference reference 15.637794
+RUN 3 1920 1080 auto avx2 3.265549
+RUN 3 1920 1080 auto avx2 3.398244
+RUN 3 1920 1080 avx512 avx512 1.748525
+RUN 3 1920 1080 reference reference 14.725474
+RUN 3 1920 1080 avx512 avx512 1.727676
+RUN 3 1920 1080 auto avx2 3.075610
+SUMMARY fmt=3 size=1920x1080 variant=reference route=reference median_ms=14.725474 min_ms=14.622656 max_ms=15.637794
+SUMMARY fmt=3 size=1920x1080 variant=auto route=avx2 median_ms=3.075610 min_ms=2.941233 max_ms=3.398244
+SUMMARY fmt=3 size=1920x1080 variant=avx512 route=avx512 median_ms=1.739503 min_ms=1.714370 max_ms=1.748525

@@ -1,0 +1,63 @@
+install prefix            /usr/local
+source path               /home/ksu_syscall/ffmpeg-bayer-cfarm-validation/ffmpeg
+C compiler                cc
+C library                 glibc
+ARCH                      ppc (generic)
+big-endian                yes
+runtime cpu detection     yes
+AltiVec enabled           yes
+VSX enabled               no
+POWER8 enabled            no
+PPC 4xx optimizations     no
+dcbzl available           yes
+vec_xl available          no
+debug symbols             yes
+strip symbols             yes
+optimize for size         no
+optimizations             yes
+static                    yes
+shared                    no
+network support           no
+threading support         pthreads
+safe bitstream reader     yes
+texi2html enabled         no
+perl enabled              yes
+pod2man enabled           yes
+makeinfo enabled          yes
+makeinfo supports HTML    yes
+experimental features     yes
+xmllint enabled           yes
+
+External libraries:
+iconv
+
+External libraries providing hardware acceleration:
+
+Libraries:
+avutil                  swscale
+
+Programs:
+
+Enabled decoders:
+
+Enabled encoders:
+
+Enabled hwaccels:
+
+Enabled parsers:
+
+Enabled demuxers:
+
+Enabled muxers:
+
+Enabled protocols:
+
+Enabled filters:
+
+Enabled bsfs:
+
+Enabled indevs:
+
+Enabled outdevs:
+
+License: LGPL version 2.1 or later

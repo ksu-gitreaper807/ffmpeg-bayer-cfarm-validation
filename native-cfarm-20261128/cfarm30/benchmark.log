@@ -1,0 +1,97 @@
+pinned_cpu 0
+RUN 0 640 480 reference reference 0.732915
+RUN 0 640 480 auto neon 0.685854
+RUN 0 640 480 reference reference 0.732749
+RUN 0 640 480 reference reference 0.734291
+RUN 0 640 480 reference reference 0.733909
+RUN 0 640 480 auto neon 0.686285
+RUN 0 640 480 auto neon 0.686091
+RUN 0 640 480 auto neon 0.686161
+RUN 0 640 480 reference reference 0.733671
+RUN 0 640 480 auto neon 0.685646
+SUMMARY fmt=0 size=640x480 variant=reference route=reference median_ms=0.733671 min_ms=0.732749 max_ms=0.734291
+SUMMARY fmt=0 size=640x480 variant=auto route=neon median_ms=0.686091 min_ms=0.685646 max_ms=0.686285
+RUN 1 640 480 reference reference 0.730511
+RUN 1 640 480 auto neon 0.668552
+RUN 1 640 480 auto neon 0.667347
+RUN 1 640 480 auto neon 0.667307
+RUN 1 640 480 reference reference 0.731545
+RUN 1 640 480 reference reference 0.729987
+RUN 1 640 480 reference reference 0.732258
+RUN 1 640 480 auto neon 0.668477
+RUN 1 640 480 auto neon 0.667493
+RUN 1 640 480 reference reference 0.729479
+SUMMARY fmt=1 size=640x480 variant=reference route=reference median_ms=0.730511 min_ms=0.729479 max_ms=0.732258
+SUMMARY fmt=1 size=640x480 variant=auto route=neon median_ms=0.667493 min_ms=0.667307 max_ms=0.668552
+RUN 2 640 480 reference reference 0.724618
+RUN 2 640 480 auto neon 0.686324
+RUN 2 640 480 reference reference 0.724498
+RUN 2 640 480 reference reference 0.724196
+RUN 2 640 480 auto neon 0.685946
+RUN 2 640 480 auto neon 0.686016
+RUN 2 640 480 auto neon 0.686375
+RUN 2 640 480 reference reference 0.724892
+RUN 2 640 480 auto neon 0.685783
+RUN 2 640 480 reference reference 0.724277
+SUMMARY fmt=2 size=640x480 variant=reference route=reference median_ms=0.724498 min_ms=0.724196 max_ms=0.724892
+SUMMARY fmt=2 size=640x480 variant=auto route=neon median_ms=0.686016 min_ms=0.685783 max_ms=0.686375
+RUN 3 640 480 auto neon 0.668320
+RUN 3 640 480 reference reference 0.728873
+RUN 3 640 480 auto neon 0.666905
+RUN 3 640 480 auto neon 0.667009
+RUN 3 640 480 reference reference 0.740038
+RUN 3 640 480 reference reference 0.726156
+RUN 3 640 480 auto neon 0.667836
+RUN 3 640 480 auto neon 0.667619
+RUN 3 640 480 reference reference 0.725907
+RUN 3 640 480 reference reference 0.735344
+SUMMARY fmt=3 size=640x480 variant=reference route=reference median_ms=0.728873 min_ms=0.725907 max_ms=0.740038
+SUMMARY fmt=3 size=640x480 variant=auto route=neon median_ms=0.667619 min_ms=0.666905 max_ms=0.668320
+RUN 0 1920 1080 reference reference 4.795110
+RUN 0 1920 1080 auto neon 4.535264
+RUN 0 1920 1080 reference reference 4.814261
+RUN 0 1920 1080 auto neon 4.533475
+RUN 0 1920 1080 reference reference 4.824923
+RUN 0 1920 1080 auto neon 4.533411
+RUN 0 1920 1080 auto neon 4.527314
+RUN 0 1920 1080 reference reference 4.820828
+RUN 0 1920 1080 auto neon 4.531540
+RUN 0 1920 1080 reference reference 4.825090
+SUMMARY fmt=0 size=1920x1080 variant=reference route=reference median_ms=4.820828 min_ms=4.795110 max_ms=4.825090
+SUMMARY fmt=0 size=1920x1080 variant=auto route=neon median_ms=4.533411 min_ms=4.527314 max_ms=4.535264
+RUN 1 1920 1080 auto neon 4.405864
+RUN 1 1920 1080 reference reference 4.821196
+RUN 1 1920 1080 reference reference 4.825093
+RUN 1 1920 1080 auto neon 4.404578
+RUN 1 1920 1080 auto neon 4.399363
+RUN 1 1920 1080 reference reference 4.829063
+RUN 1 1920 1080 auto neon 4.403129
+RUN 1 1920 1080 auto neon 4.412488
+RUN 1 1920 1080 reference reference 4.799641
+RUN 1 1920 1080 reference reference 4.808553
+SUMMARY fmt=1 size=1920x1080 variant=reference route=reference median_ms=4.821196 min_ms=4.799641 max_ms=4.829063
+SUMMARY fmt=1 size=1920x1080 variant=auto route=neon median_ms=4.404578 min_ms=4.399363 max_ms=4.412488
+RUN 2 1920 1080 auto neon 4.535544
+RUN 2 1920 1080 auto neon 4.530652
+RUN 2 1920 1080 reference reference 4.774928
+RUN 2 1920 1080 reference reference 4.775671
+RUN 2 1920 1080 auto neon 4.540401
+RUN 2 1920 1080 reference reference 4.781705
+RUN 2 1920 1080 auto neon 4.531518
+RUN 2 1920 1080 reference reference 4.785324
+RUN 2 1920 1080 auto neon 4.531083
+RUN 2 1920 1080 reference reference 4.769791
+SUMMARY fmt=2 size=1920x1080 variant=reference route=reference median_ms=4.775671 min_ms=4.769791 max_ms=4.785324
+SUMMARY fmt=2 size=1920x1080 variant=auto route=neon median_ms=4.531518 min_ms=4.530652 max_ms=4.540401
+RUN 3 1920 1080 auto neon 4.393810
+RUN 3 1920 1080 reference reference 4.782465
+RUN 3 1920 1080 auto neon 4.404431
+RUN 3 1920 1080 reference reference 4.785749
+RUN 3 1920 1080 auto neon 4.398924
+RUN 3 1920 1080 reference reference 4.779914
+RUN 3 1920 1080 reference reference 4.784685
+RUN 3 1920 1080 auto neon 4.400840
+RUN 3 1920 1080 auto neon 4.399990
+RUN 3 1920 1080 reference reference 4.808261
+SUMMARY fmt=3 size=1920x1080 variant=reference route=reference median_ms=4.784685 min_ms=4.779914 max_ms=4.808261
+SUMMARY fmt=3 size=1920x1080 variant=auto route=neon median_ms=4.399990 min_ms=4.393810 max_ms=4.404431

@@ -1,0 +1,330 @@
+Sat Nov 28 12:13:43 UTC 2026
+Linux cfarm121 7.3.5+deb14-powerpc64 #1 SMP PREEMPT Debian 7.3.5-1 (2026-11-18) ppc64 GNU/Linux
+cc (Debian 16.2.0-5) 16.2.0
+Copyright (C) 2026 Free Software Foundation, Inc.
+4096
+processor	: 0
+cpu		: POWER10 (architected), altivec supported
+clock		: 2750.000000MHz
+revision	: 2.0 (pvr 0080 0200)
+
+processor	: 1
+cpu		: POWER10 (architected), altivec supported
+clock		: 2750.000000MHz
+revision	: 2.0 (pvr 0080 0200)
+
+processor	: 2
+cpu		: POWER10 (architected), altivec supported
+clock		: 2750.000000MHz
+revision	: 2.0 (pvr 0080 0200)
+
+processor	: 3
+cpu		: POWER10 (architected), altivec supported
+clock		: 2750.000000MHz
+revision	: 2.0 (pvr 0080 0200)
+
+processor	: 4
+cpu		: POWER10 (architected), altivec supported
+clock		: 2750.000000MHz
+revision	: 2.0 (pvr 0080 0200)
+
+processor	: 5
+cpu		: POWER10 (architected), altivec supported
+clock		: 2750.000000MHz
+revision	: 2.0 (pvr 0080 0200)
+
+processor	: 6
+cpu		: POWER10 (architected), altivec supported
+clock		: 2750.000000MHz
+revision	: 2.0 (pvr 0080 0200)
+
+processor	: 7
+cpu		: POWER10 (architected), altivec supported
+clock		: 2750.000000MHz
+revision	: 2.0 (pvr 0080 0200)
+
+processor	: 8
+cpu		: POWER10 (architected), altivec supported
+clock		: 2750.000000MHz
+revision	: 2.0 (pvr 0080 0200)
+
+processor	: 9
+cpu		: POWER10 (architected), altivec supported
+clock		: 2750.000000MHz
+revision	: 2.0 (pvr 0080 0200)
+
+processor	: 10
+cpu		: POWER10 (architected), altivec supported
+clock		: 2750.000000MHz
+revision	: 2.0 (pvr 0080 0200)
+
+processor	: 11
+cpu		: POWER10 (architected), altivec supported
+clock		: 2750.000000MHz
+revision	: 2.0 (pvr 0080 0200)
+
+processor	: 12
+cpu		: POWER10 (architected), altivec supported
+clock		: 2750.000000MHz
+revision	: 2.0 (pvr 0080 0200)
+
+processor	: 13
+cpu		: POWER10 (architected), altivec supported
+clock		: 2750.000000MHz
+revision	: 2.0 (pvr 0080 0200)
+
+processor	: 14
+cpu		: POWER10 (architected), altivec supported
+clock		: 2750.000000MHz
+revision	: 2.0 (pvr 0080 0200)
+
+processor	: 15
+cpu		: POWER10 (architected), altivec supported
+clock		: 2750.000000MHz
+revision	: 2.0 (pvr 0080 0200)
+
+processor	: 16
+cpu		: POWER10 (architected), altivec supported
+clock		: 2750.000000MHz
+revision	: 2.0 (pvr 0080 0200)
+
+processor	: 17
+cpu		: POWER10 (architected), altivec supported
+clock		: 2750.000000MHz
+revision	: 2.0 (pvr 0080 0200)
+
+processor	: 18
+cpu		: POWER10 (architected), altivec supported
+clock		: 2750.000000MHz
+revision	: 2.0 (pvr 0080 0200)
+
+processor	: 19
+cpu		: POWER10 (architected), altivec supported
+clock		: 2750.000000MHz
+revision	: 2.0 (pvr 0080 0200)
+
+processor	: 20
+cpu		: POWER10 (architected), altivec supported
+clock		: 2750.000000MHz
+revision	: 2.0 (pvr 0080 0200)
+
+processor	: 21
+cpu		: POWER10 (architected), altivec supported
+clock		: 2750.000000MHz
+revision	: 2.0 (pvr 0080 0200)
+
+processor	: 22
+cpu		: POWER10 (architected), altivec supported
+clock		: 2750.000000MHz
+revision	: 2.0 (pvr 0080 0200)
+
+processor	: 23
+cpu		: POWER10 (architected), altivec supported
+clock		: 2750.000000MHz
+revision	: 2.0 (pvr 0080 0200)
+
+processor	: 24
+cpu		: POWER10 (architected), altivec supported
+clock		: 2750.000000MHz
+revision	: 2.0 (pvr 0080 0200)
+
+processor	: 25
+cpu		: POWER10 (architected), altivec supported
+clock		: 2750.000000MHz
+revision	: 2.0 (pvr 0080 0200)
+
+processor	: 26
+cpu		: POWER10 (architected), altivec supported
+clock		: 2750.000000MHz
+revision	: 2.0 (pvr 0080 0200)
+
+processor	: 27
+cpu		: POWER10 (architected), altivec supported
+clock		: 2750.000000MHz
+revision	: 2.0 (pvr 0080 0200)
+
+processor	: 28
+cpu		: POWER10 (architected), altivec supported
+clock		: 2750.000000MHz
+revision	: 2.0 (pvr 0080 0200)
+
+processor	: 29
+cpu		: POWER10 (architected), altivec supported
+clock		: 2750.000000MHz
+revision	: 2.0 (pvr 0080 0200)
+
+processor	: 30
+cpu		: POWER10 (architected), altivec supported
+clock		: 2750.000000MHz
+revision	: 2.0 (pvr 0080 0200)
+
+processor	: 31
+cpu		: POWER10 (architected), altivec supported
+clock		: 2750.000000MHz
+revision	: 2.0 (pvr 0080 0200)
+
+processor	: 32
+cpu		: POWER10 (architected), altivec supported
+clock		: 2750.000000MHz
+revision	: 2.0 (pvr 0080 0200)
+
+processor	: 33
+cpu		: POWER10 (architected), altivec supported
+clock		: 2750.000000MHz
+revision	: 2.0 (pvr 0080 0200)
+
+processor	: 34
+cpu		: POWER10 (architected), altivec supported
+clock		: 2750.000000MHz
+revision	: 2.0 (pvr 0080 0200)
+
+processor	: 35
+cpu		: POWER10 (architected), altivec supported
+clock		: 2750.000000MHz
+revision	: 2.0 (pvr 0080 0200)
+
+processor	: 36
+cpu		: POWER10 (architected), altivec supported
+clock		: 2750.000000MHz
+revision	: 2.0 (pvr 0080 0200)
+
+processor	: 37
+cpu		: POWER10 (architected), altivec supported
+clock		: 2750.000000MHz
+revision	: 2.0 (pvr 0080 0200)
+
+processor	: 38
+cpu		: POWER10 (architected), altivec supported
+clock		: 2750.000000MHz
+revision	: 2.0 (pvr 0080 0200)
+
+processor	: 39
+cpu		: POWER10 (architected), altivec supported
+clock		: 2750.000000MHz
+revision	: 2.0 (pvr 0080 0200)
+
+processor	: 40
+cpu		: POWER10 (architected), altivec supported
+clock		: 2750.000000MHz
+revision	: 2.0 (pvr 0080 0200)
+
+processor	: 41
+cpu		: POWER10 (architected), altivec supported
+clock		: 2750.000000MHz
+revision	: 2.0 (pvr 0080 0200)
+
+processor	: 42
+cpu		: POWER10 (architected), altivec supported
+clock		: 2750.000000MHz
+revision	: 2.0 (pvr 0080 0200)
+
+processor	: 43
+cpu		: POWER10 (architected), altivec supported
+clock		: 2750.000000MHz
+revision	: 2.0 (pvr 0080 0200)
+
+processor	: 44
+cpu		: POWER10 (architected), altivec supported
+clock		: 2750.000000MHz
+revision	: 2.0 (pvr 0080 0200)
+
+processor	: 45
+cpu		: POWER10 (architected), altivec supported
+clock		: 2750.000000MHz
+revision	: 2.0 (pvr 0080 0200)
+
+processor	: 46
+cpu		: POWER10 (architected), altivec supported
+clock		: 2750.000000MHz
+revision	: 2.0 (pvr 0080 0200)
+
+processor	: 47
+cpu		: POWER10 (architected), altivec supported
+clock		: 2750.000000MHz
+revision	: 2.0 (pvr 0080 0200)
+
+processor	: 48
+cpu		: POWER10 (architected), altivec supported
+clock		: 2750.000000MHz
+revision	: 2.0 (pvr 0080 0200)
+
+processor	: 49
+cpu		: POWER10 (architected), altivec supported
+clock		: 2750.000000MHz
+revision	: 2.0 (pvr 0080 0200)
+
+processor	: 50
+cpu		: POWER10 (architected), altivec supported
+clock		: 2750.000000MHz
+revision	: 2.0 (pvr 0080 0200)
+
+processor	: 51
+cpu		: POWER10 (architected), altivec supported
+clock		: 2750.000000MHz
+revision	: 2.0 (pvr 0080 0200)
+
+processor	: 52
+cpu		: POWER10 (architected), altivec supported
+clock		: 2750.000000MHz
+revision	: 2.0 (pvr 0080 0200)
+
+processor	: 53
+cpu		: POWER10 (architected), altivec supported
+clock		: 2750.000000MHz
+revision	: 2.0 (pvr 0080 0200)
+
+processor	: 54
+cpu		: POWER10 (architected), altivec supported
+clock		: 2750.000000MHz
+revision	: 2.0 (pvr 0080 0200)
+
+processor	: 55
+cpu		: POWER10 (architected), altivec supported
+clock		: 2750.000000MHz
+revision	: 2.0 (pvr 0080 0200)
+
+processor	: 56
+cpu		: POWER10 (architected), altivec supported
+clock		: 2750.000000MHz
+revision	: 2.0 (pvr 0080 0200)
+
+processor	: 57
+cpu		: POWER10 (architected), altivec supported
+clock		: 2750.000000MHz
+revision	: 2.0 (pvr 0080 0200)
+
+processor	: 58
+cpu		: POWER10 (architected), altivec supported
+clock		: 2750.000000MHz
+revision	: 2.0 (pvr 0080 0200)
+
+processor	: 59
+cpu		: POWER10 (architected), altivec supported
+clock		: 2750.000000MHz
+revision	: 2.0 (pvr 0080 0200)
+
+processor	: 60
+cpu		: POWER10 (architected), altivec supported
+clock		: 2750.000000MHz
+revision	: 2.0 (pvr 0080 0200)
+
+processor	: 61
+cpu		: POWER10 (architected), altivec supported
+clock		: 2750.000000MHz
+revision	: 2.0 (pvr 0080 0200)
+
+processor	: 62
+cpu		: POWER10 (architected), altivec supported
+clock		: 2750.000000MHz
+revision	: 2.0 (pvr 0080 0200)
+
+processor	: 63
+cpu		: POWER10 (architected), altivec supported
+clock		: 2750.000000MHz
+revision	: 2.0 (pvr 0080 0200)
+
+timebase	: 512000000
+platform	: pSeries
+model		: IBM pSeries (emulated by qemu)
+machine		: CHRP IBM pSeries (emulated by qemu)
+MMU		: Radix

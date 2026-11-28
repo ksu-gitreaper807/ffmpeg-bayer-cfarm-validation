@@ -1,5 +1,10 @@
 # Integrated FFmpeg Bayer-to-grayscale performance validation
 
+Additional [native CFarm prototype results](native-cfarm-20261128/README.md)
+cover x86 AVX2/AVX-512, AArch64 NEON and big-endian POWER10. Those runs exercise
+the standalone prototype and are separate from the integrated-patch records below.
+
+
 This branch contains the measured performance results and reproduction tools for [FFmpeg PR #26398](https://code.ffmpeg.org/FFmpeg/FFmpeg/pulls/26398).
 
 - **Patched FFmpeg revision:** `ced10288142e42e2a8136644bf3995dfda8f6b6c`.

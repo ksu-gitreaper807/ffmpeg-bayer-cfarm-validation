@@ -1,0 +1,1 @@
+PASS 60 frames byte-identical: original FFmpeg, dispatcher, previous strip, previous scalar fused; 4 Bayer formats

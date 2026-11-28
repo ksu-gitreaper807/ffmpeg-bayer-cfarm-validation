@@ -1,0 +1,1 @@
+PASS fmt=0 size=130x98 route=avx512 vectors=141 frames=5 baseline_ms=0.106595 dispatch_ms=0.029772

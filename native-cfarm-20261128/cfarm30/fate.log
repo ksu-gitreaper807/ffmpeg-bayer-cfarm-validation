@@ -1,0 +1,19 @@
+make: Entering directory '/home/ksu_syscall/ffmpeg-bayer-cfarm-validation/build-20261128-120348-2647306'
+HOSTCC	tests/base64.o
+HOSTCC	tests/tiny_psnr.o
+HOSTCC	tests/tiny_ssim.o
+HOSTCC	tests/audiomatch.o
+HOSTLD	tests/base64
+HOSTLD	tests/tiny_psnr
+HOSTLD	tests/tiny_ssim
+HOSTLD	tests/audiomatch
+CC	libswscale/tests/range_convert.o
+CC	libswscale/tests/unscaled_threaded.o
+CC	libswscale/tests/pixdesc_query.o
+LD	libswscale/tests/unscaled_threaded
+LD	libswscale/tests/range_convert
+TEST    sws-unscaled-threaded
+TEST    sws-range-convert
+LD	libswscale/tests/pixdesc_query
+TEST    sws-pixdesc-query
+make: Leaving directory '/home/ksu_syscall/ffmpeg-bayer-cfarm-validation/build-20261128-120348-2647306'

@@ -1,0 +1,1 @@
+PASS native 288 cases 1440 frames routes {'reference': 208, 'avx2': 32, 'avx512': 48}
